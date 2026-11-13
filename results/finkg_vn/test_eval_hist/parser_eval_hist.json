@@ -1,0 +1,1386 @@
+{
+  "relations": {
+    "holding": {
+      "tp": 185,
+      "gold": 198,
+      "pred": 189,
+      "precision": 0.9788359788359788,
+      "recall": 0.9343434343434344,
+      "precision_ci95": [
+        0.9468543457393908,
+        0.9917398165160562
+      ],
+      "recall_ci95": [
+        0.8909210628861248,
+        0.9612323088667745
+      ]
+    },
+    "subsidiary_of": {
+      "tp": 126,
+      "gold": 138,
+      "pred": 127,
+      "precision": 0.9921259842519685,
+      "recall": 0.9130434782608695,
+      "precision_ci95": [
+        0.9567449252236082,
+        0.9986087237687615
+      ],
+      "recall_ci95": [
+        0.8541549491137558,
+        0.949558488974929
+      ]
+    },
+    "associate_of": {
+      "tp": 58,
+      "gold": 60,
+      "pred": 62,
+      "precision": 0.9354838709677419,
+      "recall": 0.9666666666666667,
+      "precision_ci95": [
+        0.8455226734181273,
+        0.974627505192356
+      ],
+      "recall_ci95": [
+        0.8863601247107462,
+        0.9908108735098498
+      ]
+    },
+    "ownership_pct_value": {
+      "tp": 184,
+      "gold": 185,
+      "pred": 185,
+      "precision": 0.9945945945945946,
+      "recall": 0.9945945945945946,
+      "precision_ci95": [
+        0.9700209383081718,
+        0.9990451996614284
+      ],
+      "recall_ci95": [
+        0.9700209383081718,
+        0.9990451996614284
+      ]
+    },
+    "board_member": {
+      "tp": 23,
+      "gold": 24,
+      "pred": 139,
+      "precision": 0.16546762589928057,
+      "recall": 0.9583333333333334,
+      "precision_ci95": [
+        0.11286341507330147,
+        0.2360657484196865
+      ],
+      "recall_ci95": [
+        0.7975777375115778,
+        0.992606734645195
+      ]
+    },
+    "chairman": {
+      "tp": 23,
+      "gold": 24,
+      "pred": 25,
+      "precision": 0.92,
+      "recall": 0.9583333333333334,
+      "precision_ci95": [
+        0.7503348787704218,
+        0.977780066308908
+      ],
+      "recall_ci95": [
+        0.7975777375115778,
+        0.992606734645195
+      ]
+    },
+    "ceo": {
+      "tp": 21,
+      "gold": 24,
+      "pred": 22,
+      "precision": 0.9545454545454546,
+      "recall": 0.875,
+      "precision_ci95": [
+        0.7820151050048196,
+        0.9919307806988522
+      ],
+      "recall_ci95": [
+        0.6899571185214243,
+        0.9565574496068442
+      ]
+    }
+  },
+  "doc_level": {
+    "auditor": {
+      "correct": 23,
+      "n": 24,
+      "accuracy": 0.9583333333333334
+    },
+    "exchange": {
+      "correct": 20,
+      "n": 24,
+      "accuracy": 0.8333333333333334
+    },
+    "headquarters": {
+      "correct": 22,
+      "n": 24,
+      "accuracy": 0.9166666666666666
+    },
+    "reporting_entity": {
+      "correct": 19,
+      "n": 24,
+      "accuracy": 0.7916666666666666
+    }
+  },
+  "errors": {
+    "ACG_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Masao Kamibayashiyama",
+          "Nguyễn Minh Tuấn",
+          "Lê Thanh Phong",
+          "Nguyễn Thị Diệu Phương",
+          "Phan Quốc Công",
+          "Nguyễn Thanh Quyền"
+        ]
+      },
+      "headquarters": {
+        "gold": "Bình Dương",
+        "pred": null
+      }
+    },
+    "ALT_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Hoàng Văn Điều",
+          "Lại Thị Hồng Điệp",
+          "Hoàng Minh Anh Tú",
+          "Nguyễn Minh Tuấn",
+          "Trịnh Xuân Quang",
+          "Đoàn Thanh Hải",
+          "Nguyễn Anh Thuận",
+          "Nguyễn Văn Mạnh",
+          "Bùi Mạnh Côn"
+        ]
+      },
+      "chairman": {
+        "missed": [],
+        "spurious": [
+          "Hoàng Văn Điều"
+        ]
+      }
+    },
+    "BCM_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Phú Thịnh",
+          "Phạm Ngọc Thuận",
+          "Nguyễn Danh Tùng",
+          "Nguyễn Văn Hiền Phúc"
+        ]
+      },
+      "reporting_entity": {
+        "gold": "Tổng Công ty Đầu tư và Phát triển Công nghiệp - CTCP",
+        "pred": "TỔNG CÔNG TY DÁU TƯ VÀ PHẠT TRIỂN"
+      }
+    },
+    "BFC_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Đỗ Quang Huy",
+          "Ngô Văn Đông",
+          "Lê Quốc Phong",
+          "Nguyễn Bảo Vệ",
+          "Mai Thành Phụng"
+        ]
+      }
+    },
+    "CTG_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Đức Thành",
+          "Nguyễn Thị Bắc",
+          "Trần Thu Huyền",
+          "Nguyễn Thế Huân",
+          "Phạm Thị Thanh Hoài",
+          "Trần Văn Tần",
+          "Lê Thanh Tùng",
+          "Masahiko Oki",
+          "Masashige Nakazono"
+        ]
+      },
+      "ceo": {
+        "missed": [
+          "Nguyễn Hoàng Dũng"
+        ],
+        "spurious": []
+      },
+      "exchange": {
+        "gold": null,
+        "pred": "HOSE"
+      },
+      "reporting_entity": {
+        "gold": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam",
+        "pred": "NGÂN HÀNG TMCP CÔNG THƯƠNG VIỆT NAM"
+      }
+    },
+    "CTI_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Xuân Quang",
+          "Nguyễn Văn Khang",
+          "Nguyễn Xuân Cường",
+          "Nguyễn Hồng Hải",
+          "Vũ Mạnh Cường",
+          "Đói Hùng Cường"
+        ]
+      }
+    },
+    "DC4_2022": {
+      "holding": {
+        "missed": [],
+        "spurious": [
+          "Tổng Công ty CP Đầu tư Phát triển Xây dựng"
+        ]
+      },
+      "associate_of": {
+        "missed": [],
+        "spurious": [
+          "Tổng Công ty CP Đầu tư Phát triển Xây dựng"
+        ]
+      },
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Văn Đa",
+          "Trần Gia Phúc",
+          "Trịnh Đình Cường",
+          "Lê Thu Trang"
+        ]
+      }
+    },
+    "DL1_2022": {
+      "holding": {
+        "missed": [],
+        "spurious": [
+          "Công ty CP Đầu tưXây dựng Vạn Gia Long2. Công ty CP BOT&BT Đức Long Đắk Nông",
+          "Công ty CP ĐTXD Vạn Gia Long\\( ^{ } \\)",
+          "Công ty CP BOT và BT Đức Long Đắk Nông\\( ^{ } \\)"
+        ]
+      },
+      "associate_of": {
+        "missed": [],
+        "spurious": [
+          "Công ty CP Đầu tưXây dựng Vạn Gia Long2. Công ty CP BOT&BT Đức Long Đắk Nông",
+          "Công ty CP ĐTXD Vạn Gia Long\\( ^{ } \\)",
+          "Công ty CP BOT và BT Đức Long Đắk Nông\\( ^{ } \\)"
+        ]
+      },
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Đoàn Nguyên Tiêu",
+          "Nguyễn Đình Trạc",
+          "Đăng Công Bình",
+          "Nguyễn Văn Quý",
+          "Đăng Văn Hậu",
+          "Lee Tong Hun",
+          "Bùi Minh Đức"
+        ]
+      },
+      "chairman": {
+        "missed": [],
+        "spurious": [
+          "Đoàn Nguyên Tiêu"
+        ]
+      },
+      "exchange": {
+        "gold": "HNX",
+        "pred": null
+      }
+    },
+    "GEX_2023": {
+      "subsidiary_of": {
+        "missed": [],
+        "spurious": [
+          "Công ty TNHH S.A.S - CTAMAD"
+        ]
+      },
+      "associate_of": {
+        "missed": [
+          "Công ty TNHH S.A.S - CTAMAD"
+        ],
+        "spurious": []
+      },
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Lương Thanh Tùng",
+          "Nguyễn Văn Tuấn",
+          "Đậu Minh Lâm"
+        ]
+      }
+    },
+    "GSP_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Phạm Thị Trúc",
+          "Đoàn Đức Trọng",
+          "Nguyễn Quang Điệp",
+          "Nguyễn Đình Tú"
+        ]
+      }
+    },
+    "HGM_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Việt Phương",
+          "Trịnh Ngọc Hiếu",
+          "Nguyễn Trung Hiếu",
+          "Tạ Hồng Thăng",
+          "Đỗ Khắc Hùng",
+          "Trần Nguyên Nam"
+        ]
+      }
+    },
+    "HHP_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Trần Thị Thu Phương"
+        ]
+      }
+    },
+    "HNA_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Trịnh Bảo Ngọc",
+          "Nguyễn Xuân Sơn",
+          "Lê Hải Long",
+          "Vũ Văn Tâm"
+        ]
+      },
+      "exchange": {
+        "gold": "UPCOM",
+        "pred": "UPCoM"
+      },
+      "reporting_entity": {
+        "gold": "CÔNG TY CỔ PHẦN THỦY ĐIỆN HỦA NA",
+        "pred": "TỔNG CÔNG TY ĐIỆN LỰC DẦU KHÍ VIỆT NAM-CTCP CÔNG TY CỔ PHẦN THUỸ ĐIỆN HỮA NA"
+      }
+    },
+    "HVT_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Văn Đình Hoan",
+          "Khúc Ngọc Giảng",
+          "Nguyễn Văn Bách",
+          "Phạm Ngọc Phú"
+        ]
+      }
+    },
+    "IDV_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Hoàng Đình Thắng",
+          "Phùng Văn Quý",
+          "Lê Tùng Sơn",
+          "Phạm Hữu Ánh",
+          "Nguyễn Ngọc Lan",
+          "Nguyễn Thùy Linh"
+        ]
+      }
+    },
+    "KST_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Đỗ Quang Khánh",
+          "Lê Phước Hiền",
+          "Nguyễn Thị Hồng Mai",
+          "Nguyễn Long",
+          "Hoàng Thị Minh Phương"
+        ]
+      }
+    },
+    "MVB_2023": {
+      "holding": {
+        "missed": [
+          "Công ty CP Cơ khí và Thiết bị Áp lực - VVMI",
+          "Công ty CP Sản xuất và Kinh doanh Vật tư Thiết bị - VVMI",
+          "Công ty CP Vật liệu xây dựng và Kinh doanh tổng hợp - VVMI",
+          "Công ty CP Cơ khí Mỏ Việt Bắc - VVMI",
+          "Công ty CP Xi măng Quán Triều - VVMI",
+          "Công ty Cổ phần Khách sạn Thái Nguyên - VVMI",
+          "Công ty CP Xi măng La Hiền - VVMI",
+          "Công ty CP Xi măng Tân Quang - VVMI",
+          "Công ty CP thiết bị khai thác mỏ"
+        ],
+        "spurious": []
+      },
+      "subsidiary_of": {
+        "missed": [
+          "Công ty CP Cơ khí và Thiết bị Áp lực - VVMI",
+          "Công ty CP Sản xuất và Kinh doanh Vật tư Thiết bị - VVMI",
+          "Công ty CP Vật liệu xây dựng và Kinh doanh tổng hợp - VVMI",
+          "Công ty CP Cơ khí Mỏ Việt Bắc - VVMI",
+          "Công ty CP Xi măng Quán Triều - VVMI",
+          "Công ty Cổ phần Khách sạn Thái Nguyên - VVMI",
+          "Công ty CP Xi măng La Hiền - VVMI",
+          "Công ty CP Xi măng Tân Quang - VVMI"
+        ],
+        "spurious": []
+      },
+      "associate_of": {
+        "missed": [
+          "Công ty CP thiết bị khai thác mỏ"
+        ],
+        "spurious": []
+      },
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Đăng Văn Tùng",
+          "Trịnh Hồng Ngân",
+          "Vũ Minh Tân",
+          "Phạm Văn Lỗ"
+        ]
+      }
+    },
+    "NHC_2022": {
+      "holding": {
+        "missed": [
+          "Công ty Cổ phần Sông Phan"
+        ],
+        "spurious": []
+      },
+      "subsidiary_of": {
+        "missed": [
+          "Công ty Cổ phần Sông Phan"
+        ],
+        "spurious": []
+      },
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Nguyễn Quốc Bình",
+          "Nguyễn Ngọc Nui",
+          "Lâm Thị Mai",
+          "Mai Anh",
+          "Phạm Kim Oanh",
+          "Lê Minh Hoàng"
+        ]
+      },
+      "ceo": {
+        "missed": [
+          "Nguyễn Ngọc Nui"
+        ],
+        "spurious": []
+      }
+    },
+    "SAB_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Pramoad Phornprapha",
+          "Nguyễn Tiến Vý",
+          "Michael Chye Hin Fah",
+          "Trần Kim Nga",
+          "Lê Thanh Tuấn",
+          "Ngô Minh Châu"
+        ]
+      }
+    },
+    "SDC_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Đình Văn Duẩn",
+          "Nguyễn Văn Hoàng",
+          "Cù Văn Vinh",
+          "Phạm Anh Đức"
+        ]
+      }
+    },
+    "TPP_2022": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Hoàng Quốc Thụy",
+          "Phan Anh Tuân",
+          "Ngô Đức Trung",
+          "Vũ Thùy Linh"
+        ]
+      },
+      "reporting_entity": {
+        "gold": "Công ty Cổ phần Tân Phú Việt Nam",
+        "pred": "CÔNG TY"
+      }
+    },
+    "VC2_2023": {
+      "holding": {
+        "missed": [
+          "Công ty Cổ phần Vina2 Sài Gòn",
+          "Công ty Cổ phần Cơ khí và Thiết bị Vina2",
+          "Công ty TNHH Đầu tư và Dịch vụ Đô thị Vina2"
+        ],
+        "spurious": []
+      },
+      "subsidiary_of": {
+        "missed": [
+          "Công ty Cổ phần Vina2 Sài Gòn",
+          "Công ty Cổ phần Cơ khí và Thiết bị Vina2",
+          "Công ty TNHH Đầu tư và Dịch vụ Đô thị Vina2"
+        ],
+        "spurious": []
+      },
+      "board_member": {
+        "missed": [
+          "Nguyen Thanh Tuyen"
+        ],
+        "spurious": []
+      },
+      "chairman": {
+        "missed": [
+          "Nguyen Thanh Tuyen"
+        ],
+        "spurious": []
+      },
+      "ceo": {
+        "missed": [
+          "Vu Trong Hung"
+        ],
+        "spurious": []
+      },
+      "auditor": {
+        "gold": "CHI NHÁNH HÀ NỘI - CÔNG TY TNHH KIỂM TOÁN VÀ TƯ VẤN UHY",
+        "pred": "cong ty tnhh kiem toan va tu van uhv"
+      },
+      "exchange": {
+        "gold": "HNX",
+        "pred": null
+      },
+      "headquarters": {
+        "gold": "Hà Nội",
+        "pred": null
+      },
+      "reporting_entity": {
+        "gold": "CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG VINA2",
+        "pred": ""
+      }
+    },
+    "VRE_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Trần Mai Hoa",
+          "Lê Mai Lan",
+          "Sanjay Vinayak",
+          "Fong Ming Huang Ernest",
+          "Nguyễn Thế Anh"
+        ]
+      },
+      "ceo": {
+        "missed": [],
+        "spurious": [
+          "Trần Mai Hoa"
+        ]
+      }
+    },
+    "VSI_2023": {
+      "board_member": {
+        "missed": [],
+        "spurious": [
+          "Vũ Đoàn Chung",
+          "Chu Xuân Lăng",
+          "Nguyễn Đức Bôn",
+          "Nguyễn Thị Bảo Quỳnh"
+        ]
+      }
+    }
+  },
+  "per_doc": {
+    "ACG_2023": {
+      "holding": {
+        "tp": 4,
+        "gold": 4,
+        "pred": 4
+      },
+      "subsidiary_of": {
+        "tp": 3,
+        "gold": 3,
+        "pred": 3
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "ALT_2022": {
+      "holding": {
+        "tp": 4,
+        "gold": 4,
+        "pred": 4
+      },
+      "subsidiary_of": {
+        "tp": 3,
+        "gold": 3,
+        "pred": 3
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 10
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 2
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "BCM_2022": {
+      "holding": {
+        "tp": 25,
+        "gold": 25,
+        "pred": 25
+      },
+      "subsidiary_of": {
+        "tp": 11,
+        "gold": 11,
+        "pred": 11
+      },
+      "associate_of": {
+        "tp": 14,
+        "gold": 14,
+        "pred": 14
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "BFC_2023": {
+      "holding": {
+        "tp": 5,
+        "gold": 5,
+        "pred": 5
+      },
+      "subsidiary_of": {
+        "tp": 5,
+        "gold": 5,
+        "pred": 5
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 6
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "CTG_2022": {
+      "holding": {
+        "tp": 9,
+        "gold": 9,
+        "pred": 9
+      },
+      "subsidiary_of": {
+        "tp": 8,
+        "gold": 8,
+        "pred": 8
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 10
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      }
+    },
+    "CTI_2022": {
+      "holding": {
+        "tp": 6,
+        "gold": 6,
+        "pred": 6
+      },
+      "subsidiary_of": {
+        "tp": 6,
+        "gold": 6,
+        "pred": 6
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "DC4_2022": {
+      "holding": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 3
+      },
+      "subsidiary_of": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 2
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "DL1_2022": {
+      "holding": {
+        "tp": 4,
+        "gold": 4,
+        "pred": 7
+      },
+      "subsidiary_of": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 2
+      },
+      "associate_of": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 5
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 8
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 2
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "GEX_2023": {
+      "holding": {
+        "tp": 64,
+        "gold": 64,
+        "pred": 64
+      },
+      "subsidiary_of": {
+        "tp": 50,
+        "gold": 50,
+        "pred": 51
+      },
+      "associate_of": {
+        "tp": 13,
+        "gold": 14,
+        "pred": 13
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 4
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "GSP_2023": {
+      "holding": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "HGM_2023": {
+      "holding": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "HHP_2022": {
+      "holding": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 2
+      },
+      "subsidiary_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 2
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "HNA_2022": {
+      "holding": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "HVT_2022": {
+      "holding": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "IDV_2022": {
+      "holding": {
+        "tp": 5,
+        "gold": 5,
+        "pred": 5
+      },
+      "subsidiary_of": {
+        "tp": 3,
+        "gold": 3,
+        "pred": 3
+      },
+      "associate_of": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 2
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "KST_2023": {
+      "holding": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 6
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "MVB_2023": {
+      "holding": {
+        "tp": 0,
+        "gold": 9,
+        "pred": 0
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 8,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "NHC_2022": {
+      "holding": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      }
+    },
+    "SAB_2023": {
+      "holding": {
+        "tp": 44,
+        "gold": 44,
+        "pred": 44
+      },
+      "subsidiary_of": {
+        "tp": 26,
+        "gold": 26,
+        "pred": 26
+      },
+      "associate_of": {
+        "tp": 18,
+        "gold": 18,
+        "pred": 18
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 7
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "SDC_2023": {
+      "holding": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "subsidiary_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "TPP_2022": {
+      "holding": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    },
+    "VC2_2023": {
+      "holding": {
+        "tp": 2,
+        "gold": 5,
+        "pred": 2
+      },
+      "subsidiary_of": {
+        "tp": 0,
+        "gold": 3,
+        "pred": 0
+      },
+      "associate_of": {
+        "tp": 2,
+        "gold": 2,
+        "pred": 2
+      },
+      "board_member": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      },
+      "chairman": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      },
+      "ceo": {
+        "tp": 0,
+        "gold": 1,
+        "pred": 0
+      }
+    },
+    "VRE_2023": {
+      "holding": {
+        "tp": 4,
+        "gold": 4,
+        "pred": 4
+      },
+      "subsidiary_of": {
+        "tp": 4,
+        "gold": 4,
+        "pred": 4
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 6
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 2
+      }
+    },
+    "VSI_2023": {
+      "holding": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "subsidiary_of": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "associate_of": {
+        "tp": 0,
+        "gold": 0,
+        "pred": 0
+      },
+      "board_member": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 5
+      },
+      "chairman": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      },
+      "ceo": {
+        "tp": 1,
+        "gold": 1,
+        "pred": 1
+      }
+    }
+  },
+  "gold_dir": "tests\\fixtures\\finkg_vn_gold_hist_final",
+  "thresholds": {
+    "company": 90,
+    "person": 85
+  },
+  "n_docs": 24,
+  "gold_status": "claude-subagent annotations, pending human review"
+}

@@ -1,0 +1,68 @@
+# job03a B1 (D23, D28, D29): UltraQuery fine-tuned, FinHRM protocol. Two initialisations share this config:
+#   B1uq:  --ultra_ckpt null --qe_ckpt third_party/ultra/ckpts/ultraquery.pth
+#   B1u50: --ultra_ckpt third_party/ultra/ckpts/ultra_50g.pth --qe_ckpt null (D29)
+# Model/task/optimiser copied from configs/exp/ultraquery_eval_transductive.yaml (= ULTRA's transductive
+# UltraQuery config); 40,000 optimisation steps = 10 epochs x 4,000, batch 16 x accumulation 2.
+# Run: scripts/train_query.py -c <this> --dataset <class> --data_root <dir> --valid_split <json> --gpus "[0]"
+#      --ultra_ckpt null --qe_ckpt third_party/ultra/ckpts/ultraquery.pth
+output_dir: {{ output_dir }}
+
+dataset:
+  class: {{ dataset }}
+  root: {{ data_root }}
+
+
+model:
+  class: UltraQuery
+  model: 
+    class: Ultra
+    relation_model:
+      class: RelNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+    entity_model:
+      class: QueryNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+  logic: product
+  dropout_ratio: 0.25
+  threshold: 0.0
+  more_dropout: 0.0
+
+task:
+  name: TransductiveInference
+  strict_negative: yes
+  adversarial_temperature: 0.2
+  sample_weight: no
+  metric: [mrr, hits@1, hits@3, hits@10]   # auroc, spearmanr, mape are supported as well
+
+optimizer:
+  class: Adam
+  lr: 5.0e-4
+
+train:
+  gpus: {{ gpus }}
+  batch_size: 16                       # micro-batch; effective 32 with grad_accum 2
+  num_epoch: 10                         # 10 x 4000 = 40,000 optimisation steps (D23, D25)
+  batch_per_epoch: 4000                 # optimisation steps per epoch
+  log_interval: 100
+                 
+ultra_ckpt: {{ ultra_ckpt }}            # Ultra checkpoint pre-trained on simple link prediction
+ultraquery_ckpt: {{ qe_ckpt }}          # UltraQuery checkpoint trained on complex queries
+
+# FinHRM protocol (docs/decisions.md D23-D25; src/finhrm/train/ultra_query_trainer.py)
+finhrm:
+  grad_accum: 2              # effective batch 16 x 2 = 32 (D25)
+  val_every: 2000            # optimisation steps
+  ckpt_every: 2000
+  valid_split: {{ valid_split }}   # configs/eval/<dataset>_valid_split.json (D24)
+  select_types: [1p, 2p, 3p, 2i, 3i, ip, pi, 2in, 3in, inp, pin, pni, 2u-DNF, up-DNF]   # no 4p/4i
+  final_eval: [valid_gate]   # test is not touched (D23)

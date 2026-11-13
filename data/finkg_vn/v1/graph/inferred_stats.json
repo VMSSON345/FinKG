@@ -1,0 +1,148 @@
+{
+ "controls_rows": 2737,
+ "controls_by_rule": {
+  "controls_base": 2715,
+  "controls_transitive": 22
+ },
+ "in_group_rows": 2457,
+ "in_group_by_depth": {
+  "1": 2435,
+  "2": 22
+ },
+ "in_group_support_flagged": 453,
+ "in_group_multi_top_rows": 26,
+ "multi_top_companies": {
+  "org:cadividongnai": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:cadivimienbac": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:chetaodiencohanoi": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:dautuvaphattriencvt": [
+   "co:CVT",
+   "co:DNP"
+  ],
+  "org:daycapdienvietnam": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:daydongvietnamcft": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:liendoanhbaohiemlaoviet": [
+   "co:BIC",
+   "co:BID"
+  ],
+  "org:muabandiengelex": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:phatdiengelex": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:phuthanhmy": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:sanxuatmaybienaptruyentaimee": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:thietbidien": [
+   "co:GEE",
+   "co:GEX"
+  ],
+  "org:thietbidodienemic": [
+   "co:GEE",
+   "co:GEX"
+  ]
+ },
+ "top_companies": 267,
+ "parents_that_are_subsidiaries": 34,
+ "controlled_companies": 2444,
+ "controlled_without_group": [],
+ "group_size": {
+  "min": 1,
+  "median": 4,
+  "max": 112,
+  "groups_of_1": 52,
+  "groups_of_10_or_more": 61
+ },
+ "largest_groups": [
+  [
+   "co:VIC",
+   112
+  ],
+  [
+   "co:FPT",
+   97
+  ],
+  [
+   "co:GVR",
+   97
+  ],
+  [
+   "co:PLX",
+   97
+  ],
+  [
+   "co:DXG",
+   87
+  ],
+  [
+   "co:NVL",
+   85
+  ],
+  [
+   "co:HUT",
+   84
+  ],
+  [
+   "co:HPG",
+   72
+  ],
+  [
+   "co:MSN",
+   70
+  ],
+  [
+   "co:GEX",
+   44
+  ],
+  [
+   "co:PAN",
+   33
+  ],
+  [
+   "co:REE",
+   33
+  ],
+  [
+   "co:DNP",
+   29
+  ],
+  [
+   "co:PC1",
+   29
+  ],
+  [
+   "co:CRE",
+   27
+  ]
+ ],
+ "old_file_rows_by_rule": {
+  "controls_base": 2715,
+  "controls_transitive": 22,
+  "in_group_2": 280
+ },
+ "sha256_old": "bf1c7d80e5adb487e1de173a8dd6df5dbc7fd652f85bdd0a25fff8b6b392ce03",
+ "sha256_new": "c0ae49026f898857af9820700c32335c3377baa1b476378c9a7fa1395aa90a76"
+}

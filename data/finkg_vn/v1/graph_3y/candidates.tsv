@@ -1,0 +1,19 @@
+report_ticker	kind	raw_name	key	would_be_ticker	source	year
+DIG	associate	Công ty CP Xây dựng DIC Holdings	xaydungdicholdings	DC4	S3	2022
+GEX	subsidiary	Công ty Cổ phần Điện lực GELEX	dienlucgelex	GEE	S3	2022
+GEX	associate	Công ty Cổ phần ViglaceraĐông Triều	viglaceradongtrieu	DTC	S3	2022
+VGC	associate	Công ty Cổ phần Viglacera ĐôngTriều	viglaceradongtrieu	DTC	S3	2022
+VSC	subsidiary	Công ty Cổ phần Đầu tư Dịch vụvà Phát triển Xanh	dautudichvuvaphattrienxanh	GIC	S3	2022
+DIG	associate	Công ty CP Xây dựng DIC Holdings	xaydungdicholdings	DC4	S3	2023
+GEX	subsidiary	Công ty Cổ phần Điện lực GELEX	dienlucgelex	GEE	S3	2023
+GEX	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	DTC	S3	2023
+VGC	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	DTC	S3	2023
+VHL	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	DTC	S3	2023
+VSC	subsidiary	Công ty Cổ phần Đầu tưDịch vụ và Phát triển Xanh	dautudichvuvaphattrienxanh	GIC	S3	2023
+DIG	associate	Công ty CP Xây dựng DIC Holdings	xaydungdicholdings	DC4	S3	2024
+GEX	subsidiary	Công ty Cổ phần Điện lực GELEX	dienlucgelex	GEE	S3	2024
+GEX	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	DTC	S3	2024
+SAB	associate	Công ty Cổ phần Kinh doanh	kinhdoanh	TMB	S3	2024
+VGC	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	DTC	S3	2024
+VHL	associate	Công ty Cổ phần Viglacera Đông Triêu	viglaceradongtrieu	DTC	S3	2024
+VSC	subsidiary	Công ty Cổ phần Đầu tư Dịch vụ và Phát triển Xanh	dautudichvuvaphattrienxanh	GIC	S3	2024

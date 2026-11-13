@@ -1,0 +1,39 @@
+{
+ "decision": "D75",
+ "commit": "d0a82a6-dirty",
+ "excluded_files": {
+  "questions.jsonl": 270,
+  "questions_neg.jsonl": 120,
+  "questions_d70.jsonl": 40,
+  "gate_valid.jsonl": 3900,
+  "fewshot.jsonl": 9,
+  "pool_d70.jsonl": 180
+ },
+ "seed": 20261113,
+ "filtered": {
+  "1p": 3039,
+  "2p": 1072,
+  "3p": 1851,
+  "2i": 4201,
+  "3i": 3934,
+  "ip": 654,
+  "pi": 1924,
+  "2u": 2408,
+  "up": 516
+ },
+ "after_excluding": {
+  "1p": 2704,
+  "2p": 734,
+  "3p": 1513,
+  "2i": 3871,
+  "3i": 3604,
+  "ip": 316,
+  "pi": 1586,
+  "2u": 2076,
+  "up": 178
+ },
+ "n_questions": {
+  "e1": 40,
+  "e2": 81
+ }
+}

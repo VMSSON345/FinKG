@@ -1,0 +1,89 @@
+# FinHRM stage S1 on FinReflectKG-sub v1 (FinKG; docs/decisions.md D92, protocol of D45-D49 and D52):
+# module L = B2 (GNN-QE-style model with learned relation embeddings, job03a, the prediction tier of the
+# question-answering system, D59 (3)), frozen; only the controller (module H) and the H->L map cond_proj
+# are trained. Same file as configs/exp/finhrm_s1_fb15k237.yaml except the relation model (LearnedRelations
+# instead of RelNBFNet) and the rule file (rules are off, D53). Valid only; the test split is never read.
+# Run: scripts/train_query.py -c <this> -s 0 --run-dir outputs/runs/<name> --dataset FinReflectKGSubLogicalQuery \
+#      --data_root data/finreflectkg_sub --num_rel 34 --gpus "[0]" \
+#      --valid_split configs/eval/finreflectkg_sub_v1_valid_split.json --qe_ckpt <B2 ckpt/best.pt>
+output_dir: {{ output_dir }}
+
+dataset:
+  class: {{ dataset }}
+  root: {{ data_root }}
+
+model:
+  class: FinHRM
+  model:
+    class: Ultra
+    relation_model:
+      class: LearnedRelations
+      num_relation: {{ num_rel }}
+      input_dim: 64
+    entity_model:
+      class: QueryNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+  logic: product
+  dropout_ratio: 0.25
+  threshold: 0.0
+  more_dropout: 0.0
+  finhrm:                      # D47-D49; ablation flags
+    use_h_module: yes          # no = pass 1 only = B2
+    controller: hrm            # hrm (z_L fast, z_H slow) | trm (one state, D49)
+    M: 2                       # segments (deep supervision; max segments with act)
+    N: 2                       # H cycles per segment
+    T: 2                       # L passes per cycle
+    act: yes                   # no = always M segments at inference
+    act_loss_weight: 1.0
+    min_segments: 1
+    cond_dim: 64
+    d_model: 128
+    n_layers: 2
+    n_heads: 4
+    dropout: 0.0
+    detach_projection_input: no   # D46 (S1)
+    freeze_l: yes                 # D45 (S1), here L = B2
+    rules:
+      mode: "off"                 # D53; quoted: bare off is YAML false
+      file: null
+      body: symbolic
+      K: 3
+      beta: 1.0
+
+task:
+  name: TransductiveInference
+  strict_negative: yes
+  adversarial_temperature: 0.2
+  sample_weight: no
+  metric: [mrr, hits@1, hits@3, hits@10]
+
+optimizer:
+  class: Adam
+  lr: 5.0e-4
+
+train:
+  gpus: {{ gpus }}
+  batch_size: 16                 # micro-batch; effective 32 with grad_accum 2
+  num_epoch: 5                   # 5 x 4000 = 20,000 optimisation steps (D52 (a), D92 (4))
+  batch_per_epoch: 4000
+  log_interval: 100
+
+ultra_ckpt: null
+ultraquery_ckpt: {{ qe_ckpt }}   # B2 ckpt/best.pt (D92 (1)); its "model" entry is an UltraQuery state dict
+
+finhrm:                          # training protocol (D23-D25), as job03a
+  grad_accum: 2
+  val_every: 2000
+  ckpt_every: 500
+  valid_split: {{ valid_split }}
+  select_types: [1p, 2p, 3p, 2i, 3i, ip, pi, 2in, 3in, inp, pin, pni, 2u-DNF, up-DNF]
+  final_eval: [valid_gate]
+  max_steps: 20000               # D92 (4); TRM takes the step count at which FinHRM stopped
+  reference_at_start: yes        # step-0 validation = B2 (reference, not selectable)
+  futility_step: 10000           # stop here unless best >= reference + margin (0 = off)
+  futility_margin: 0.005         # 0.5 MRR point

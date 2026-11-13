@@ -1,0 +1,92 @@
+# FinHRM stage S1 on FB15k-237 (docs/decisions.md D45-D49): module L = ultraquery.pth, frozen; only the
+# controller (module H) and the H->L map cond_proj are trained. Dataset/task/optimiser/protocol as
+# configs/exp/job03a_ultraquery_ft.yaml (D23-D25). Budget, reference, futility stop: D52 (the 50-step
+# cost measurement of commit 2c96ca8 used 10 x 4000 steps and no reference; its MRR is not reported).
+# Run: scripts/train_query.py -c <this> -s 0 --run-dir outputs/runs/<name> --dataset FB15k237LogicalQuery \
+#      --data_root data/external/betae/kg_data --gpus "[0]" --valid_split configs/eval/fb15k237_betae_valid_split.json \
+#      --qe_ckpt third_party/ultra/ckpts/ultraquery.pth
+output_dir: {{ output_dir }}
+
+dataset:
+  class: {{ dataset }}
+  root: {{ data_root }}
+
+model:
+  class: FinHRM
+  model:
+    class: Ultra
+    relation_model:
+      class: RelNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+    entity_model:
+      class: QueryNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+  logic: product
+  dropout_ratio: 0.25
+  threshold: 0.0
+  more_dropout: 0.0
+  finhrm:                      # D47-D49; ablation flags
+    use_h_module: yes          # no = pass 1 only = UltraQuery
+    controller: hrm            # hrm (z_L fast, z_H slow) | trm (one state, D49)
+    M: 2                       # segments (deep supervision; max segments with act)
+    N: 2                       # H cycles per segment
+    T: 2                       # L passes per cycle
+    act: yes                   # no = always M segments at inference
+    act_loss_weight: 1.0
+    min_segments: 1
+    cond_dim: 64
+    d_model: 128
+    n_layers: 2
+    n_heads: 4
+    dropout: 0.0
+    detach_projection_input: no   # D46 (S1)
+    freeze_l: yes                 # D45 (S1)
+    rules:                        # rule paths inside each replay pass (D42 (b) formula); waits for M0c/D44
+      mode: "off"                 # quoted: bare off is YAML false. off | fixed (beta * conf, as an M0c grid point) | learned (module H chooses)
+      file: results/m0/m0c_rules_betae.json   # mined on the train graph (D42 (a)); same rules for +H
+      body: symbolic              # symbolic (SymbolicTraversal) | neural (L o L)
+      K: 3
+      beta: 1.0
+
+task:
+  name: TransductiveInference
+  strict_negative: yes
+  adversarial_temperature: 0.2
+  sample_weight: no
+  metric: [mrr, hits@1, hits@3, hits@10]
+
+optimizer:
+  class: Adam
+  lr: 5.0e-4
+
+train:
+  gpus: {{ gpus }}
+  batch_size: 16                 # micro-batch; effective 32 with grad_accum 2
+  num_epoch: 5                   # 5 x 4000 = 20,000 optimisation steps (D52 (a)); data order as D23, D25
+  batch_per_epoch: 4000
+  log_interval: 100
+
+ultra_ckpt: null
+ultraquery_ckpt: {{ qe_ckpt }}   # third_party/ultra/ckpts/ultraquery.pth (D45)
+
+finhrm:                          # training protocol (D23-D25), as job03a
+  grad_accum: 2
+  val_every: 2000
+  ckpt_every: 500                # D52 amendment (shared server: less work lost when the GPU is taken)
+  valid_split: {{ valid_split }}
+  select_types: [1p, 2p, 3p, 2i, 3i, ip, pi, 2in, 3in, inp, pin, pni, 2u-DNF, up-DNF]
+  final_eval: [valid_gate]
+  max_steps: 20000               # D52 (a); TRM and controls take the step count at which FinHRM stopped
+  reference_at_start: yes        # D52 (c2): step-0 validation = ultraquery.pth (reference, not selectable)
+  futility_step: 10000           # D52 (c2): stop here unless best >= reference + margin (0 = off)
+  futility_margin: 0.005         # D52 amendment: 0.5 MRR point (half the gain threshold of (c1))

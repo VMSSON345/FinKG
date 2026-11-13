@@ -1,0 +1,44 @@
+{
+ "decision": "D78 (4)",
+ "commit": "779c6ea-dirty",
+ "seed": 20261117,
+ "n_main": 8,
+ "n_reserve": 3,
+ "excluded_files": {
+  "data/finlogicqa/en_v1/questions.jsonl": 270,
+  "data/finlogicqa/en_v1/questions_c.jsonl": 54,
+  "data/finlogicqa/en_v1/questions_neg.jsonl": 120,
+  "data/finlogicqa/en_v1/questions_d70.jsonl": 40,
+  "data/finlogicqa/en_v1/gate_valid.jsonl": 3900,
+  "data/finlogicqa/en_v1/fewshot.jsonl": 9,
+  "data/finlogicqa/en_v1/pool_d70.jsonl": 180,
+  "data/finlogicqa/vi_v1/questions_test.jsonl": 121,
+  "data/finlogicqa/vi_v1/questions_tpl_en.jsonl": 900,
+  "data/finlogicqa/en_v1/d77_empty_sample.jsonl": 1230,
+  "results/finlogicqa/vi_v1/cases/chosen.json": 3
+ },
+ "n_excluded": 6732,
+ "filtered_unused": {
+  "1p": 2495,
+  "2p": 525,
+  "3p": 1304,
+  "2i": 3662,
+  "3i": 3395,
+  "ip": 107,
+  "pi": 1374,
+  "2u": 1867,
+  "up": 39,
+  "2in": 3254,
+  "3in": 3597,
+  "inp": 255,
+  "pin": 546
+ },
+ "pool_directed_relations": 31,
+ "n_rows": 143,
+ "n_main_rows": 104,
+ "main_6a_false": 1,
+ "main_6b": {
+  "true": 25,
+  "false": 47
+ }
+}

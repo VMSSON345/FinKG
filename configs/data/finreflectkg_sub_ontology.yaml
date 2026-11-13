@@ -1,0 +1,337 @@
+# Ontology specification of FinReflectKG-sub v1 and the auxiliary set v1_struct (D73).
+# Single source for docs/ontology.md (class hierarchy, relation definitions, intended domain/range,
+# characteristics, competency questions) and for scripts/ontology_stats.py (conformance, symmetry,
+# functionality, competency-question coverage). Draft by Claude, awaiting the user (see the D73 note
+# "hoàn thiện ontology" in docs/decisions.md).
+#
+# Intended domain/range follow the meaning of each relation (audit rubric docs/finreflectkg_audit_rubric.md,
+# D19/D30, and the DSL table of docs/dsl.md), NOT the observed data; they were written after the observed
+# shares of docs/ontology.md 3.2 were known, so conformance is descriptive only (no gate, nothing in the KG
+# is changed). "*" = open side (the meaning does not restrict the family; no conformance is computed).
+
+version: 1
+families_note: >-
+  A node belongs to exactly one family, given by its id prefix (filer = co:). The hierarchy below is
+  conceptual: it is not stored in the KG and no edge is inferred from it.
+
+groups:                       # shorthands used in domain/range
+  org: [filer, company]                  # = class Company (Filer ⊑ Company)
+  agent: [filer, company, authority]     # = class Organization (Company ⊑ Organization, Authority ⊑ Organization)
+
+# Authority ⊑ Organization and no Agent class (D73 note after the review of the draft sections, point A/2).
+# Company and Authority are NOT declared disjoint: the two families are split by node id prefix, not by meaning
+# (counter-example: rating agencies are in authority: because FinReflectKG tags them ORG_REG).
+classes:
+  - {id: Thing, parent: null, label_vi: "thực thể", label_en: "Thing", family: null}
+  - {id: Organization, parent: Thing, label_vi: "tổ chức", label_en: "Organization", family: null,
+     definition_vi: "tổ chức có thể hành động (mua, sở hữu, hợp tác, quản lý): công ty hoặc cơ quan"}
+  - {id: Company, parent: Organization, label_vi: "công ty", label_en: "Company", family: company,
+     definition_vi: "công ty hoặc thương hiệu có tên, kể cả công ty nộp (Filer); họ company: chỉ gồm các công ty không phải công ty nộp"}
+  - {id: Filer, parent: Company, label_vi: "công ty nộp", label_en: "Filer", family: filer,
+     definition_vi: "công ty S&P 500 nộp 10-K có trong FinReflectKG; nút mang mã chứng khoán"}
+  - {id: Authority, parent: Organization, label_vi: "cơ quan", label_en: "Authority", family: authority,
+     definition_vi: "cơ quan quản lý, cơ quan nhà nước; gồm cả hãng xếp hạng vì FinReflectKG gán ORG_REG"}
+  - {id: Place, parent: Thing, label_vi: "địa lý", label_en: "Place", family: place,
+     definition_vi: "quốc gia, bang, thành phố, khu vực"}
+  - {id: Goods, parent: Thing, label_vi: "hàng hóa, dịch vụ", label_en: "Goods", family: goods,
+     definition_vi: "sản phẩm, dịch vụ, nguyên liệu, công nghệ, logistics"}
+  - {id: Event, parent: Thing, label_vi: "sự kiện", label_en: "Event", family: event,
+     definition_vi: "sự kiện, giao dịch, chương trình, rủi ro có tên"}
+  - {id: Market, parent: Thing, label_vi: "thị trường", label_en: "Market", family: market,
+     definition_vi: "nhãn FIN_MARKET của FinReflectKG: trộn sàn, chỉ số và thị trường"}
+  - {id: Exchange, parent: Market, label_vi: "sàn niêm yết", label_en: "Exchange", family: exchange,
+     definition_vi: "sàn giao dịch chứng khoán (v1_struct); không gộp với nút market: của v1"}
+  - {id: Classification, parent: Thing, label_vi: "phân ngành", label_en: "Classification", family: null}
+  - {id: FreeSector, parent: Classification, label_vi: "ngành tự do", label_en: "Free-text sector", family: sector,
+     definition_vi: "nhãn ngành do LLM trích từ văn bản, không theo chuẩn"}
+  - {id: GICSSector, parent: Classification, label_vi: "ngành GICS", label_en: "GICS Sector", family: gics_sector}
+  - {id: GICSSubIndustry, parent: Classification, label_vi: "tiểu ngành GICS", label_en: "GICS Sub-Industry",
+     family: gics_sub_industry}
+
+relations:
+  # chapter3: counterpart in Chapter 3 Table 3.2 of the thesis draft (names as the user reported them; Claude has not
+#   read the draft). match by definition: full / partial (only part of the edges, see note_vi) / none. Assigned after
+#   the edge counts of docs/ontology.md 3.2 were known, so the shares computed by ontology_stats.py are descriptive.
+  # ---- v1 (FinReflectKG, extracted from 10-K text) ------------------------------------------------------
+  acquires:
+    layer: v1
+    chapter3: {names: [acquired], match: full}
+    definition_vi: "a mua (đã mua hoặc đã ký thỏa thuận mua) b hoặc tài sản/mảng của b"
+    domain: [org]
+    range: [org, goods]
+    characteristics: []
+  announces:
+    layer: v1
+    chapter3: {names: [], match: none}
+    definition_vi: "a công bố b (sản phẩm, giao dịch, chương trình, kết quả, kế hoạch)"
+    domain: [agent]
+    range: [event, goods]
+    characteristics: []
+  causes_shortage_of:
+    layer: v1
+    chapter3: {names: [], match: none}
+    definition_vi: "a (sự kiện, yếu tố) gây thiếu hụt b"
+    domain: ["*"]
+    range: [goods]
+    characteristics: []
+  competes_with:
+    layer: v1
+    chapter3: {names: [competitor_of], match: full}
+    definition_vi: "a cạnh tranh với b (đối thủ được nêu tên)"
+    domain: [org]
+    range: [org]
+    characteristics: [symmetric_meaning]
+  depends_on:
+    layer: v1
+    chapter3: {names: [supplier_of⁻¹, customer_of⁻¹], match: partial, note_vi: "chỉ khi đuôi là công ty (nhà cung cấp hoặc khách hàng lớn, D19); đầu vào, công nghệ, hạ tầng không có"}
+    definition_vi: "a dùng hoặc phụ thuộc vào b (nhà cung cấp, đầu vào, công nghệ, hạ tầng, khách hàng lớn) (D19)"
+    domain: [org]
+    range: [org, goods, authority]
+    range_note_vi: "authority: khách hàng lớn có thể là cơ quan nhà nước (ORG_GOV)"
+    characteristics: []
+  has_stake_in:
+    layer: v1
+    chapter3: {names: [has_stake_in], match: full, note_vi: "Chương 3 kèm tỷ lệ nếu có; KG không có tỷ lệ; dữ liệu chỉ 0,69 cạnh có đuôi thuộc miền dự định (3.4)"}
+    definition_vi: "a sở hữu vốn hoặc lợi ích sở hữu trong b (công ty con, liên doanh, khoản đầu tư cổ phần); không tỷ lệ"
+    domain: [org]
+    range: [org]
+    characteristics: [not_transitive]
+    note_vi: "tỷ lệ sở hữu gián tiếp là tích các tỷ lệ, không bắc cầu (CLAUDE.md mục 8)"
+  impacted_by:
+    layer: v1
+    chapter3: {names: [], match: none, note_vi: "gần exposed_to_risk nhưng khác nghĩa (đuôi chủ yếu là sự kiện; RiskFactor bỏ ở D8), không tính"}
+    definition_vi: "a chịu tác động của b (sự kiện, rủi ro, yếu tố); gồm rủi ro giả định (D30)"
+    domain: ["*"]
+    range: ["*"]
+    characteristics: []
+    inverse_of_m2: impacts          # D91: merged only at level M2 (by the meaning of the names; the data does not support it)
+  impacts:
+    layer: v1
+    chapter3: {names: [], match: none}
+    definition_vi: "a tác động tới b"
+    domain: ["*"]
+    range: ["*"]
+    characteristics: []
+    inverse_of_m2: impacted_by
+    inverse_canonical: true
+    note_vi: "trong dữ liệu nguồn không phải nghịch đảo của impacted_by (PCA 0,001, docs/system.md); D91 gộp hai quan hệ ở mức M2 theo nghĩa của tên; mẫu kiểm D91 (d): cạnh impacts gốc chỉ đúng 5/30 (một lượt đọc, do mô hình, không có người)"
+  invests_in:
+    layer: v1
+    chapter3: {names: [invests_in], match: full, note_vi: "nhóm Đầu tư của Bảng 3.2 (người dùng quyết thêm 2026-11-06); không hàm ý sở hữu; H3 dùng quan hệ này"}
+    definition_vi: "a bỏ vốn vào b (dự án, khu vực, công nghệ, công ty)"
+    domain: [org]
+    range: [org, goods, place]
+    characteristics: []
+  involved_in:
+    layer: v1
+    chapter3: {names: [involved_in], match: full, note_vi: "khớp theo định nghĩa (Company → Event); dữ liệu chỉ 0,41 đuôi là sự kiện, 0,46 là công ty (3.4)"}
+    definition_vi: "a là một bên trong b (vụ kiện, sự kiện, chương trình, giao dịch)"
+    domain: [agent]
+    range: [event]
+    characteristics: []
+  member_of:
+    layer: v1
+    chapter3: {names: [listed_on], match: partial, note_vi: "chỉ khi đuôi là sàn; chỉ số, hiệp hội, tập đoàn không có"}
+    definition_vi: "a là thành viên của b (chỉ số, hiệp hội, tập đoàn, mạng lưới)"
+    domain: [org]
+    range: [market, org, authority]
+    range_note_vi: "hiệp hội có thể mang nhãn ORG (company) hoặc ORG_REG (authority)"
+    characteristics: []
+  operates_in:
+    layer: v1
+    chapter3: {names: [operates_in], match: full}
+    definition_vi: "a có hoạt động (cơ sở, bán hàng, kinh doanh) tại địa điểm, thị trường hoặc ngành b"
+    domain: [org]
+    range: [place, market, sector]
+    characteristics: []
+  partners_with:
+    layer: v1
+    chapter3: {names: [partner_of], match: full}
+    definition_vi: "a hợp tác, liên minh, liên doanh với b (không gồm mua bán, thuê thuần túy)"
+    domain: [org]
+    range: [agent]
+    range_note_vi: "đối tác có thể là cơ quan nhà nước"
+    characteristics: [symmetric_meaning]
+  produces:
+    layer: v1
+    chapter3: {names: [produces], match: full}
+    definition_vi: "a sản xuất, phát triển hoặc cung cấp b như sản phẩm của mình"
+    domain: [org]
+    range: [goods]
+    characteristics: []
+  regulates:
+    layer: v1
+    chapter3: {names: [regulated_by⁻¹], match: partial, note_vi: "chỉ khi đuôi là công ty (Bảng 3.2: Company → RegulatoryBody)"}
+    definition_vi: "a (cơ quan) quản lý, giám sát, cấp phép cho b; chiều sửa ở D18"
+    domain: [authority]
+    range: ["*"]
+    characteristics: []
+    inverse_of: subject_to          # D91: converse axiom read by finhrm.kg.merged (levels M1, M2)
+    inverse_canonical: true         # canonical member of the pair: the other one is rewritten with it
+  subject_to:
+    layer: v1
+    chapter3: {names: [regulated_by], match: partial, note_vi: "chỉ khi đuôi là cơ quan; luật, quy định, thuế không có"}
+    definition_vi: "a chịu sự điều chỉnh của b (cơ quan; luật, quy định, thuế không có họ nút riêng)"
+    domain: [org]
+    range: [authority]
+    characteristics: []
+    inverse_of: regulates
+  supplies:
+    layer: v1
+    chapter3: {names: [supplier_of, customer_of⁻¹], match: partial, note_vi: "chỉ khi đuôi là công ty; đuôi là sản phẩm (D30) không có"}
+    definition_vi: "a cung cấp hàng hóa, dịch vụ cho b, hoặc b là sản phẩm a cung cấp (D30)"
+    domain: [org]
+    range: [org, goods]
+    characteristics: []
+  # ---- v1_struct (structured sources, D73) --------------------------------------------------------------
+  in_gics_sector:
+    layer: v1_struct
+    chapter3: {names: [in_sector], match: full, note_vi: "Chương 3 dùng một quan hệ in_sector cho mọi cấp"}
+    definition_vi: "ngành GICS của công ty nộp a theo Wikipedia, revision mới nhất trước 2025-01-01 (quyết định (f))"
+    domain: [filer]
+    range: [gics_sector]
+    characteristics: [functional]
+  in_gics_sub_industry:
+    layer: v1_struct
+    chapter3: {names: [in_sector], match: full, note_vi: "Chương 3 dùng một quan hệ in_sector cho mọi cấp"}
+    definition_vi: "tiểu ngành GICS của công ty nộp a, cùng revision với ngành"
+    domain: [filer]
+    range: [gics_sub_industry]
+    characteristics: [functional]
+  sub_industry_of:
+    layer: v1_struct
+    chapter3: {names: [sub_sector_of], match: full}
+    definition_vi: "tiểu ngành a thuộc ngành b (đồng xuất hiện trong bảng)"
+    domain: [gics_sub_industry]
+    range: [gics_sector]
+    characteristics: [functional]
+  listed_on:
+    layer: v1_struct
+    chapter3: {names: [listed_on], match: full}
+    definition_vi: "a niêm yết trên sàn b, suy từ template cột Symbol của Wikipedia"
+    domain: [filer]
+    range: [exchange]
+    characteristics: [functional_in_data]
+    note_vi: "hàm theo cách dựng (một template mỗi dòng), không hàm trong thực tế (niêm yết kép: FDS, VZ)"
+  has_subsidiary:
+    layer: candidates
+    chapter3: {names: [has_subsidiary], match: full, note_vi: "chỉ ứng viên, không trong tập cạnh"}
+    definition_vi: "b là công ty con hợp nhất, trực tiếp hoặc gián tiếp, của a"
+    # Evidence criterion, kept apart from the meaning (D73 note after the review of the draft sections, point 1).
+    # The D73 (8)(b) audit criterion is quoted verbatim; only the presentation changed.
+    evidence_vi: >-
+      Bằng chứng: một dòng Exhibit 21 ("Subsidiaries of the registrant", Reg S-K Item 601(b)(21)) trong một 10-K
+      do a nộp trong cửa sổ D73 (nộp 2022–2025, kỳ kết thúc ≤ 2024-12-31), nối được vào nút b của v1.
+      Tiêu chí chấm D73 (8)(b), nguyên văn (nhãn đổi thành correct / incorrect / insufficient_info theo ghi chú
+      D73 (8)(i), nghĩa không đổi): `dung` khi ít nhất một dòng EX-21 của cặp gọi tên chính tổ chức mà nút b chỉ
+      trong ngữ cảnh 10-K của v1 (cho phép khác hậu tố pháp lý, dấu câu, viết hoa); `sai` khi nút b chỉ tổ chức
+      khác (trùng tên, nhầm thương hiệu/công ty mẹ, ví dụ "Chubb (NI) Limited" ↔ Chubb bảo hiểm, công ty con theo
+      quốc gia "X (China) Co." ↔ nút công ty X) hoặc dòng không phải tên công ty con; `khong_du_thong_tin` khi
+      không quyết được từ dòng EX-21 và ngữ cảnh.
+    domain: [filer]
+    range: [org]
+    characteristics: [transitive_meaning]
+    note_vi: "trượt cổng D73 (8) (0,66 / 0,82); chỉ ở processed/has_subsidiary_candidates.tsv, không trong tập cạnh"
+
+# Relation names not stored in the KG under that name. chapter3_absent: names of Chapter 3 Table 3.2 (some have a
+# KG counterpart under another name, see chapter3 above); proposal_only: names only in the thesis proposal
+# (đề cương, CLAUDE.md mục 8), not in Chapter 3 (associate_of became affiliate_of, subsidiary_of became has_subsidiary).
+chapter3_absent: [affiliate_of, major_shareholder_of, customer_of, exposed_to_risk, ceo_of, cfo_of, board_member_of,
+                  in_sector, sub_sector_of, supplier_of, acquired, partner_of, competitor_of, regulated_by]
+proposal_only: [subsidiary_of, associate_of, controls, in_group, major_supplier_of, major_customer_of, chairman_of,
+                audited_by, borrows_from, headquartered_in, group_exposed_to, supply_risk]
+
+# Competency questions. source: system = query types the system answers (FinLogicQA, D63/D68);
+# v1_struct = questions the auxiliary set adds; chapter3 = relations and rules of Chapter 3 (Tables 3.2, 3.3). The list is
+# chosen by hand, so the coverage counts describe this list, not the field.
+competency_questions:
+  - {id: CQ01, source: system, type: 1p, question_vi: "Intel nêu những đối thủ cạnh tranh nào?",
+     dsl: '?Y . competes_with("Intel", Y)'}
+  - {id: CQ02, source: system, type: 2p, question_vi: "Công ty nào cung cấp cho các đối thủ của Intel?",
+     dsl: '?Y . ∃X : competes_with("Intel", X) ∧ supplies(Y, X)'}
+  - {id: CQ03, source: system, type: 2i, question_vi: "Công ty nào vừa hoạt động ở Đức vừa phụ thuộc vào lithium?",
+     dsl: '?Y . operates_in(Y, "Germany") ∧ depends_on(Y, "lithium")'}
+  - {id: CQ04, source: system, type: 2i, question_vi: "Công ty nào chịu sự quản lý của FERC và chịu tác động của COVID-19?",
+     dsl: '?Y . regulates("FERC", Y) ∧ impacted_by(Y, "COVID-19")'}
+  - {id: CQ05, source: system, type: 2in, question_vi: "Công ty nào chịu tác động của COVID-19 nhưng không hoạt động ở Trung Quốc?",
+     dsl: '?Y . impacted_by(Y, "COVID-19") ∧ ¬ operates_in(Y, "China")'}
+  - {id: CQ06, source: system, type: 2p, question_vi: "Các công ty mà Apple nắm cổ phần sản xuất những gì?",
+     dsl: '?Y . ∃X : has_stake_in("Apple", X) ∧ produces(X, Y)'}
+  - {id: CQ07, source: v1_struct, type: 2i, question_vi: "Công ty nào thuộc tiểu ngành GICS Semiconductors và là đối thủ Intel nêu tên?",
+     dsl: '?Y . in_gics_sub_industry(Y, "Semiconductors") ∧ competes_with("Intel", Y)'}
+  - {id: CQ08, source: v1_struct, type: 2i, question_vi: "Công ty ngành GICS Financials nào niêm yết trên Nasdaq?",
+     dsl: '?Y . in_gics_sector(Y, "Financials") ∧ listed_on(Y, "Nasdaq")'}
+  - {id: CQ09, source: chapter3, type: 1p, question_vi: "Berkshire Hathaway có những công ty con nào?",
+     dsl: '?Y . has_subsidiary("Berkshire Hathaway", Y)'}
+  - {id: CQ10, source: chapter3, type: 1p, question_vi: "Ai là cổ đông lớn (trên 5%) của Apple?",
+     dsl: '?Y . major_shareholder_of(Y, "Apple")'}
+  - {id: CQ11, source: chapter3, type: pin,
+     question_vi: "Những công ty con của các nhà cung cấp cho Apple không thuộc tiểu ngành Bán dẫn là công ty nào? (ví dụ pin, Chương 3 mục 3.3.2)",
+     dsl: '?Y . ∃X : supplies(X, "Apple") ∧ has_subsidiary(X, Y) ∧ ¬ in_gics_sub_industry(Y, "Semiconductors")',
+     note_vi: "nguyên văn bản thảo dùng supplier_of và in_sector(Y, Semiconductors); Semiconductors là tiểu ngành GICS. Nhãn GICS chỉ có cho công ty nộp, nên với Y là nút company: vế phủ định luôn đúng vì thiếu nhãn"}
+  - {id: CQ12, source: chapter3, type: 1p, question_vi: "Ai là CEO của Apple?", dsl: '?Y . ceo_of(Y, "Apple")'}
+  - {id: CQ13, source: chapter3, type: 1p, question_vi: "Công ty liên kết của Apple là những công ty nào?",
+     dsl: '?Y . affiliate_of(Y, "Apple")'}
+  - {id: CQ14, source: chapter3, type: 1p, question_vi: "Khách hàng (là công ty) của Skyworks là những công ty nào?",
+     dsl: '?Y . supplies("Skyworks", Y)',
+     note_vi: "customer_of(Y, Skyworks) biểu diễn một phần bằng supplies với đuôi là công ty; phần khác nằm ở depends_on (D19)"}
+  - {id: CQ15, source: chapter3, type: 2p, question_vi: "Tập đoàn nào có công ty con chịu rủi ro lãi suất (luật R9)?",
+     dsl: '?Y . ∃X : exposed_to_risk(X, "interest rate risk") ∧ has_subsidiary(Y, X)'}
+
+# FIBO alignment (user agreed, 2026-11-06). IRIs read from the official FIBO release master_2026Q3 (GitHub tag,
+# 2026-10-20) and its viewer API; FIBO now imports OMG Commons (cmns-*) for organizations, locations, regulators,
+# classifiers, collections. Written as SKOS mapping properties only (no FIBO axiom imported). match: exact / close /
+# broader (FIBO term broader than ours) / narrower / related. Ours without a mapping: Market (mixed bucket; FIBO
+# has Exchange and EquityIndex but no market class), FreeSector, acquires, depends_on, competes_with, partners_with,
+# announces, impacted_by, impacts, causes_shortage_of; involved_in is the inverse of fibo-fnd-rel-rel:involves
+# (SKOS cannot express an inverse, note only).
+fibo_alignment:
+  release: master_2026Q3
+  prefixes:
+    fibo-be-le-cb: "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/"
+    fibo-be-oac-cctl: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/"
+    fibo-fnd-pas-pas: "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/"
+    fibo-fnd-dt-oc: "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/"
+    fibo-fnd-arr-cls: "https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/"
+    fibo-fnd-rel-rel: "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/"
+    fibo-fbc-fi-fi: "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/"
+    fibo-fbc-fct-mkt: "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/"
+    fibo-sec-sec-lst: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/"
+    fibo-sec-sec-cls: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/"
+    cmns-org: "https://www.omg.org/spec/Commons/Organizations/"
+    cmns-rga: "https://www.omg.org/spec/Commons/RegulatoryAgencies/"
+    cmns-loc: "https://www.omg.org/spec/Commons/Locations/"
+    cmns-cls: "https://www.omg.org/spec/Commons/Classifiers/"
+    cmns-col: "https://www.omg.org/spec/Commons/Collections/"
+  mappings:
+    - {ours: Company, match: close, fibo_iri: "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+       note_vi: "LegalEntity hơi rộng hơn; Corporation/StockCorporation (fibo-be-le-cb) hẹp hơn"}
+    - {ours: Filer, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/PubliclyHeldCompany",
+       note_vi: "FIBO: corporation whose shares are traded and held publicly; Filer còn yêu cầu nộp 10-K, thuộc S&P 500"}
+    - {ours: Authority, match: close, fibo_iri: "https://www.omg.org/spec/Commons/RegulatoryAgencies/RegulatoryAgency",
+       note_vi: "FIBO mô hình là vai trò; hãng xếp hạng trong họ authority gần CreditRatingAgency (Provisional)"}
+    - {ours: Place, match: close, fibo_iri: "https://www.omg.org/spec/Commons/Locations/GeopoliticalEntity",
+       note_vi: "place: trộn quốc gia, bang, thành phố, khu vực"}
+    - {ours: Goods, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Product",
+       note_vi: "Product chỉ là hàng hóa; dịch vụ là cmns-org:Service"}
+    - {ours: Event, match: broader, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/Occurrence"}
+    - {ours: Exchange, match: exact, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/Exchange"}
+    - {ours: Classification, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/IndustrySectorClassifier"}
+    - {ours: GICSSector, match: broader, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/GlobalIndustryClassificationStandardsClassifier",
+       note_vi: "FIBO có một lớp GICS cho cả bốn cấp, không có lớp con theo cấp, không có cá thể mã GICS"}
+    - {ours: GICSSubIndustry, match: broader, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/GlobalIndustryClassificationStandardsClassifier"}
+    - {ours: has_stake_in, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/holdsSharesIn",
+       note_vi: "FIBO: Shareholder → Issuer (vai trò); tỷ lệ ở mẫu n-ngôi EntityOwnership"}
+    - {ours: has_subsidiary, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasSubsidiary",
+       note_vi: "FIBO định nghĩa theo sở hữu ≥ 50%; ta theo danh sách công ty con hợp nhất (EX-21), có thể dưới 50%"}
+    - {ours: regulates, match: exact, fibo_iri: "https://www.omg.org/spec/Commons/RegulatoryAgencies/regulates"}
+    - {ours: member_of, match: broader, fibo_iri: "https://www.omg.org/spec/Commons/Collections/isMemberOf",
+       note_vi: "thành viên chỉ số trong FIBO đi qua chứng khoán (BasketConstituent)"}
+    - {ours: listed_on, match: related, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/isTradedOn",
+       note_vi: "FIBO: ListedSecurity → Exchange; đường đi công ty ← isIssuedBy – chứng khoán – isTradedOn → sàn"}
+    - {ours: in_gics_sector, match: broader, fibo_iri: "https://www.omg.org/spec/Commons/Classifiers/isClassifiedBy"}
+    - {ours: in_gics_sub_industry, match: broader, fibo_iri: "https://www.omg.org/spec/Commons/Classifiers/isClassifiedBy"}
+    - {ours: operates_in, match: broader, fibo_iri: "https://www.omg.org/spec/Commons/Locations/hasLocation"}
+    - {ours: supplies, match: related, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/supplies",
+       note_vi: "FIBO: Supplier → Product; ta gồm cả nhà cung cấp → khách hàng"}
+    - {ours: produces, match: close, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/produces"}

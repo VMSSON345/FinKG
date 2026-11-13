@@ -1,0 +1,133 @@
+{
+  "decision": "D93 addendum (ad)-(af)",
+  "seed": 20261120,
+  "n": 24,
+  "reserves_per_stratum": 3,
+  "listing_sha256": "7cb7de4730131caab28db6d6b9dfef51287f900f9f71e37752500e96470f5924",
+  "population": {
+    "HOSE/consolidated": 167,
+    "HOSE/other": 93,
+    "HNX/consolidated": 59,
+    "HNX/other": 167
+  },
+  "population_excluded": {
+    "core": 130,
+    "dev_tickers_listed": 2,
+    "listed_without_2024_dir": 79
+  },
+  "allocation": {
+    "HOSE/consolidated": 9,
+    "HOSE/other": 4,
+    "HNX/consolidated": 7,
+    "HNX/other": 4
+  },
+  "strata_order": [
+    "HOSE/consolidated",
+    "HOSE/other",
+    "HNX/consolidated",
+    "HNX/other"
+  ],
+  "sample": {
+    "HOSE/consolidated": {
+      "main": [
+        "SAM",
+        "ASP",
+        "HTN",
+        "STK",
+        "PET",
+        "HTG",
+        "SJD",
+        "HVN",
+        "CDC"
+      ],
+      "reserve": [
+        "TIP",
+        "ITC",
+        "SHI"
+      ]
+    },
+    "HOSE/other": {
+      "main": [
+        "HRC",
+        "DMC",
+        "SZL",
+        "SHP"
+      ],
+      "reserve": [
+        "SPM",
+        "SMA",
+        "SFC"
+      ]
+    },
+    "HNX/consolidated": {
+      "main": [
+        "S99",
+        "THB",
+        "HDA",
+        "KSV",
+        "DNP",
+        "SJ1",
+        "TTT"
+      ],
+      "reserve": [
+        "AAV",
+        "VSA",
+        "VC6"
+      ]
+    },
+    "HNX/other": {
+      "main": [
+        "ATS",
+        "V21",
+        "ADC",
+        "DHP"
+      ],
+      "reserve": [
+        "DP3",
+        "TDT",
+        "SMN"
+      ]
+    }
+  },
+  "test_tickers": [
+    "ADC",
+    "ASP",
+    "ATS",
+    "CDC",
+    "DHP",
+    "DMC",
+    "DNP",
+    "HDA",
+    "HRC",
+    "HTG",
+    "HTN",
+    "HVN",
+    "KSV",
+    "PET",
+    "S99",
+    "SAM",
+    "SHP",
+    "SJ1",
+    "SJD",
+    "STK",
+    "SZL",
+    "THB",
+    "TTT",
+    "V21"
+  ],
+  "reserve_tickers": [
+    "AAV",
+    "DP3",
+    "ITC",
+    "SFC",
+    "SHI",
+    "SMA",
+    "SMN",
+    "SPM",
+    "TDT",
+    "TIP",
+    "VC6",
+    "VSA"
+  ],
+  "note": "Main and reserve tickers are excluded from every trial run until the measurement; a reserve replaces a main ticker of the same stratum (in draw order) only when the main ticker has no usable audited annual financial statements for FY2024."
+}

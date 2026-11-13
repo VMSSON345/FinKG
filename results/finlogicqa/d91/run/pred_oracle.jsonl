@@ -1,0 +1,156 @@
+{"qid": "d78-1p#1702", "type": "1p", "pred_dsl": "?Y . operates_in(\"Steel Dynamics\", Y)"}
+{"qid": "d78-1p#2402", "type": "1p", "pred_dsl": "?Y . depends_on(Y, \"West Africa\")"}
+{"qid": "d78-1p#426", "type": "1p", "pred_dsl": "?Y . produces(\"Baker Hughes\", Y)"}
+{"qid": "d78-2p#205", "type": "2p", "pred_dsl": "?Y . ∃X : involved_in(X, Y) ∧ regulates(X, \"M&T Bank\")"}
+{"qid": "d78-2p#322", "type": "2p", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Addison, Il\")"}
+{"qid": "d78-2p#363", "type": "2p", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Dj Basin\")"}
+{"qid": "d78-3p#379", "type": "3p", "pred_dsl": "?Y . ∃X, Z : impacted_by(X, Y) ∧ has_stake_in(X, Z) ∧ subject_to(\"Dexcom\", Z)"}
+{"qid": "d78-3p#1099", "type": "3p", "pred_dsl": "?Y . ∃X, Z : partners_with(X, Y) ∧ supplies(X, Z) ∧ produces(\"W. R. Berkley Corporation\", Z)"}
+{"qid": "d78-3p#255", "type": "3p", "pred_dsl": "?Y . ∃X, Z : impacted_by(X, Y) ∧ produces(X, Z) ∧ involved_in(\"CBRE Group\", Z)"}
+{"qid": "d78-2i#2145", "type": "2i", "pred_dsl": "?Y . operates_in(\"MGM Resorts\", Y) ∧ operates_in(\"Caesars Entertainment\", Y)"}
+{"qid": "d78-2i#558", "type": "2i", "pred_dsl": "?Y . invests_in(\"Bristol Myers Squibb\", Y) ∧ has_stake_in(\"Bristol Myers Squibb\", Y)"}
+{"qid": "d78-2i#1150", "type": "2i", "pred_dsl": "?Y . operates_in(\"Consolidated Edison\", Y) ∧ operates_in(\"CSX Corporation\", Y)"}
+{"qid": "d78-3i#345", "type": "3i", "pred_dsl": "?Y . operates_in(\"Avery Dennison\", Y) ∧ depends_on(\"Fastenal\", Y) ∧ invests_in(\"ResMed\", Y)"}
+{"qid": "d78-3i#415", "type": "3i", "pred_dsl": "?Y . impacted_by(\"Franklin Resources\", Y) ∧ impacted_by(\"Cummins\", Y) ∧ subject_to(\"West Pharmaceutical Services\", Y)"}
+{"qid": "d78-3i#2506", "type": "3i", "pred_dsl": "?Y . has_stake_in(\"Regency Centers\", Y) ∧ depends_on(\"Simon Property Group\", Y) ∧ partners_with(\"Simon Property Group\", Y)"}
+{"qid": "d78-ip#68", "type": "ip", "pred_dsl": "?Y . ∃X : has_stake_in(X, Y) ∧ operates_in(X, \"Germany\") ∧ partners_with(\"Phillips 66\", X)"}
+{"qid": "d78-ip#103", "type": "ip", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ operates_in(X, \"Financial Service\") ∧ has_stake_in(X, \"North America\")"}
+{"qid": "d78-ip#23", "type": "ip", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ competes_with(\"Electronic Arts\", X) ∧ competes_with(\"IBM\", X)"}
+{"qid": "d78-pi#1319", "type": "pi", "pred_dsl": "?Y . ∃X : has_stake_in(X, Y) ∧ depends_on(X, \"Digital Economy\") ∧ has_stake_in(\"Southern Company\", Y)"}
+{"qid": "d78-pi#573", "type": "pi", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"ASIA\") ∧ depends_on(\"Baker Hughes\", Y)"}
+{"qid": "d78-pi#540", "type": "pi", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"Africa\") ∧ operates_in(\"Federal Realty Investment Trust\", Y)"}
+{"qid": "d78-2u#139", "type": "2u", "pred_dsl": "?Y . competes_with(\"Albemarle Corporation\", Y) ∨ competes_with(\"PPG Industries\", Y)"}
+{"qid": "d78-2u#979", "type": "2u", "pred_dsl": "?Y . produces(\"Intuitive Surgical\", Y) ∨ produces(\"Ecolab\", Y)"}
+{"qid": "d78-2u#1292", "type": "2u", "pred_dsl": "?Y . produces(\"Nucor\", Y) ∨ produces(\"Steris\", Y)"}
+{"qid": "d78-up#25", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (competes_with(\"J.M. Smucker Company (The)\", X) ∨ partners_with(\"J.M. Smucker Company (The)\", X))"}
+{"qid": "d78-up#24", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (competes_with(X, \"Rockwell Automation\") ∨ operates_in(X, \"Odense, Denmark\"))"}
+{"qid": "d78-up#34", "type": "up", "pred_dsl": "?Y . ∃X : supplies(Y, X) ∧ (produces(\"Russia\", X) ∨ supplies(\"Genuine Parts Company\", X))"}
+{"qid": "d78-2in#1781", "type": "2in", "pred_dsl": "?Y . depends_on(\"Kenvue\", Y) ∧ ¬has_stake_in(\"Kenvue\", Y)"}
+{"qid": "d78-2in#758", "type": "2in", "pred_dsl": "?Y . operates_in(\"CenterPoint Energy\", Y) ∧ ¬depends_on(\"Targa Resources\", Y)"}
+{"qid": "d78-2in#2414", "type": "2in", "pred_dsl": "?Y . operates_in(\"Prudential Financial\", Y) ∧ ¬operates_in(\"Citigroup\", Y)"}
+{"qid": "d78-3in#2209", "type": "3in", "pred_dsl": "?Y . impacted_by(\"Moderna\", Y) ∧ impacted_by(\"Kroger\", Y) ∧ ¬depends_on(\"Idexx Laboratories\", Y)"}
+{"qid": "d78-3in#781", "type": "3in", "pred_dsl": "?Y . operates_in(\"Campbell's\", Y) ∧ operates_in(\"FactSet\", Y) ∧ ¬operates_in(\"Honeywell Technologies\", Y)"}
+{"qid": "d78-3in#1244", "type": "3in", "pred_dsl": "?Y . depends_on(\"Eversource Energy\", Y) ∧ produces(\"CenterPoint Energy\", Y) ∧ ¬depends_on(\"PPL Corporation\", Y)"}
+{"qid": "d78-inp#239", "type": "inp", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Southampton, Uk\") ∧ ¬operates_in(X, \"Woodbridge, Va\")"}
+{"qid": "d78-inp#7", "type": "inp", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ regulates(\"FSB\", X) ∧ ¬operates_in(X, \"Tokyo\")"}
+{"qid": "d78-inp#232", "type": "inp", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ operates_in(X, \"Raleigh\") ∧ ¬operates_in(X, \"Tustin, Ca\")"}
+{"qid": "d78-pin#136", "type": "pin", "pred_dsl": "?Y . ∃X : produces(X, Y) ∧ depends_on(X, \"ConocoPhillips\") ∧ ¬produces(\"Phillips 66\", Y)"}
+{"qid": "d78-pin#429", "type": "pin", "pred_dsl": "?Y . ∃X : member_of(X, Y) ∧ operates_in(X, \"New Zealand\") ∧ ¬member_of(\"ResMed\", Y)"}
+{"qid": "d78-pin#225", "type": "pin", "pred_dsl": "?Y . ∃X : impacted_by(X, Y) ∧ partners_with(\"NetApp\", X) ∧ ¬impacted_by(\"Newmont\", Y)"}
+{"qid": "d91-1p#1692", "type": "1p", "pred_dsl": "?Y . supplies(\"Sempra\", Y)"}
+{"qid": "d91-1p#182", "type": "1p", "pred_dsl": "?Y . operates_in(Y, \"U.S. Government\")"}
+{"qid": "d91-1p#1687", "type": "1p", "pred_dsl": "?Y . produces(\"S&P Global\", Y)"}
+{"qid": "d91-1p#2248", "type": "1p", "pred_dsl": "?Y . operates_in(Y, \"Nairobi\")"}
+{"qid": "d91-1p#1702", "type": "1p", "pred_dsl": "?Y . subject_to(\"State Street Corporation\", Y)"}
+{"qid": "d91-1p#1462", "type": "1p", "pred_dsl": "?Y . produces(\"Oneok\", Y)"}
+{"qid": "d91-1p#2176", "type": "1p", "pred_dsl": "?Y . depends_on(Y, \"Hashemite Kingdom Of Jordan\")"}
+{"qid": "d91-1p#1961", "type": "1p", "pred_dsl": "?Y . has_stake_in(\"Xylem Inc.\", Y)"}
+{"qid": "d91-1p#2303", "type": "1p", "pred_dsl": "?Y . operates_in(Y, \"PJM\")"}
+{"qid": "d91-2p#501", "type": "2p", "pred_dsl": "?Y . ∃X : announces(X, Y) ∧ operates_in(X, \"National Security\")"}
+{"qid": "d91-2p#235", "type": "2p", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ partners_with(\"Phillips 66\", X)"}
+{"qid": "d91-2p#52", "type": "2p", "pred_dsl": "?Y . ∃X : impacted_by(X, Y) ∧ subject_to(X, \"Prudential Regulatory Authority\")"}
+{"qid": "d91-2p#115", "type": "2p", "pred_dsl": "?Y . ∃X : supplies(Y, X) ∧ operates_in(\"CVS Health\", X)"}
+{"qid": "d91-2p#158", "type": "2p", "pred_dsl": "?Y . ∃X : impacts(Y, X) ∧ member_of(\"Goldman Sachs\", X)"}
+{"qid": "d91-2p#321", "type": "2p", "pred_dsl": "?Y . ∃X : regulates(Y, X) ∧ depends_on(X, \"Argentina\")"}
+{"qid": "d91-2p#462", "type": "2p", "pred_dsl": "?Y . ∃X : produces(X, Y) ∧ operates_in(X, \"West Region\")"}
+{"qid": "d91-2p#67", "type": "2p", "pred_dsl": "?Y . ∃X : member_of(X, Y) ∧ operates_in(X, \"Virginia\")"}
+{"qid": "d91-2p#167", "type": "2p", "pred_dsl": "?Y . ∃X : depends_on(Y, X) ∧ invests_in(\"Intercontinental Exchange\", X)"}
+{"qid": "d91-3p#17", "type": "3p", "pred_dsl": "?Y . ∃X, Z : operates_in(X, Y) ∧ acquires(X, Z) ∧ impacts(\"CM\", Z)"}
+{"qid": "d91-3p#802", "type": "3p", "pred_dsl": "?Y . ∃X, Z : involved_in(X, Y) ∧ has_stake_in(X, Z) ∧ partners_with(\"Paramount Global\", Z)"}
+{"qid": "d91-3p#893", "type": "3p", "pred_dsl": "?Y . ∃X, Z : produces(X, Y) ∧ competes_with(X, Z) ∧ partners_with(\"Starbucks\", Z)"}
+{"qid": "d91-3p#982", "type": "3p", "pred_dsl": "?Y . ∃X, Z : impacts(X, Y) ∧ depends_on(X, Z) ∧ partners_with(\"Trimble Inc.\", Z)"}
+{"qid": "d91-3p#364", "type": "3p", "pred_dsl": "?Y . ∃X, Z : regulates(Y, X) ∧ partners_with(X, Z) ∧ member_of(\"Dow Inc.\", Z)"}
+{"qid": "d91-3p#1106", "type": "3p", "pred_dsl": "?Y . ∃X, Z : invests_in(X, Y) ∧ depends_on(X, Z) ∧ has_stake_in(\"ExxonMobil\", Z)"}
+{"qid": "d91-3p#1070", "type": "3p", "pred_dsl": "?Y . ∃X, Z : announces(X, Y) ∧ partners_with(X, Z) ∧ competes_with(\"Western Digital\", Z)"}
+{"qid": "d91-3p#1085", "type": "3p", "pred_dsl": "?Y . ∃X, Z : competes_with(X, Y) ∧ invests_in(X, Z) ∧ competes_with(\"Walmart\", Z)"}
+{"qid": "d91-3p#530", "type": "3p", "pred_dsl": "?Y . ∃X, Z : depends_on(X, Y) ∧ regulates(Z, X) ∧ partners_with(\"Hess Corporation\", Z)"}
+{"qid": "d91-2i#2898", "type": "2i", "pred_dsl": "?Y . depends_on(\"Seagate Technology\", Y) ∧ supplies(\"American Electric Power\", Y)"}
+{"qid": "d91-2i#70", "type": "2i", "pred_dsl": "?Y . subject_to(Y, \"SEC\") ∧ subject_to(Y, \"FERC\")"}
+{"qid": "d91-2i#1761", "type": "2i", "pred_dsl": "?Y . depends_on(\"IQVIA\", Y) ∧ depends_on(\"Nasdaq, Inc.\", Y)"}
+{"qid": "d91-2i#3391", "type": "2i", "pred_dsl": "?Y . operates_in(\"West Pharmaceutical Services\", Y) ∧ operates_in(\"Prologis\", Y)"}
+{"qid": "d91-2i#3076", "type": "2i", "pred_dsl": "?Y . operates_in(\"T. Rowe Price\", Y) ∧ operates_in(\"Smurfit Westrock\", Y)"}
+{"qid": "d91-2i#2260", "type": "2i", "pred_dsl": "?Y . supplies(\"Morgan Stanley\", Y) ∧ produces(\"Bank of America\", Y)"}
+{"qid": "d91-2i#25", "type": "2i", "pred_dsl": "?Y . subject_to(Y, \"FCA\") ∧ operates_in(Y, \"Luxembourg\")"}
+{"qid": "d91-2i#1452", "type": "2i", "pred_dsl": "?Y . produces(\"General Dynamics\", Y) ∧ invests_in(\"U.S. Department Of Defense\", Y)"}
+{"qid": "d91-2i#2675", "type": "2i", "pred_dsl": "?Y . produces(\"Qualcomm\", Y) ∧ depends_on(\"Analog Devices\", Y)"}
+{"qid": "d91-3i#2131", "type": "3i", "pred_dsl": "?Y . operates_in(\"Nasdaq, Inc.\", Y) ∧ operates_in(\"Iron Mountain\", Y) ∧ operates_in(\"Deere & Company\", Y)"}
+{"qid": "d91-3i#2171", "type": "3i", "pred_dsl": "?Y . produces(\"Northrop Grumman\", Y) ∧ invests_in(\"United States\", Y) ∧ invests_in(\"Paccar\", Y)"}
+{"qid": "d91-3i#1201", "type": "3i", "pred_dsl": "?Y . operates_in(\"Exelon\", Y) ∧ operates_in(\"AvalonBay Communities\", Y) ∧ operates_in(\"Constellation Energy\", Y)"}
+{"qid": "d91-3i#296", "type": "3i", "pred_dsl": "?Y . operates_in(\"Apollo Global Management\", Y) ∧ operates_in(\"Ameriprise Financial\", Y) ∧ operates_in(\"KKR & Co.\", Y)"}
+{"qid": "d91-3i#38", "type": "3i", "pred_dsl": "?Y . subject_to(Y, \"FDIC\") ∧ regulates(\"Office Of The Comptroller Of The Currency\", Y) ∧ regulates(\"OCC\", Y)"}
+{"qid": "d91-3i#1199", "type": "3i", "pred_dsl": "?Y . depends_on(\"Exelon\", Y) ∧ partners_with(\"Hartford (The)\", Y) ∧ depends_on(\"Constellation Energy\", Y)"}
+{"qid": "d91-3i#2370", "type": "3i", "pred_dsl": "?Y . operates_in(\"Philip Morris International\", Y) ∧ operates_in(\"Fortinet\", Y) ∧ operates_in(\"Oracle Corporation\", Y)"}
+{"qid": "d91-3i#987", "type": "3i", "pred_dsl": "?Y . depends_on(\"Dow Inc.\", Y) ∧ supplies(\"EOG Resources\", Y) ∧ depends_on(\"ConocoPhillips\", Y)"}
+{"qid": "d91-3i#1638", "type": "3i", "pred_dsl": "?Y . impacted_by(\"Iron Mountain\", Y) ∧ impacted_by(\"GE Vernova\", Y) ∧ impacted_by(\"Sherwin-Williams\", Y)"}
+{"qid": "d91-ip#50", "type": "ip", "pred_dsl": "?Y . ∃X : impacts(X, Y) ∧ depends_on(X, \"Canada\") ∧ depends_on(X, \"Alaska\")"}
+{"qid": "d91-ip#60", "type": "ip", "pred_dsl": "?Y . ∃X : impacted_by(X, Y) ∧ depends_on(X, \"France\") ∧ depends_on(X, \"South Africa\")"}
+{"qid": "d91-ip#94", "type": "ip", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"Legal\") ∧ operates_in(X, \"Medicaid Program\")"}
+{"qid": "d91-ip#1", "type": "ip", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ subject_to(X, \"EEI\") ∧ subject_to(X, \"NRC\")"}
+{"qid": "d91-ip#64", "type": "ip", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ operates_in(X, \"GUAM\") ∧ operates_in(X, \"Chile\")"}
+{"qid": "d91-ip#13", "type": "ip", "pred_dsl": "?Y . ∃X : has_stake_in(X, Y) ∧ regulates(\"SEC\", X) ∧ regulates(\"Pcaob\", X)"}
+{"qid": "d91-ip#72", "type": "ip", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ operates_in(X, \"Mexico\") ∧ announces(X, \"Form 8-k\")"}
+{"qid": "d91-ip#24", "type": "ip", "pred_dsl": "?Y . ∃X : announces(X, Y) ∧ subject_to(\"FirstEnergy\", X) ∧ subject_to(\"Brown & Brown\", X)"}
+{"qid": "d91-ip#77", "type": "ip", "pred_dsl": "?Y . ∃X : subject_to(X, Y) ∧ subject_to(X, \"Non-u.s. Jurisdiction\") ∧ operates_in(X, \"West South Central\")"}
+{"qid": "d91-pi#1006", "type": "pi", "pred_dsl": "?Y . ∃X : subject_to(X, Y) ∧ operates_in(X, \"New York\") ∧ subject_to(\"Wynn Resorts\", Y)"}
+{"qid": "d91-pi#895", "type": "pi", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Lancaster, Pennsylvania\") ∧ partners_with(\"Universal Health Services\", Y)"}
+{"qid": "d91-pi#691", "type": "pi", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ operates_in(X, \"Connecticut\") ∧ operates_in(\"Gartner\", Y)"}
+{"qid": "d91-pi#1051", "type": "pi", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ operates_in(X, \"Ontario\") ∧ operates_in(\"TransDigm Group\", Y)"}
+{"qid": "d91-pi#613", "type": "pi", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ operates_in(X, \"Boca Raton, Fl\") ∧ operates_in(\"TransDigm Group\", Y)"}
+{"qid": "d91-pi#60", "type": "pi", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ regulates(\"FDA\", X) ∧ operates_in(\"Regeneron Pharmaceuticals\", Y)"}
+{"qid": "d91-pi#904", "type": "pi", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Little Rock\") ∧ partners_with(\"CenterPoint Energy\", Y)"}
+{"qid": "d91-pi#1230", "type": "pi", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"United States\") ∧ depends_on(\"Carrier Global\", Y)"}
+{"qid": "d91-pi#1053", "type": "pi", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"Orono, Maine\") ∧ depends_on(\"Ameren\", Y)"}
+{"qid": "d91-2u#707", "type": "2u", "pred_dsl": "?Y . impacted_by(\"Diamondback Energy\", Y) ∨ impacted_by(\"Uber\", Y)"}
+{"qid": "d91-2u#913", "type": "2u", "pred_dsl": "?Y . impacted_by(\"Intercontinental Exchange\", Y) ∨ impacted_by(\"Principal Financial Group\", Y)"}
+{"qid": "d91-2u#1281", "type": "2u", "pred_dsl": "?Y . impacted_by(\"Northern Trust\", Y) ∨ impacted_by(\"Prudential Financial\", Y)"}
+{"qid": "d91-2u#842", "type": "2u", "pred_dsl": "?Y . produces(\"Hasbro\", Y) ∨ produces(\"Paycom\", Y)"}
+{"qid": "d91-2u#1562", "type": "2u", "pred_dsl": "?Y . has_stake_in(\"Bio-Techne\", Y) ∨ operates_in(Y, \"Shanghai, China\")"}
+{"qid": "d91-2u#1074", "type": "2u", "pred_dsl": "?Y . depends_on(\"LKQ Corporation\", Y) ∨ partners_with(\"GE Aerospace\", Y)"}
+{"qid": "d91-2u#1425", "type": "2u", "pred_dsl": "?Y . competes_with(\"Royal Caribbean Group\", Y) ∨ competes_with(\"Norwegian Cruise Line Holdings\", Y)"}
+{"qid": "d91-2u#578", "type": "2u", "pred_dsl": "?Y . impacted_by(\"Digital Realty\", Y) ∨ subject_to(\"Norwegian Cruise Line Holdings\", Y)"}
+{"qid": "d91-2u#1439", "type": "2u", "pred_dsl": "?Y . member_of(\"Regions Financial Corporation\", Y) ∨ subject_to(\"Regions Financial Corporation\", Y)"}
+{"qid": "d91-up#6", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (depends_on(\"Broadcom\", X) ∨ competes_with(\"Qualcomm\", X))"}
+{"qid": "d91-up#5", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (partners_with(\"Albemarle Corporation\", X) ∨ operates_in(X, \"SAFI\"))"}
+{"qid": "d91-up#18", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (competes_with(\"PPG Industries\", X) ∨ competes_with(\"DuPont\", X))"}
+{"qid": "d91-up#7", "type": "up", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ (depends_on(X, \"Goldman Sachs\") ∨ has_stake_in(\"Danaher Corporation\", X))"}
+{"qid": "d91-up#20", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (has_stake_in(\"United Airlines Holdings\", X) ∨ partners_with(\"United Airlines Holdings\", X))"}
+{"qid": "d91-up#8", "type": "up", "pred_dsl": "?Y . ∃X : regulates(Y, X) ∧ (partners_with(\"Idexx Laboratories\", X) ∨ regulates(\"Japanese National Tax Service\", X))"}
+{"qid": "d91-up#27", "type": "up", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ (operates_in(X, \"Non-residential Construction\") ∨ operates_in(X, \"Florence, South Carolina\"))"}
+{"qid": "d91-up#4", "type": "up", "pred_dsl": "?Y . ∃X : announces(Y, X) ∧ (involved_in(\"AES Corporation\", X) ∨ announces(\"Invitation Homes\", X))"}
+{"qid": "d91-up#9", "type": "up", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ (competes_with(X, \"Juniper Networks\") ∨ impacts(\"United States\", X))"}
+{"qid": "d91-2in#208", "type": "2in", "pred_dsl": "?Y . impacted_by(\"Assurant\", Y) ∧ ¬depends_on(\"EOG Resources\", Y)"}
+{"qid": "d91-2in#695", "type": "2in", "pred_dsl": "?Y . depends_on(\"Cincinnati Financial\", Y) ∧ ¬produces(\"Chubb Limited\", Y)"}
+{"qid": "d91-2in#3039", "type": "2in", "pred_dsl": "?Y . depends_on(\"Verizon\", Y) ∧ ¬depends_on(\"Digital Realty\", Y)"}
+{"qid": "d91-2in#2885", "type": "2in", "pred_dsl": "?Y . competes_with(\"Uber\", Y) ∧ ¬depends_on(\"C.H. Robinson\", Y)"}
+{"qid": "d91-2in#1818", "type": "2in", "pred_dsl": "?Y . produces(\"Lennox International\", Y) ∧ ¬produces(\"America\", Y)"}
+{"qid": "d91-2in#1073", "type": "2in", "pred_dsl": "?Y . depends_on(\"Everest Group\", Y) ∧ ¬partners_with(\"HP Inc.\", Y)"}
+{"qid": "d91-2in#2037", "type": "2in", "pred_dsl": "?Y . competes_with(\"Microsoft\", Y) ∧ ¬competes_with(\"Marriott International\", Y)"}
+{"qid": "d91-2in#2347", "type": "2in", "pred_dsl": "?Y . operates_in(\"PulteGroup\", Y) ∧ ¬depends_on(\"PulteGroup\", Y)"}
+{"qid": "d91-2in#2932", "type": "2in", "pred_dsl": "?Y . depends_on(\"United Parcel Service\", Y) ∧ ¬partners_with(\"KKR & Co.\", Y)"}
+{"qid": "d91-3in#759", "type": "3in", "pred_dsl": "?Y . operates_in(\"ConocoPhillips\", Y) ∧ operates_in(\"Chevron Corporation\", Y) ∧ ¬impacted_by(\"Chevron Corporation\", Y)"}
+{"qid": "d91-3in#1776", "type": "3in", "pred_dsl": "?Y . subject_to(\"Jacobs Solutions\", Y) ∧ impacted_by(\"Insulet Corporation\", Y) ∧ ¬impacted_by(\"Ametek\", Y)"}
+{"qid": "d91-3in#2172", "type": "3in", "pred_dsl": "?Y . produces(\"Marathon Petroleum\", Y) ∧ produces(\"Phillips 66\", Y) ∧ ¬depends_on(\"DuPont\", Y)"}
+{"qid": "d91-3in#3118", "type": "3in", "pred_dsl": "?Y . depends_on(\"Valero Energy\", Y) ∧ depends_on(\"Oneok\", Y) ∧ ¬impacted_by(\"Valero Energy\", Y)"}
+{"qid": "d91-3in#3235", "type": "3in", "pred_dsl": "?Y . operates_in(\"Welltower\", Y) ∧ operates_in(\"AvalonBay Communities\", Y) ∧ ¬operates_in(\"Essex Property Trust\", Y)"}
+{"qid": "d91-3in#3391", "type": "3in", "pred_dsl": "?Y . regulates(Y, \"Day-ahead Market\") ∧ operates_in(\"Vistra Corp.\", Y) ∧ ¬regulates(Y, \"CenterPoint Energy\")"}
+{"qid": "d91-3in#2577", "type": "3in", "pred_dsl": "?Y . produces(\"Phillips 66\", Y) ∧ produces(\"ExxonMobil\", Y) ∧ ¬produces(\"Oneok\", Y)"}
+{"qid": "d91-3in#1789", "type": "3in", "pred_dsl": "?Y . depends_on(\"Juniper Networks\", Y) ∧ depends_on(\"Apple Inc.\", Y) ∧ ¬acquires(\"Axon Enterprise\", Y)"}
+{"qid": "d91-3in#117", "type": "3in", "pred_dsl": "?Y . depends_on(\"Ameren\", Y) ∧ depends_on(\"Entergy\", Y) ∧ ¬depends_on(\"Dominion Energy\", Y)"}
+{"qid": "d91-inp#243", "type": "inp", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ competes_with(X, \"Mutual Fund\") ∧ ¬subject_to(X, \"United States\")"}
+{"qid": "d91-inp#50", "type": "inp", "pred_dsl": "?Y . ∃X : has_stake_in(X, Y) ∧ partners_with(X, \"Caterpillar Inc.\") ∧ ¬operates_in(X, \"Australia\")"}
+{"qid": "d91-inp#54", "type": "inp", "pred_dsl": "?Y . ∃X : supplies(X, Y) ∧ competes_with(\"Capital One\", X) ∧ ¬subject_to(X, \"Canada\")"}
+{"qid": "d91-inp#228", "type": "inp", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ operates_in(X, \"South Burlington, Vt\") ∧ ¬operates_in(X, \"Bahrain\")"}
+{"qid": "d91-inp#145", "type": "inp", "pred_dsl": "?Y . ∃X : regulates(Y, X) ∧ depends_on(\"Valero Energy\", X) ∧ ¬has_stake_in(\"Marathon Petroleum\", X)"}
+{"qid": "d91-inp#122", "type": "inp", "pred_dsl": "?Y . ∃X : produces(X, Y) ∧ depends_on(\"Regeneron Pharmaceuticals\", X) ∧ ¬operates_in(X, \"Texas\")"}
+{"qid": "d91-inp#144", "type": "inp", "pred_dsl": "?Y . ∃X : regulates(X, Y) ∧ regulates(X, \"U.S. Bancorp\") ∧ ¬subject_to(\"MetLife\", X)"}
+{"qid": "d91-inp#241", "type": "inp", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Cardiovascular\") ∧ ¬subject_to(X, \"U.S. Treasury Yield Curve\")"}
+{"qid": "d91-inp#205", "type": "inp", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"Longview, Texas\") ∧ ¬operates_in(X, \"Hagerstown, Maryland\")"}
+{"qid": "d91-pin#500", "type": "pin", "pred_dsl": "?Y . ∃X : depends_on(X, Y) ∧ operates_in(X, \"Cloud\") ∧ ¬depends_on(\"Clorox\", Y)"}
+{"qid": "d91-pin#460", "type": "pin", "pred_dsl": "?Y . ∃X : impacted_by(X, Y) ∧ operates_in(X, \"Sandy\") ∧ ¬impacted_by(\"Hilton Worldwide\", Y)"}
+{"qid": "d91-pin#196", "type": "pin", "pred_dsl": "?Y . ∃X : operates_in(X, Y) ∧ depends_on(\"LKQ Corporation\", X) ∧ ¬produces(\"Archer Daniels Midland\", Y)"}
+{"qid": "d91-pin#83", "type": "pin", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ partners_with(X, \"U.S. Department Of Transportation\") ∧ ¬competes_with(\"Electronic Arts\", Y)"}
+{"qid": "d91-pin#456", "type": "pin", "pred_dsl": "?Y . ∃X : partners_with(X, Y) ∧ operates_in(X, \"Salt Lake City, Ut\") ∧ ¬has_stake_in(\"Aon plc\", Y)"}
+{"qid": "d91-pin#455", "type": "pin", "pred_dsl": "?Y . ∃X : invests_in(X, Y) ∧ impacts(X, \"Russia\") ∧ ¬produces(\"Invesco\", Y)"}
+{"qid": "d91-pin#231", "type": "pin", "pred_dsl": "?Y . ∃X : has_stake_in(Y, X) ∧ depends_on(\"PulteGroup\", X) ∧ ¬operates_in(Y, \"Singapore\")"}
+{"qid": "d91-pin#211", "type": "pin", "pred_dsl": "?Y . ∃X : regulates(X, Y) ∧ partners_with(\"Altria\", X) ∧ ¬regulates(\"FDA\", Y)"}
+{"qid": "d91-pin#493", "type": "pin", "pred_dsl": "?Y . ∃X : subject_to(X, Y) ∧ operates_in(X, \"Aerospace And Defense\") ∧ ¬subject_to(\"Arthur J. Gallagher & Co.\", Y)"}

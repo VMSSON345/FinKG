@@ -1,0 +1,22 @@
+{
+ "set": "fewshot",
+ "csv": "results/finkg_vn/qa/fewshot/written.csv",
+ "csv_sha256": "dc28c404347557e84cac375e5d740105d62ce36c4557584abbbbb017a8f24ab1",
+ "queries": "results\\finkg_vn\\qa\\queries_fewshot.jsonl",
+ "n": 110,
+ "per_type": {
+  "1p": 10,
+  "2p": 10,
+  "3p": 10,
+  "2i": 10,
+  "ip": 10,
+  "2u": 10,
+  "up": 10,
+  "2in": 10,
+  "3in": 10,
+  "inp": 10,
+  "pin": 10
+ },
+ "warnings": [],
+ "commit": "43a0e80-dirty"
+}

@@ -1,0 +1,20 @@
+{
+ "decision": "D70",
+ "commit": "1e383a7-dirty",
+ "seed": 20261106,
+ "filtered": {
+  "2p": 1072,
+  "3p": 1851,
+  "ip": 654,
+  "pi": 1924,
+  "up": 516
+ },
+ "after_excluding_a": {
+  "2p": 1042,
+  "3p": 1821,
+  "ip": 624,
+  "pi": 1894,
+  "up": 486
+ },
+ "n_questions": 40
+}

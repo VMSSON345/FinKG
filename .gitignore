@@ -1,0 +1,49 @@
+# --- Raw data (not distributed) ---
+/ocr_annual_financials/
+/pdf/
+
+# --- Data: only the released subsets are tracked ---
+/data/*
+!/data/finkg_vn/
+!/data/finlogicqa/
+!/data/finreflectkg_sub/
+*.parquet
+*.pkl
+*.pickle
+!/data/finreflectkg_sub/v1/*.pkl
+
+# --- Experiment artifacts ---
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.gguf
+wandb/
+runs/
+outputs/
+lightning_logs/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+/build/
+/dist/
+
+# --- Secrets / local ---
+.env
+.env.*
+*.key
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

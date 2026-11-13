@@ -1,0 +1,3 @@
+$ robot reason --reasoner hermit --input results/finkg_vn/ontology/finkg_vn.ttl
+# exit 0
+

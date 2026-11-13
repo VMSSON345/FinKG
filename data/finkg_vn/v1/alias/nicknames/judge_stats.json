@@ -1,0 +1,13 @@
+{
+  "n": 60,
+  "dung": 60,
+  "sai": 0,
+  "khong_ro": 0,
+  "rate_dung": 1.0,
+  "wilson95": [
+    0.9398281469657729,
+    1.0
+  ],
+  "threshold": 0.9,
+  "result": "PASS"
+}

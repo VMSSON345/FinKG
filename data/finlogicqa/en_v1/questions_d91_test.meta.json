@@ -1,0 +1,173 @@
+{
+ "problems": [
+  "fixed columns changed in 1 cells: ['n141:template_question']"
+ ],
+ "n_lines": 156,
+ "by_group": {
+  "d78_reserve": 39,
+  "new": 117
+ },
+ "by_type": {
+  "1p": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "2p": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "3p": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "2i": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "3i": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "ip": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "pi": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "2u": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "up": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "2in": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "3in": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "inp": {
+   "d78_reserve": 3,
+   "new": 9
+  },
+  "pin": {
+   "d78_reserve": 3,
+   "new": 9
+  }
+ },
+ "skip_rate_main_by_type": {
+  "1p": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "2p": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "3p": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "2i": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "3i": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "ip": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "pi": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "2u": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "up": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "2in": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "3in": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "inp": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  },
+  "pin": {
+   "main": 9,
+   "skipped": 0,
+   "rate": 0.0
+  }
+ },
+ "replaced_by_spare_by_type": {},
+ "skipped_reserve": [],
+ "plain_word_relation_names_in_questions": {
+  "count": 23,
+  "cids": [
+   "t099",
+   "t121",
+   "t143",
+   "n014",
+   "n015",
+   "n017",
+   "n023",
+   "n027",
+   "n034",
+   "n052",
+   "n053",
+   "n078",
+   "n079",
+   "n085",
+   "n094",
+   "n100",
+   "n111",
+   "n112",
+   "n116",
+   "n126",
+   "n134",
+   "n135",
+   "n138"
+  ]
+ },
+ "relation_names_with_underscore_checked": 11,
+ "plain_word_relation_names": 6,
+ "sha256": {
+  "written": "04ed00d065a3fe89145441c881e01c5bbbdf47abfe3887cfc1ae5735eb8b45d4",
+  "d78_filled": "3743c54d033e1f9396ece1c01eca3e3815723c69329b37512657a13370e7ec31"
+ },
+ "inputs": {
+  "written": "questions_written.csv",
+  "d78_filled": "results/finlogicqa/d91/d78_filled_t141.csv",
+  "d91": "data\\finlogicqa\\en_v1\\questions_d91.jsonl",
+  "d78": "data\\finlogicqa\\en_v1\\questions_d78.jsonl"
+ }
+}

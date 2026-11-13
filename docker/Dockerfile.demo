@@ -1,0 +1,4 @@
+# Demo image (D64 (1)): the experiment image plus the entity linker's fuzzy matcher. Build:
+#   docker build -t finhrm-demo:0.1 -f docker/Dockerfile.demo docker
+FROM finhrm:0.1
+RUN pip install --no-cache-dir rapidfuzz==3.14.6

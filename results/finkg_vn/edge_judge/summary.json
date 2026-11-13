@@ -1,0 +1,256 @@
+{
+  "by_relation": {
+    "subsidiary_of": {
+      "n": 25,
+      "dung": 25,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    },
+    "associate_of": {
+      "n": 25,
+      "dung": 25,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    },
+    "chairman_of": {
+      "n": 25,
+      "dung": 23,
+      "sai": 2,
+      "khong_ro": 0,
+      "rate": 0.92,
+      "wilson95": [
+        0.7503348787704218,
+        0.977780066308908
+      ]
+    },
+    "ceo_of": {
+      "n": 25,
+      "dung": 25,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    },
+    "audited_by": {
+      "n": 25,
+      "dung": 25,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    },
+    "headquartered_in": {
+      "n": 25,
+      "dung": 25,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.8668035060468213,
+        1.0
+      ]
+    }
+  },
+  "pooled_unweighted": {
+    "n": 150,
+    "dung": 148,
+    "sai": 2,
+    "khong_ro": 0,
+    "rate": 0.9866666666666667,
+    "wilson95": [
+      0.9526921436197238,
+      0.9963359476117768
+    ]
+  },
+  "pooled_weighted": {
+    "rate": 0.9917422930377555,
+    "se": 0.005600649352189344,
+    "interval95_normal": [
+      0.9807650203074644,
+      1.0
+    ],
+    "weights": {
+      "subsidiary_of": 0.4702112919986145,
+      "associate_of": 0.12816072047107724,
+      "chairman_of": 0.1032213370280568,
+      "ceo_of": 0.09629373051610668,
+      "audited_by": 0.10218219605126429,
+      "headquartered_in": 0.0999307239348805
+    }
+  },
+  "by_layer": {
+    "core": {
+      "n": 45,
+      "dung": 45,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.9213457380593594,
+        1.0
+      ]
+    },
+    "ext": {
+      "n": 105,
+      "dung": 103,
+      "sai": 2,
+      "khong_ro": 0,
+      "rate": 0.9809523809523809,
+      "wilson95": [
+        0.9331930898467633,
+        0.9947609277347496
+      ]
+    }
+  },
+  "outside_labelled_or_swept": {
+    "by_relation": {
+      "subsidiary_of": {
+        "n": 9,
+        "dung": 9,
+        "sai": 0,
+        "khong_ro": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "associate_of": {
+        "n": 9,
+        "dung": 9,
+        "sai": 0,
+        "khong_ro": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "chairman_of": {
+        "n": 21,
+        "dung": 19,
+        "sai": 2,
+        "khong_ro": 0,
+        "rate": 0.9047619047619048,
+        "wilson95": [
+          0.7108541613925933,
+          0.9734817912030528
+        ]
+      },
+      "ceo_of": {
+        "n": 17,
+        "dung": 17,
+        "sai": 0,
+        "khong_ro": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.8156763396284354,
+          1.0
+        ]
+      },
+      "audited_by": {
+        "n": 21,
+        "dung": 21,
+        "sai": 0,
+        "khong_ro": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ]
+      },
+      "headquartered_in": {
+        "n": 21,
+        "dung": 21,
+        "sai": 0,
+        "khong_ro": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.8453561767357979,
+          0.9999999999999999
+        ]
+      }
+    },
+    "pooled": {
+      "n": 98,
+      "dung": 96,
+      "sai": 2,
+      "khong_ro": 0,
+      "rate": 0.9795918367346939,
+      "wilson95": [
+        0.9286164917311492,
+        0.9943855035242277
+      ]
+    }
+  },
+  "f_flag": {
+    "with_f_flag": {
+      "n": 9,
+      "dung": 7,
+      "sai": 2,
+      "khong_ro": 0,
+      "rate": 0.7777777777777778,
+      "wilson95": [
+        0.4525833436728054,
+        0.9367762376877727
+      ]
+    },
+    "without_f_flag": {
+      "n": 141,
+      "dung": 141,
+      "sai": 0,
+      "khong_ro": 0,
+      "rate": 1.0,
+      "wilson95": [
+        0.9734772330601154,
+        1.0
+      ]
+    }
+  },
+  "percentages": {
+    "subsidiary_of": {
+      "rows": 25,
+      "compared": 25,
+      "equal": 21
+    },
+    "associate_of": {
+      "rows": 25,
+      "compared": 25,
+      "equal": 20
+    }
+  },
+  "non_dung": [
+    {
+      "row_id": 3,
+      "ticker": "AGG",
+      "relation": "chairman_of",
+      "value": "Đỗ Lê Hùng",
+      "code": "SAI",
+      "reason": "Báo cáo ghi Ông Nguyễn Bá Sáng là Chủ tịch HĐQT; Đỗ Lê Hùng chỉ là Thành viên độc lập (bổ nhiệm 18/10/2024)."
+    },
+    {
+      "row_id": 6,
+      "ticker": "APH",
+      "relation": "chairman_of",
+      "value": "Phạm Ánh Dương",
+      "code": "SAI",
+      "reason": "Ông Phạm Ánh Dương miễn nhiệm chức Chủ tịch ngày 9/10/2024; Chủ tịch cuối năm là Nguyễn Lê Thăng Long (bổ nhiệm 9/10/2024); trang 73 ghi Dương là Phó Chủ tịch HĐQT."
+    }
+  ]
+}

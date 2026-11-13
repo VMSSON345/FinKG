@@ -1,0 +1,35 @@
+{
+  "raw_rows": 92,
+  "dropped": 2,
+  "dropped_by_reason": {
+    "unknown_ticker": 0,
+    "duplicate_row": 1,
+    "too_short": 0,
+    "redundant_own": 1,
+    "conflicts_other_node": 0,
+    "shared_by_tickers": 0
+  },
+  "kept": 90,
+  "tickers_with_name": 86,
+  "tickers_without_name": 524,
+  "by_layer": {
+    "(empty)": {
+      "tickers": 6,
+      "with_name": 1,
+      "without_name": 5,
+      "rows_kept": 1
+    },
+    "core": {
+      "tickers": 116,
+      "with_name": 56,
+      "without_name": 60,
+      "rows_kept": 60
+    },
+    "ext": {
+      "tickers": 488,
+      "with_name": 29,
+      "without_name": 459,
+      "rows_kept": 29
+    }
+  }
+}

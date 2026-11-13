@@ -1,0 +1,40 @@
+{
+ "decision": "D91 (7)",
+ "commit": "68b1e4f-dirty",
+ "seed": 20261131,
+ "n_main": 9,
+ "n_reserve": 2,
+ "excluded_files": {
+  "data/finlogicqa/en_v1/questions.jsonl": 270,
+  "data/finlogicqa/en_v1/questions_c.jsonl": 54,
+  "data/finlogicqa/en_v1/questions_neg.jsonl": 120,
+  "data/finlogicqa/en_v1/questions_d70.jsonl": 40,
+  "data/finlogicqa/en_v1/gate_valid.jsonl": 3900,
+  "data/finlogicqa/en_v1/fewshot.jsonl": 9,
+  "data/finlogicqa/en_v1/pool_d70.jsonl": 180,
+  "data/finlogicqa/vi_v1/questions_test.jsonl": 121,
+  "data/finlogicqa/vi_v1/questions_tpl_en.jsonl": 900,
+  "data/finlogicqa/en_v1/d77_empty_sample.jsonl": 1230,
+  "results/finlogicqa/vi_v1/cases/chosen.json": 3,
+  "data/finlogicqa/en_v1/questions_d78.jsonl": 143,
+  "results/thesis/pin_example.json": 1
+ },
+ "n_excluded": 6876,
+ "pin_example_type": "pin",
+ "filtered_unused": {
+  "1p": 2484,
+  "2p": 514,
+  "3p": 1293,
+  "2i": 3651,
+  "3i": 3384,
+  "ip": 96,
+  "pi": 1363,
+  "2u": 1856,
+  "up": 28,
+  "2in": 3243,
+  "3in": 3586,
+  "inp": 244,
+  "pin": 534
+ },
+ "n_rows": 143
+}

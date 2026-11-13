@@ -1,0 +1,691 @@
+ticker	exchange	name	source
+AAA	HOSE	Công ty Cổ phần Nhựa An Phát Xanh	S1
+AAM	HOSE	Công ty Cổ phần Thủy sản Mekong	S1
+AAT	HOSE	Công ty Cổ phần Tập đoàn Tiên Sơn Thanh Hóa	S1
+ABR	HOSE	Công ty Cổ phần Đầu tư Nhãn hiệu Việt	S1
+ABS	HOSE	Công ty Cổ phần Dịch vụ Nông nghiệp Bình Thuận	S1
+ABT	HOSE	Công ty Cổ phần Xuất nhập khẩu Thủy sản Bến Tre	S1
+ACB	HOSE	Ngân hàng Thương mại Cổ phần Á Châu	S1
+ACC	HOSE	Công ty Cổ phần Đầu tư và Xây dựng Bình Dương ACC	S1
+ACG	HOSE	Công ty Cổ phần Gỗ An Cường	S1
+ACL	HOSE	Công ty Cổ phần Xuất Nhập Khẩu Thủy sản Cửu Long An Giang	S1
+ADC	HNX	Công ty cổ phần Mĩ thuật và Truyền thông	S1
+ADG	HOSE	Công ty Cổ phần Clever Group	S1
+ADP	HOSE	Công ty Cổ phần Sơn Á Đông	S1
+ADS	HOSE	Công ty Cổ phần Damsan	S1
+AGG	HOSE	Công ty Cổ phần Đầu tư và Phát triển Bất động sản An Gia	S1
+AGR	HOSE	Công ty Cổ phần Chứng khoán Agribank	S1
+ALT	HNX	Công ty cổ phần Văn hóa Tân Bình	S1
+AMC	HNX	Công ty cổ phần Khoáng sản Á Châu	S1
+AME	HNX	Công ty cổ phần Alphanam E&C	S1
+AMV	HNX	Công ty cổ phần SXKD Dược và trang thiết bị y tế Việt Mỹ	S1
+ANV	HOSE	Công ty Cổ phần Nam Việt	S1
+APG	HOSE	Công ty Cổ phần Chứng khoán APG	S1
+APH	HOSE	Công ty Cổ phần Tập đoàn An Phát Holdings	S1
+API	HNX	Công ty cổ phần Đầu tư Châu á - Thái Bình Dương	S1
+APS	HNX	Công ty Cổ phần Chứng khoán Châu Á - Thái Bình Dương	S1
+ARM	HNX	Công ty cổ phần Xuất nhập khẩu Hàng không	S1
+ASG	HOSE	Công ty Cổ phần Tập đoàn ASG	S1
+ASM	HOSE	Công ty Cổ phần Tập đoàn Sao Mai	S1
+ASP	HOSE	Công ty Cổ phần Tập đoàn Dầu khí An Pha	S1
+AST	HOSE	Công ty Cổ phần Dịch vụ Hàng không Taseco	S1
+ATS	HNX	Công ty cổ phần Tập đoàn đầu tư ATS	S1
+BAB	HNX	Ngân hàng Thương mại cổ phần Bắc Á	S1
+BAF	HOSE	Công ty Cổ phần Nông nghiệp BAF Việt Nam	S1
+BAX	HNX	Công ty cổ phần Thống Nhất	S1
+BBS	HNX	Công ty cổ phần Vicem bao bì Bút Sơn	S1
+BCC	HNX	Công ty cổ phần Xi măng Bỉm Sơn	S1
+BCE	HOSE	Công ty Cổ phần Xây dựng và Giao thông Bình Dương	S1
+BCF	HNX	Công ty cổ phần Thực phẩm Bích Chi	S1
+BCM	HOSE	Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP	S1
+BED	HNX	Công ty cổ phần Sách và Thiết bị trường học Đà Nẵng	S1
+BFC	HOSE	Công ty Cổ phần Phân bón Bình Điền	S1
+BHN	HOSE	Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Hà Nội	S1
+BIC	HOSE	Tổng Công ty Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam	S1
+BID	HOSE	Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam	S1
+BKC	HNX	Công ty cổ phần Khoáng sản Bắc Kạn	S1
+BKG	HOSE	Công ty Cổ phần Đầu tư BKG Việt Nam	S1
+BMC	HOSE	Công ty Cổ phần Khoáng sản Bình Định	S1
+BMI	HOSE	Tổng Công ty Cổ phần Bảo Minh	S1
+BMP	HOSE	Công ty Cổ phần Nhựa Bình Minh	S1
+BNA	HNX	Công ty cổ phần Tập đoàn Đầu tư Bảo Ngọc	S1
+BPC	HNX	Công ty cổ phần Vicem Bao bì Bỉm sơn	S1
+BRC	HOSE	Công ty Cổ phần Cao su Bến Thành	S1
+BSI	HOSE	Công ty Cổ phần Chứng khoán BIDV	S1
+BTP	HOSE	Công ty Cổ phần Nhiệt điện Bà Rịa	S1
+BTS	HNX	Công ty cổ phần Xi măng Vicem Bút Sơn	S1
+BTT	HOSE	Công ty Cổ phần Thương mại – Dịch vụ Bến Thành	S1
+BTW	HNX	Công ty cổ phần Cấp nước Bến Thành	S1
+BVH	HOSE	Tập đoàn Bảo Việt	S1
+BVS	HNX	Công ty cổ phần Chứng khoán Bảo Việt	S1
+BWE	HOSE	Công ty Cổ phần - Tổng Công ty Nước – Môi trường Bình Dương	S1
+BXH	HNX	Công ty cổ phần Vicem Bao bì Hải Phòng	S1
+C32	HOSE	Công ty Cổ phần Đầu tư và Xây dựng 3-2	S1
+C47	HOSE	Công ty Cổ phần Xây dựng 47	S1
+C69	HNX	Công ty cổ phần Xây dựng 1369	S1
+CAG	HNX	Công ty cổ phần Cảng An Giang	S1
+CAN	HNX	Công ty cổ phần Đồ hộp Hạ Long	S1
+CAP	HNX	Công ty Cổ phần lâm nông sản thực phẩm Yên Bái	S2
+CAP	HNX	Công ty cổ phần lâm nông sản thực phẩm Yên Bái	S1
+CAR	HNX	Công ty cổ phần Tập đoàn Giáo dục Trí Việt	S1
+CCI	HOSE	Công ty Cổ phần Đầu tư Phát triển Công nghiệp - Thương mại Củ Chi	S1
+CCL	HOSE	Công ty Cổ phần Đầu tư và Phát triển Đô thị Dầu khí Cửu Long	S1
+CCR	HNX	Công ty cổ phần Cảng Cam Ranh	S1
+CDC	HOSE	Công ty Cổ phần Chương Dương	S1
+CDN	HNX	Công ty cổ phần Cảng Đà Nẵng	S1
+CEO	HNX	CTCP Tập đoàn C.E.O	S2
+CEO	HNX	Công ty cổ phần Tập đoàn C.E.O	S1
+CET	HNX	Công ty cổ phần HTC Holding	S1
+CHP	HOSE	Công ty Cổ phần Thủy điện Miền Trung	S1
+CIA	HNX	Công ty cổ phần Dịch vụ Sân bay Quốc tế Cam Ranh	S1
+CIG	HOSE	Công ty Cổ phần COMA18	S1
+CII	HOSE	Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật TP.HCM	S1
+CJC	HNX	Công ty cổ phần Cơ điện Miền Trung	S1
+CKG	HOSE	Công ty Cổ phần Tập đoàn CIC	S1
+CKV	HNX	Công ty cổ phần COKYVINA	S1
+CLC	HOSE	Công ty Cổ phần Cát Lợi	S1
+CLH	HNX	Công ty cổ phần Xi măng La Hiên VVMI	S1
+CLL	HOSE	Công ty Cổ phần Cảng Cát Lái	S1
+CLM	HNX	Công ty cổ phần Xuất nhập khẩu Than - Vinacomin	S1
+CLW	HOSE	Công ty Cổ phần Cấp nước Chợ Lớn	S1
+CMC	HNX	Công ty cổ phần Đầu tư CMC	S1
+CMG	HOSE	Công ty Cổ phần Tập đoàn Công nghệ CMC	S1
+CMS	HNX	Công ty cổ phần Tập đoàn CMH Việt Nam	S1
+CMV	HOSE	Công ty Cổ phần Thương nghiệp Cà Mau	S1
+CMX	HOSE	Công ty Cổ phần Camimex Group	S1
+CNG	HOSE	Công ty Cổ phần CNG Việt Nam	S1
+COM	HOSE	Công ty Cổ phần Vật tư - Xăng dầu	S1
+CPC	HNX	Công ty cổ phần Thuốc sát trùng Cần Thơ	S1
+CRC	HOSE	Công ty Cổ phần Create Capital Việt Nam	S1
+CRE	HOSE	Công ty Cổ phần Bất động sản Thế Kỷ	S1
+CSC	HNX	Công ty cổ phần Tập đoàn COTANA	S1
+CSM	HOSE	Công ty Cổ phần Công nghiệp Cao su Miền Nam	S1
+CSV	HOSE	Công ty Cổ phần Hóa chất cơ bản miền Nam	S1
+CTB	HNX	Công ty cổ phần Chế tạo bơm Hải Dương	S1
+CTD	HOSE	Công ty Cổ phần Xây dựng COTECCONS	S1
+CTF	HOSE	Công ty Cổ phần City Auto	S1
+CTG	HOSE	Ngân hàng Thương mại Cổ phần Công Thương Việt Nam	S1
+CTI	HOSE	Công ty Cổ phần Đầu tư Phát triển Cường Thuận IDICO	S1
+CTP	HNX	Công ty cổ phần Tập đoàn CTP Group	S1
+CTR	HOSE	Tổng Công ty Cổ phần Công trình Viettel	S1
+CTS	HOSE	Công ty Cổ phần Chứng khoán VietinBank	S1
+CTT	HNX	Công ty cổ phần Chế tạo máy - Vinacomin	S1
+CVT	HOSE	Công ty Cổ phần CMC	S1
+CX8	HNX	Công ty cổ phần Đầu tư và Xây lắp Constrexim số 8	S1
+D11	HNX	Công ty cổ phần Địa ốc 11	S1
+D2D	HOSE	Công ty Cổ phần Phát triển Đô thị Công nghiệp số 2	S1
+DAD	HNX	Công ty cổ phần Đầu tư và Phát triển Giáo dục Đã Nẵng	S1
+DAE	HNX	Công ty cổ phần Sách giáo dục tại Tp. Đà Nẵng	S1
+DAH	HOSE	Công ty Cổ phần Tập đoàn Khách sạn Đông Á	S1
+DAT	HOSE	Công ty Cổ phần Đầu tư Du lịch và Phát triển Thủy sản	S1
+DBC	HOSE	Công ty Cổ phần Tập đoàn DABACO Việt Nam	S1
+DBD	HOSE	Công ty Cổ phần Dược - Trang thiết bị Y tế Bình Định	S1
+DBT	HOSE	Công ty Cổ phần Dược phẩm Bến Tre	S1
+DC2	HNX	Công ty cổ phần Đầu tư Phát triển - Xây dựng (DIC) số 2	S1
+DC4	HOSE	Công ty Cổ phần DICERA Holdings	S1
+DCL	HOSE	Công ty Cổ phần Dược phẩm Cửu Long	S1
+DCM	HOSE	Công ty Cổ phần - Tổng Công ty Phân bón Dầu khí Cà Mau	S1
+DGC	HOSE	Công ty Cổ phần Tập đoàn Hóa chất Đức Giang	S1
+DGW	HOSE	Công ty Cổ phần Thế Giới Số	S1
+DHA	HOSE	Công ty Cổ phần Hóa An	S1
+DHC	HOSE	Công ty Cổ phần Đông Hải Bến Tre	S1
+DHG	HOSE	Công ty Cổ phần Dược Hậu Giang	S1
+DHM	HOSE	Công ty Cổ phần Đầu tư và Thương mại DHM	S1
+DHP	HNX	Công ty cổ phần Điện cơ Hải Phòng	S1
+DHT	HNX	CTCP Dược phẩm Hà Tây	S2
+DHT	HNX	Công ty cổ phần Dược phẩm Hà Tây	S1
+DIG	HOSE	Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng	S1
+DIH	HNX	Công ty cổ phần Đầu tư Phát triển Xây dựng - Hội An	S1
+DL1	HNX	CTCP Tập đoàn Alpha Seven	S2
+DL1	HNX	Công ty cổ phần Tập đoàn Alpha Seven	S1
+DLG	HOSE	Công ty Cổ phần Tập đoàn Đức Long Gia Lai	S1
+DMC	HOSE	Công ty Cổ phần Xuất nhập khẩu Y tế DOMESCO	S1
+DNC	HNX	Công ty cổ phần Điện nước lắp máy Hải Phòng	S1
+DNP	HNX	Công ty cổ phần DNP Holding	S1
+DP3	HNX	CTCP Dược phẩm Trung ương 3	S2
+DP3	HNX	Công ty cổ phần Dược phẩm Trung ương 3	S1
+DPG	HOSE	Công ty Cổ phần Tập đoàn Đạt Phương	S1
+DPM	HOSE	Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần	S1
+DPR	HOSE	Công ty Cổ phần Cao su Đồng Phú	S1
+DQC	HOSE	Công ty Cổ phần Tập đoàn Điện Quang	S1
+DRC	HOSE	Công ty Cổ phần Cao su Đà Nẵng	S1
+DRH	HOSE	Công ty Cổ phần DRH Holdings	S1
+DRL	HOSE	Công ty Cổ phần Thủy điện - Điện lực 3	S1
+DS3	HNX	Công ty cổ phần DS3	S1
+DSC	HOSE	Công ty Cổ phần Chứng khoán DSC	S1
+DSE	HOSE	Công ty Cổ phần Chứng khoán DNSE	S1
+DSN	HOSE	Công ty Cổ phần Công viên nước Đầm Sen	S1
+DST	HNX	Công ty cổ phần Đầu tư Sao Thăng Long	S1
+DTA	HOSE	Công ty Cổ phần Đệ Tam	S1
+DTD	HNX	CTCP Đầu tư Phát triển Thành Đạt	S2
+DTD	HNX	Công ty cổ phần Đầu tư Phát triển Thành Đạt	S1
+DTG	HNX	Công ty cổ phần Dược phẩm Tipharco	S1
+DTK	HNX	Tổng công ty Điện lực TKV - CTCP	S1
+DTL	HOSE	Công ty Cổ phần Đại Thiên Lộc	S1
+DTT	HOSE	Công ty Cổ phần Kỹ nghệ Đô Thành	S1
+DVM	HNX	CTCP Dược liệu Việt Nam	S2
+DVM	HNX	Công ty cổ phần Dược liệu Việt Nam	S1
+DVP	HOSE	Công ty Cổ phần Đầu tư và Phát triển Cảng Đình Vũ	S1
+DXG	HOSE	Công ty Cổ phần Bluemarq Group	S1
+DXP	HNX	CTCP Cảng Đoạn Xá	S2
+DXP	HNX	Công ty cổ phần Cảng Đoạn Xá	S1
+DXS	HOSE	Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh	S1
+DXV	HOSE	Công ty Cổ phần Vicem Vật liệu Xây dựng Đà Nẵng	S1
+EBS	HNX	Công ty cổ phần Sách giáo dục tại TP, Hà Nội	S1
+ECI	HNX	Công ty cổ phần Tập đoàn ECI	S1
+EIB	HOSE	Ngân hàng Thương mại Cổ phần Xuất Nhập khẩu Việt Nam	S1
+EID	HNX	Công ty cổ phần Đầu tư và Phát triển Giáo dục Hà Nội	S1
+ELC	HOSE	Công ty Cổ phần Công nghệ - Viễn thông ELCOM	S1
+EVE	HOSE	Công ty Cổ phần Everpia	S1
+EVF	HOSE	Công ty Tài chính Tổng hợp Cổ phần Điện lực	S1
+EVG	HOSE	Công ty Cổ phần Tập đoàn Everland	S1
+EVS	HNX	Công ty cổ phần Chứng khoán EVS	S1
+FCM	HOSE	Công ty Cổ phần Bê tông Phan Vũ Hà Nam	S1
+FCN	HOSE	Công ty Cổ phần Tập đoàn FECON	S1
+FDC	HOSE	Công ty Cổ phần Ngoại thương và Phát triển Đầu tư Thành phố Hồ Chí Minh	S1
+FID	HNX	Công ty cổ phần Đầu tư và Phát triển Doanh nghiệp Việt Nam	S1
+FIR	HOSE	Công ty Cổ phần Địa ốc First Real	S1
+FIT	HOSE	Công ty Cổ phần Tập đoàn F.I.T	S1
+FMC	HOSE	Công ty Cổ phần Thực phẩm Sao Ta	S1
+FPT	HOSE	Công ty Cổ phần FPT	S1
+FRT	HOSE	Công ty Cổ phần Bán lẻ Kỹ thuật số FPT	S1
+FTS	HOSE	Công ty Cổ phần Chứng khoán FPT	S1
+GAS	HOSE	Tổng Công ty Khí Việt Nam - Công ty Cổ phần	S1
+GDT	HOSE	Công ty Cổ phần Chế biến Gỗ Đức Thành	S1
+GDW	HNX	Công ty cổ phần Cấp nước Gia Định	S1
+GEE	HOSE	Công ty Cổ phần Công nghiệp Gelex	S1
+GEG	HOSE	Công ty Cổ phần Điện Gia Lai	S1
+GEX	HOSE	Công ty Cổ phần Tập đoàn GELEX	S1
+GIC	HNX	Công ty cổ phần VSC GREEN LOGISTCS	S1
+GIL	HOSE	Công ty Cổ phần Sản xuất Kinh doanh Xuất nhập khẩu Bình Thạnh	S1
+GKM	HNX	Công ty cổ phần GKM Holdings	S1
+GLT	HNX	Công ty cổ phần Kỹ thuật Điện Toàn Cầu	S1
+GMA	HNX	Công ty cổ phần G-Automobile	S1
+GMD	HOSE	Công ty Cổ phần Tập đoàn GEMADEPT	S1
+GMH	HOSE	Công ty Cổ phần Minh Hưng Quảng Trị	S1
+GMX	HNX	Công ty cổ phần Gạch Ngói Gốm Xây dựng Mỹ Xuân	S1
+GSP	HOSE	Công ty Cổ phần Vận tải Sản phẩm Khí Quốc tế	S1
+GTA	HOSE	Công ty Cổ phần Chế biến Gỗ Thuận An	S1
+GVR	HOSE	Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần	S1
+HAD	HNX	Công ty cổ phần Bia Hà Nội - Hải Dương	S1
+HAG	HOSE	Công ty Cổ phần Hoàng Anh Gia Lai	S1
+HAH	HOSE	Công ty Cổ phần Vận tải và Xếp dỡ Hải An	S1
+HAP	HOSE	Công ty Cổ phần Tập đoàn HAPACO	S1
+HAR	HOSE	Công ty Cổ phần Đầu tư Thương mại Bất động sản An Dương Thảo Điền	S1
+HAS	HOSE	Công ty Cổ phần HACISCO	S1
+HAT	HNX	Công ty cổ phần Thương mại Bia Hà Nội	S1
+HAX	HOSE	Công ty Cổ phần Dịch vụ Ô tô Hàng Xanh	S1
+HBS	HNX	Công ty cổ phần Chứng khoán Hòa Bình	S1
+HCC	HNX	Công ty cổ phần Bê tông Hòa Cầm - Intimex	S1
+HCD	HOSE	Công ty Cổ phần Đầu tư Sản xuất và Thương mại HCD	S1
+HCM	HOSE	Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh	S1
+HCT	HNX	Công ty cổ phần Thương mại-Dịch vụ-Vận tải Xi măng Hải Phòng	S1
+HDA	HNX	Công ty cổ phần Hãng sơn Đông Á	S1
+HDB	HOSE	Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh	S1
+HDC	HOSE	Công ty Cổ phần Phát triển nhà Bà Rịa – Vũng Tàu	S1
+HDG	HOSE	Công ty Cổ phần Tập đoàn Hà Đô	S1
+HEV	HNX	Công ty cổ phần Sách Đại học - Dạy nghề	S1
+HGM	HNX	Công ty cổ phần Cơ khí và Khoáng sản Hà Giang	S1
+HHC	HNX	Công ty cổ phần Bánh kẹo Hải Hà	S1
+HHP	HOSE	Công ty Cổ phần HHP Global	S1
+HHS	HOSE	Công ty Cổ phần Đầu tư Dịch vụ Hoàng Huy	S1
+HHV	HOSE	Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả	S1
+HID	HOSE	Công ty Cổ phần Halcom Việt Nam	S1
+HII	HOSE	Công ty Cổ phần An Tiến Industries	S1
+HJS	HNX	CTCP Thủy điện Nậm Mu	S1
+HKT	HNX	Công ty cổ phần QP Holdings	S1
+HLC	HNX	Công ty cổ phần Than Hà Lầm - Vinacomin	S1
+HLD	HNX	CTCP Đầu tư và phát triển Bất động sản HUDLAND	S2
+HLD	HNX	Công ty cổ phần Đầu tư và phát triển Bất động sản HUDLAND	S1
+HMC	HOSE	Công ty Cổ phần Kim khí Thành phố Hồ Chí Minh - Vnsteel	S1
+HMH	HNX	Công ty cổ phần Hải Minh	S1
+HMR	HNX	CTCP Đá Hoàng Mai	S1
+HNA	HOSE	Công ty Cổ phần Thủy điện Hủa Na	S1
+HOM	HNX	Công ty cổ phần Xi măng VICEM Hoàng Mai	S1
+HPG	HOSE	Công ty Cổ phần Tập đoàn Hòa Phát	S1
+HPX	HOSE	Công ty Cổ phần Đầu tư Hải Phát	S1
+HQC	HOSE	Công ty Cổ phần Tư vấn – Thương mại – Dịch vụ Địa ốc Hoàng Quân	S1
+HRC	HOSE	Công ty Cổ phần Cao su Hòa Bình	S1
+HSG	HOSE	Công ty Cổ phần Tập đoàn Hoa Sen	S1
+HSL	HOSE	Công ty Cổ phần Công nghệ sinh học Helios	S1
+HT1	HOSE	Công ty Cổ phần Xi măng VICEM Hà Tiên	S1
+HTC	HNX	Công ty Cổ phần Thương mại Hóc Môn	S1
+HTG	HOSE	Tổng Công ty Cổ phần Dệt may Hòa Thọ	S1
+HTI	HOSE	Công ty Cổ phần Đầu tư Phát triển Hạ tầng IDICO	S1
+HTL	HOSE	Công ty Cổ phần Kỹ thuật và Ô tô Trường Long	S1
+HTN	HOSE	Công ty Cổ phần Hưng Thịnh Incons	S1
+HTV	HOSE	Công ty Cổ phần Logistics Vicem	S1
+HU1	HOSE	Công ty Cổ phần Đầu tư và Xây dựng HUD1	S1
+HUB	HOSE	Công ty Cổ phần Xây lắp Thừa Thiên Huế	S1
+HUT	HNX	CTCP Tasco	S2
+HUT	HNX	Công ty cổ phần Tasco	S1
+HVH	HOSE	Công ty Cổ phần Đầu tư và Công nghệ HVC	S1
+HVN	HOSE	Tổng Công ty Hàng không Việt Nam - CTCP	S1
+HVT	HNX	Công ty cổ phần Hóa chất Việt Trì	S1
+ICG	HNX	Công ty cổ phần Xây dựng Sông Hồng	S1
+ICT	HOSE	Công ty Cổ phần Viễn thông - Tin học Bưu điện	S1
+IDC	HNX	Tổng Công ty IDICO - CTCP	S1
+IDI	HOSE	Công ty Cổ phần Đầu tư và Phát triển Đa Quốc Gia I.D.I	S1
+IDJ	HNX	Công ty cổ phần Đầu tư IDJ Việt Nam	S1
+IDV	HNX	Công ty Cổ phần Phát triển Hạ tầng Vĩnh Phúc	S2
+IDV	HNX	Công ty cổ phần Phát triển Hạ tầng Vĩnh Phúc	S1
+IJC	HOSE	Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật	S1
+ILB	HOSE	Công ty Cổ phần ICD Tân Cảng - Long Bình	S1
+IMP	HOSE	Công ty Cổ phần Dược phẩm Imexpharm	S1
+INC	HNX	Công ty cổ phần Tư vấn Đầu tư IDICO	S1
+INN	HNX	Công ty cổ phần Bao bì và In Nông nghiệp	S1
+IPA	HNX	CTCP Tập đoàn Đầu tư I.P.A	S2
+IPA	HNX	Công ty cổ phần Tập đoàn Đầu tư I.P.A	S1
+ITC	HOSE	Công ty Cổ phần Đầu tư - Kinh doanh Nhà	S1
+ITD	HOSE	Công ty Cổ phần Công nghệ ITD	S1
+ITQ	HNX	Công ty cổ phần Tập đoàn Thiên Quang	S1
+IVS	HNX	Công ty cổ phần Chứng khoán Guotai Haitong (Việt Nam)	S1
+JVC	HOSE	Công ty Cổ phần Đầu tư và Phát triển Y tế Việt Nhật	S1
+KBC	HOSE	Tổng Công ty Phát triển Đô Thị Kinh Bắc – Công ty Cổ phần	S1
+KDC	HOSE	Công ty Cổ phần Tập đoàn Kido	S1
+KDH	HOSE	Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền	S1
+KDM	HNX	Công ty Cổ Phần Tập đoàn GCL	S1
+KHG	HOSE	Công ty Cổ phần Tập đoàn Khải Hoàn Land	S1
+KHP	HOSE	Công ty Cổ phần Điện lực Khánh Hòa	S1
+KHS	HNX	CTCP Kiên Hùng	S1
+KKC	HNX	Công ty Cổ phần Tập đoàn Thành Thái	S1
+KMR	HOSE	Công ty Cổ phần MIRAE	S1
+KMT	HNX	CTCP Kim khí Miền Trung	S1
+KOS	HOSE	Công ty Cổ phần KOSY	S1
+KSB	HOSE	Công ty Cổ phần Khoáng sản và Xây dựng Bình Dương	S1
+KSD	HNX	CTCP Đầu tư DNA	S1
+KSF	HNX	Công ty cổ phần Tập đoàn Sunshine	S1
+KST	HNX	Công ty Cổ phần KASATI	S1
+KSV	HNX	Tổng Công ty Khoáng Sản TKV - CTCP	S1
+KTS	HNX	CTCP Đường KonTum	S1
+L10	HOSE	Công ty Cổ phần Lilama 10	S1
+L14	HNX	CTCP Licogi 14	S1
+L18	HNX	CTCP Đầu tư và Xây dựng số 18	S1
+L40	HNX	Công ty cổ phần Đầu tư và Xây dựng 40	S1
+LAF	HOSE	Công ty Cổ phần Chế biến Hàng xuất khẩu Long An	S1
+LAS	HNX	CTCP Supe Phốt phát và Hóa chất Lâm Thao	S1
+LBE	HNX	Công ty cổ phần Thương mại và Dịch vụ LVA	S1
+LBM	HOSE	Công ty Cổ phần Khoáng sản và Vật liệu Xây dựng Lâm Đồng	S1
+LCD	HNX	ctcp Lắp máy - Thí nghiệm cơ điện	S1
+LCG	HOSE	Công ty Cổ phần Lizen	S1
+LDG	HOSE	Công ty Cổ phần Đầu tư LDG	S1
+LDP	HNX	CTCP Dược Lâm Đồng - Ladophar	S1
+LGC	HOSE	Công ty Cổ phần Đầu tư Cầu Đường CII	S1
+LGL	HOSE	Công ty Cổ phần Đầu tư và Phát triển Đô thị Long Giang	S1
+LHC	HNX	CTCP Đầu tư và Xây dựng Thủy lợi Lâm Đồng	S1
+LHG	HOSE	Công ty Cổ phần Long Hậu	S1
+LIG	HNX	CTCP Licogi 13	S1
+LIX	HOSE	Công ty Cổ phần LIX	S1
+LM8	HOSE	Công ty Cổ phần Lilama 18	S1
+LPB	HOSE	Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam	S1
+LSS	HOSE	Công ty Cổ phần Mía đường Lam Sơn	S1
+MAC	HNX	Công ty cổ phần Tập đoàn Macstar	S1
+MAS	HNX	Công ty cổ phần Dịch vụ Hàng Không Sân Bay Đà Nẵng	S1
+MBB	HOSE	Ngân hàng Thương mại Cổ phần Quân Đội	S1
+MBG	HNX	CTCP Tập Đoàn MBG	S2
+MBG	HNX	Công ty cổ phần Tập Đoàn MBG	S1
+MBS	HNX	Công ty Cổ phần Chứng khoán MB	S2
+MBS	HNX	Công ty cổ phần Chứng khoán MB	S1
+MCC	HNX	Công ty cổ phần Gạch ngói cao cấp	S1
+MCF	HNX	Công ty cổ phần Xây lắp Cơ khí và Lương thực Thực phẩm	S1
+MCM	HOSE	Công ty Cổ phần Giống bò sữa Mộc Châu	S1
+MCO	HNX	Công ty cổ phần Đầu tư & Xây dựng BDC Việt Nam	S1
+MCP	HOSE	Công ty Cổ phần In và Bao bì Mỹ Châu	S1
+MDC	HNX	Công ty cổ phần Than Mông Dương - Vinacomin	S1
+MDG	HOSE	Công ty Cổ phần Miền Đông	S1
+MED	HNX	Công ty cổ phần Dược Trung Ương Mediplantex	S1
+MEL	HNX	Công ty cổ phần Thép Mê Lin	S1
+MHC	HOSE	Công ty Cổ phần MHC	S1
+MIG	HOSE	Tổng Công ty Cổ phần Bảo hiểm Quân đội	S1
+MKV	HNX	Công ty cổ phần Dược Thú Y Cai Lậy	S1
+MSB	HOSE	Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam	S1
+MSH	HOSE	Công ty Cổ phần May Sông Hồng	S1
+MSN	HOSE	Công ty Cổ phần Tập đoàn MaSan	S1
+MST	HNX	Công ty cổ phần Đầu tư MST	S1
+MVB	HNX	Tổng công ty Công nghiệp mỏ Việt Bắc TKV - CTCP	S1
+MWG	HOSE	Công ty Cổ phần Đầu tư Thế Giới Di Động	S1
+NAB	HOSE	Ngân hàng Thương mại Cổ phần Nam Á	S1
+NAF	HOSE	Công ty Cổ phần Nafoods Group	S1
+NAG	HNX	CTCP Tập Đoàn Nagakawa	S1
+NAP	HNX	Công ty Cổ phần Cảng Nghệ Tĩnh	S1
+NAV	HOSE	Công ty Cổ phần Nam Việt	S1
+NBB	HOSE	Công ty Cổ phần Đầu tư Năm Bảy Bảy	S1
+NBC	HNX	CTCP Than Núi Béo - Vinacomin	S1
+NBP	HNX	Công ty cổ phần Nhiệt điện Ninh Bình	S1
+NBW	HNX	CTCP Cấp nước Nhà Bè	S1
+NCT	HOSE	Công ty Cổ phần Dịch vụ Hàng hóa Nội Bài	S1
+NDN	HNX	CTCP Đầu tư phát triển Nhà Đà Nẵng	S1
+NDX	HNX	CTCP Xây lắp Phát triển Nhà Đà Nẵng	S1
+NET	HNX	Công ty Cổ Phần Bột Giặt NET	S1
+NFC	HNX	CTCP Phân lân Ninh Bình	S1
+NHA	HOSE	Tổng Công ty Đầu tư Phát triển Nhà và Đô thị Nam Hà Nội	S1
+NHC	HNX	CTCP Gạch ngói Nhị Hiệp	S1
+NHH	HOSE	Công ty Cổ phần Nhựa Hà Nội	S1
+NHT	HOSE	Công ty Cổ phần Sản xuất và Thương mại Nam Hoa	S1
+NKG	HOSE	Công ty Cổ phần Thép Nam Kim	S1
+NLG	HOSE	Công ty Cổ phần Đầu tư Nam Long	S1
+NNC	HOSE	Công ty Cổ phần Đá Núi Nhỏ	S1
+NO1	HOSE	Công ty Cổ phần Tập đoàn 911	S1
+NRC	HNX	CTCP Tập đoàn Danh Khôi	S2
+NRC	HNX	Công ty Cổ phần Tập đoàn Bất Động Sản Quốc Gia	S1
+NSC	HOSE	Công ty Cổ phần Tập đoàn Giống cây trồng Việt Nam	S1
+NSH	HNX	CTCP Tập đoàn Nhôm Sông Hồng Shalumi	S1
+NST	HNX	CTCP Ngân Sơn	S1
+NT2	HOSE	Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2	S1
+NTH	HNX	CTCP Thủy điện Nước Trong	S1
+NTL	HOSE	Công ty Cổ phần Phát triển Đô thị Từ Liêm	S1
+NTP	HNX	CTCP Nhựa Thiếu niên Tiền Phong	S1
+NVB	HNX	Ngân hàng TMCP Quốc Dân	S1
+NVL	HOSE	Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va	S1
+NVT	HOSE	Công ty Cổ phần Bất động sản Du lịch Ninh Vân Bay	S1
+OCB	HOSE	Ngân hàng Thương mại Cổ phần Phương Đông	S1
+OCH	HNX	CTCP One Capital Hospitality	S1
+OGC	HOSE	Công ty Cổ phần Tập đoàn Đại Dương	S1
+ONE	HNX	CTCP Công nghệ ONE	S1
+OPC	HOSE	Công ty Cổ phần Dược phẩm OPC	S1
+ORS	HOSE	Công ty Cổ phần Chứng khoán Tiên Phong	S1
+PAC	HOSE	Công ty Cổ phần Pin Ắc quy miền Nam	S1
+PAN	HOSE	Công ty Cổ phần Tập đoàn PAN	S1
+PBP	HNX	CTCP Bao bì Dầu khí Việt Nam	S1
+PC1	HOSE	Công ty Cổ phần Tập đoàn PC1	S1
+PCE	HNX	CTCP Phân bón và Hóa chất Dầu khí Miền Trung	S1
+PCH	HNX	Công Ty Cổ phần Picomat Holding	S1
+PCT	HNX	Công ty Cổ phần Vận tải biển Global Pacific	S1
+PDB	HNX	CTCP Tập đoàn Đầu tư DIN Capital	S1
+PDN	HOSE	Công ty Cổ phần Cảng Đồng Nai	S1
+PDR	HOSE	Công ty Cổ phần Phát triển Bất động sản Phát Đạt	S1
+PEN	HNX	CTCP Xây lắp III Petrolimex	S1
+PET	HOSE	Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí	S1
+PGC	HOSE	Tổng Công ty Gas Petrolimex - Công ty Cổ phần	S1
+PGD	HOSE	Công ty Cổ phần Phân phối Khí thấp áp Dầu khí Việt Nam	S1
+PGI	HOSE	Tổng Công ty Cổ phần Bảo hiểm Petrolimex	S1
+PGN	HNX	Công ty cổ phần Phụ Gia Nhựa	S1
+PGS	HNX	CTCP Kinh doanh Khí miền Nam	S1
+PGT	HNX	CTCP PGT Holdings	S1
+PGV	HOSE	Tổng Công ty Phát điện 3 - Công ty Cổ phần	S1
+PHC	HOSE	Công ty Cổ phần Xây dựng Phục Hưng Holdings	S1
+PHN	HNX	CTCP Pin Hà Nội	S1
+PHR	HOSE	Công ty Cổ phần Cao su Phước Hòa	S1
+PIA	HNX	CTCP Tin học Viễn thông Petrolimex	S1
+PIC	HNX	CTCP Đầu tư Điện lực 3	S1
+PIT	HOSE	Công ty Cổ phần Xuất nhập khẩu Petrolimex	S1
+PJC	HNX	CTCP Thương mại và Vận tải Petrolimex Hà Nội	S1
+PJT	HOSE	Công ty Cổ phần Vận tải Xăng dầu Đường thủy Petrolimex	S1
+PLC	HNX	Tổng Công ty Hóa dầu Petrolimex - CTCP	S1
+PLP	HOSE	Công ty Cổ phần Sản xuất và Công nghệ Nhựa Pha Lê	S1
+PLX	HOSE	Tập đoàn Xăng dầu Việt Nam	S1
+PMB	HNX	CTCP Phân bón và Hóa chất Dầu khí Miền Bắc	S1
+PMC	HNX	CTCP Dược phẩm dược liệu Pharmedic	S1
+PMG	HOSE	Công ty Cổ phần Đầu tư và Sản xuất Petro Miền Trung	S1
+PMP	HNX	CTCP Bao bì Đạm Phú Mỹ	S1
+PMS	HNX	CTCP Cơ khí xăng dầu	S1
+PNC	HOSE	Công ty Cổ phần Văn hóa Phương Nam	S1
+PNJ	HOSE	Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận	S1
+POT	HNX	CTCP Thiết bị Bưu điện	S1
+POW	HOSE	Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP	S1
+PPC	HOSE	Công ty Cổ phần Nhiệt điện Phả Lại	S1
+PPE	HNX	Công Ty Cổ Phần Tư Vấn Đầu Tư PP ENTERPRISE	S1
+PPP	HNX	CTCP Dược phẩm Phong Phú	S1
+PPS	HNX	Công ty cổ phần Dịch vụ kỹ thuật Điện lực Dầu khí Việt Nam	S1
+PPT	HNX	CTCP Petro Times	S1
+PPY	HNX	CTCP Xăng dầu Dầu khí Phú Yên	S1
+PRC	HNX	CTCP Logistics Portserco	S1
+PRE	HNX	Tổng công ty cổ phần Tái bảo hiểm Hà Nội	S1
+PSC	HNX	CTCP Vận tải và Dịch vụ Petrolimex Sài Gòn	S1
+PSD	HNX	CTCP Dịch vụ Phân phối Tổng hợp Dầu khí	S1
+PSE	HNX	CTCP Phân bón và Hóa chất Dầu khí Đông Nam Bộ	S1
+PSI	HNX	Công ty Cổ phần Chứng khoán Dầu khí	S1
+PSW	HNX	CTCP Phân bón và Hóa chất Dầu khí Tây Nam Bộ	S1
+PTB	HOSE	Công ty Cổ phần Phú Tài	S1
+PTC	HOSE	Công ty Cổ phần Đầu tư iCapital	S1
+PTD	HNX	CÔNG TY CỔ PHẦN THIẾT KẾ XÂY DỰNG THƯƠNG MẠI PHÚC THỊNH	S1
+PTI	HNX	TỔNG CÔNG TY CỔ PHẦN BẢO HIỂM BƯU ĐIỆN	S1
+PTL	HOSE	Công ty Cổ phần Victory Group	S1
+PTS	HNX	CTCP Vận tải và Dịch vụ Petrolimex Hải Phòng	S1
+PTX	HNX	CTCP Vận tải và dịch vụ Petrolimex Nghệ Tĩnh	S1
+PV2	HNX	Công ty cổ phần GENEA CAPITAL	S1
+PVB	HNX	CTCP Bọc Ống Dầu khí Việt Nam	S1
+PVC	HNX	Tổng Công ty Hóa chất và Dịch vụ Dầu khí - CTCP (PVChem)	S1
+PVD	HOSE	Tổng Công ty Cổ phần Khoan và Dịch vụ Khoan Dầu khí	S1
+PVG	HNX	Công ty cổ phần Kinh doanh LPG Việt Nam	S1
+PVI	HNX	CTCP PVI	S1
+PVP	HOSE	Công ty Cổ phần Vận tải Dầu khí Thái Bình Dương	S1
+PVS	HNX	Tổng CTCP Dịch Vụ Kỹ Thuật Dầu Khí Việt Nam	S1
+PVT	HOSE	Tổng Công ty Cổ phần Vận tải Dầu khí	S1
+QCG	HOSE	Công ty Cổ phần Quốc Cường Gia Lai	S1
+QHD	HNX	CTCP Que hàn điện Việt Đức	S1
+QNP	HOSE	Công ty Cổ phần Cảng Quy Nhơn	S1
+QST	HNX	CTCP Sách và Thiết bị Trường học Quảng Ninh	S1
+QTC	HNX	Công ty Cổ phần Công trình Giao thông Vận tải Quảng Nam	S1
+RAL	HOSE	Công ty Cổ phần Bóng đèn Phích nước Rạng Đông	S1
+RCL	HNX	Công Ty Cổ Phần Địa ốc Chợ Lớn	S1
+REE	HOSE	Công ty Cổ phần Cơ Điện Lạnh	S1
+RYG	HOSE	Công ty Cổ phần Sản xuất và Đầu tư Hoàng Gia	S1
+S4A	HOSE	Công ty Cổ phần Thủy điện Sê San 4A	S1
+S55	HNX	Công ty cổ phần Sông Đà 505	S1
+S99	HNX	Công ty cổ phần SCI	S1
+SAB	HOSE	Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Sài Gòn	S1
+SAF	HNX	CTCP Lương thực Thực phẩm SAFOCO	S1
+SAM	HOSE	Công ty Cổ phần SAM Holdings	S1
+SAV	HOSE	Công ty Cổ phần Hợp tác Kinh tế và Xuất nhập khẩu Savimex	S1
+SBA	HOSE	Công ty Cổ phần Sông Ba	S1
+SBG	HOSE	Công ty Cổ phần Tập đoàn Cơ khí Công nghệ cao Siba	S1
+SBT	HOSE	Công ty Cổ phần Thành Thành Công - Biên Hòa	S1
+SBV	HOSE	Công ty Cổ phần Siam Brothers Việt Nam	S1
+SC5	HOSE	Công ty Cổ phần Xây dựng Số 5	S1
+SCG	HNX	Công ty cổ phần Tập đoàn Xây dựng SCG	S1
+SCI	HNX	CTCP SCI E&C	S1
+SCR	HOSE	Công ty Cổ phần Địa ốc Sài Gòn Thương Tín	S1
+SCS	HOSE	Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn	S1
+SD5	HNX	CTCP Sông Đà 5	S1
+SD9	HNX	CTCP Sông Đà 9	S1
+SDC	HNX	CTCP Tư vấn Sông Đà	S1
+SDG	HNX	CTCP Sadico Cần Thơ	S1
+SDN	HNX	CTCP Sơn Đồng Nai	S1
+SDU	HNX	CTCP Đầu tư xây dựng và Phát triển đô thị Sông Đà	S1
+SEB	HNX	CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN ĐIỆN MIỀN TRUNG	S1
+SED	HNX	CTCP Đầu tư và Phát triển Giáo dục Phương Nam	S1
+SFC	HOSE	Công ty Cổ phần Nhiên liệu Sài Gòn	S1
+SFG	HOSE	Công ty Cổ phần Phân bón Miền Nam	S1
+SFI	HOSE	Công ty Cổ phần Đại lý Vận tải SAFI	S1
+SFN	HNX	CTCP Dệt lưới Sài Gòn	S1
+SGC	HNX	CTCP Xuất nhập khẩu Sa Giang	S1
+SGD	HNX	CTCP Sách giáo dục tại Tp. HCM	S1
+SGH	HNX	CTCP Khách sạn Sài Gòn	S1
+SGN	HOSE	Công ty Cổ phần Phục vụ Mặt đất Sài Gòn	S1
+SGR	HOSE	Công ty Cổ phần Tổng Công ty Cổ phần Địa ốc Sài Gòn	S1
+SGT	HOSE	Công ty Cổ phần Công nghệ Viễn thông Sài Gòn	S1
+SHA	HOSE	Công ty Cổ phần Sơn Hà Sài Gòn	S1
+SHB	HOSE	Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội	S1
+SHE	HNX	CTCP Phát triển năng lượng Sơn Hà	S1
+SHI	HOSE	Công ty Cổ phần Quốc tế Sơn Hà	S1
+SHN	HNX	CTCP Đầu tư Tổng hợp Hà Nội	S1
+SHP	HOSE	Công ty Cổ phần Thủy điện Miền Nam	S1
+SHS	HNX	Công ty Cổ phần chứng khoán Sài Gòn - Hà Nội	S1
+SIP	HOSE	Công ty Cổ phần Đầu tư Sài Gòn VRG	S1
+SJ1	HNX	CTCP Nông nghiệp Hùng Hậu	S1
+SJD	HOSE	Công ty Cổ phần Thủy điện Cần Đơn	S1
+SJE	HNX	CTCP Sông Đà 11	S1
+SJS	HOSE	Công ty Cổ phần SJ Group	S1
+SKG	HOSE	Công ty Cổ phần Tàu cao tốc Superdong – Kiên Giang	S1
+SLS	HNX	CTCP Mía đường Sơn La	S1
+SMA	HOSE	Công ty Cổ phần Thiết bị Phụ tùng Sài Gòn	S1
+SMB	HOSE	Công ty Cổ phần Bia Sài Gòn - Miền Trung	S1
+SMC	HOSE	Công ty Cổ phần Đầu tư Thương mại SMC	S1
+SMN	HNX	CTCP Sách và Thiết bị Giáo dục Miền Nam	S1
+SMT	HNX	Công ty cổ phần ONESPHERE	S1
+SPC	HNX	CTCP Bảo vệ Thực vật Sài Gòn	S1
+SPM	HOSE	Công ty Cổ phần S.P.M	S1
+SRA	HNX	CTCP SARA Việt Nam	S1
+SRC	HOSE	Công ty Cổ phần Cao su Sao Vàng	S1
+SRF	HOSE	Công ty Cổ phần Searefico	S1
+SSB	HOSE	Ngân hàng Thương mại Cổ phần Đông Nam Á	S1
+SSC	HOSE	Công ty Cổ phần Giống Cây trồng Miền Nam	S1
+SSI	HOSE	Công ty Cổ phần Chứng khoán SSI	S1
+SSM	HNX	CTCP Chế tạo Kết cấu thép VNECO.SSM	S1
+ST8	HOSE	Công ty Cổ phần Tập đoàn ST8	S1
+STB	HOSE	Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc	S1
+STC	HNX	CTCP Sách và Thiết bị Trường học Tp. HCM	S1
+STG	HOSE	Công ty Cổ phần Kho vận Miền Nam	S1
+STK	HOSE	Công ty Cổ phần Sợi Thế Kỷ	S1
+STP	HNX	Công ty cổ phần Công nghiệp Thương mại Sông Đà	S1
+SVC	HOSE	Công ty Cổ phần Dịch vụ Tổng hợp Sài Gòn	S1
+SVD	HOSE	Công ty Cổ phần Đầu tư & Thương mại Vũ Đăng	S1
+SVN	HNX	CTCP Tập đoàn VEXILLA Việt Nam	S1
+SVT	HOSE	Công ty Cổ phần Công nghệ Sài Gòn Viễn Đông	S1
+SZB	HNX	CTCP Sonadezi Long Bình	S1
+SZC	HOSE	Công ty Cổ phần Sonadezi Châu Đức	S1
+SZL	HOSE	Công ty Cổ phần Sonadezi Long Thành	S1
+TA9	HNX	CTCP Xây lắp Thành An 96	S1
+TBC	HOSE	Công ty Cổ phần Thủy điện Thác Bà	S1
+TCB	HOSE	Ngân hàng Thương mại Cổ phần Kỹ Thương Việt Nam	S1
+TCH	HOSE	Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy	S1
+TCI	HOSE	Công ty Cổ phần Chứng khoán Thành Công	S1
+TCL	HOSE	Công ty Cổ phần Đại lý Giao nhận Vận tải Xếp dỡ Tân Cảng	S1
+TCM	HOSE	Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công	S1
+TCO	HOSE	Công ty Cổ phần Janus Group	S1
+TCR	HOSE	Công ty Cổ phần Công nghiệp Gốm sứ TAICERA	S1
+TCT	HOSE	Công ty Cổ phần Cáp treo Núi Bà Tây Ninh	S1
+TDC	HOSE	Công ty Cổ phần Kinh doanh và Phát triển Bình Dương	S1
+TDG	HOSE	Công ty Cổ phần Đầu tư TDG GLOBAL	S1
+TDH	HOSE	Công ty Cổ phần Phát triển Nhà Thủ Đức	S1
+TDM	HOSE	Công ty Cổ phần Nước Thủ Dầu Một	S1
+TDP	HOSE	Công ty Cổ phần Thuận Đức	S1
+TDT	HNX	CTCP Đầu tư và Phát triển TDT	S1
+TDW	HOSE	Công ty Cổ phần Cấp nước Thủ Đức	S1
+TEG	HOSE	Công ty Cổ phần Trường Thành Energy Group	S1
+TET	HNX	CÔNG TY CỔ PHẦN BẤT ĐỘNG SẢN PRISTIE	S1
+TFC	HNX	Công ty Cổ phần Trang	S1
+THB	HNX	CTCP Bia Hà Nội - Thanh Hoá	S1
+THD	HNX	Công ty cổ phần Thaiholdings	S1
+THG	HOSE	Công ty Cổ phần Đầu tư và Xây dựng Tiền Giang	S1
+THS	HNX	CTCP Thanh Hoa - Sông Đà	S1
+THT	HNX	CTCP Than Hà Tu - Vinacomin	S1
+TIG	HNX	CTCP Tập đoàn Đầu tư Thăng Long	S1
+TIP	HOSE	Công ty Cổ phần Phát triển Khu Công nghiệp Tín Nghĩa	S1
+TIX	HOSE	Công ty Cổ phần Sản xuất Kinh doanh XNK Dịch vụ và Đầu tư Tân Bình	S1
+TJC	HNX	CTCP Dịch vụ Vận tải và Thương mại	S1
+TKU	HNX	CTCP Công nghiệp Tungkuang	S1
+TLD	HOSE	Công ty Cổ phần Đầu tư Xây dựng và Phát triển Đô thị Thăng Long	S1
+TLG	HOSE	Công ty Cổ phần Tập đoàn Thiên Long	S1
+TLH	HOSE	Công ty Cổ phần Tập đoàn Thép Tiến Lên	S1
+TMB	HNX	CTCP Kinh doanh than miền Bắc-Vinacomin	S1
+TMC	HNX	CTCP Thương mại Xuất nhập khẩu Thủ Đức	S1
+TMP	HOSE	Công ty Cổ phần Thủy điện Thác Mơ	S1
+TMS	HOSE	Công ty Cổ phần Transimex	S1
+TMT	HOSE	Công ty Cổ phần Ô tô TMT	S1
+TMX	HNX	CTCP Vicem Thương mại xi măng	S1
+TN1	HOSE	Công ty Cổ phần Rox Key Holdings	S1
+TNC	HOSE	Công ty Cổ phần Cao su Thống Nhất	S1
+TNG	HNX	CTCP Đầu tư và Thương mại TNG	S1
+TNH	HOSE	Công ty Cổ phần Tập đoàn Bệnh viện TNH	S1
+TNI	HOSE	Công ty Cổ phần Tập đoàn Thành Nam	S1
+TNT	HOSE	Công ty Cổ phần Tập đoàn TNT	S1
+TOT	HNX	CÔNG TY CỔ PHẦN TRANSIMEX LOGISTICS	S1
+TPB	HOSE	Ngân hàng Thương mại Cổ phần Tiên Phong	S1
+TPC	HOSE	Công ty Cổ phần Nhựa Tân Đại Hưng	S1
+TPP	HNX	CTCP Tân Phú Việt Nam	S1
+TRA	HOSE	Công ty Cổ phần Traphaco	S1
+TRC	HOSE	Công ty Cổ phần Cao su Tây Ninh	S1
+TSB	HNX	CTCP Ắc quy Tia Sáng	S1
+TSC	HOSE	Công ty Cổ phần Vật tư Kỹ thuật Nông nghiệp Cần Thơ	S1
+TTA	HOSE	Công ty Cổ phần Đầu tư Xây dựng và Phát triển Trường Thành	S1
+TTC	HNX	CTCP Gạch men Thanh Thanh	S1
+TTE	HOSE	Công ty Cổ phần Đầu tư Năng lượng Trường Thịnh	S1
+TTF	HOSE	Công ty Cổ phần Tập đoàn Kỹ nghệ Gỗ Trường Thành	S1
+TTH	HNX	CTCP Thương mại và Dịch vụ Tiến Thành	S1
+TTL	HNX	Tổng Công ty Thăng Long - CTCP	S1
+TTT	HNX	CTCP Du lịch - Thương mại Tây Ninh	S1
+TV2	HOSE	Công ty Cổ phần Tư vấn Xây dựng Điện 2	S1
+TV3	HNX	Công ty cổ phần Tư vấn Xây dựng điện 3	S1
+TV4	HNX	CTCP Tư vấn Xây dựng điện 4	S1
+TVB	HOSE	Công ty Cổ phần Chứng khoán T-Cap	S1
+TVC	HNX	Công ty Cổ phần Tập đoàn Quản lý tài sản T-Corp	S1
+TVD	HNX	CTCP Than Vàng Danh - Vinacomin	S1
+TVS	HOSE	Công ty Cổ phần Chứng khoán Thiên Việt	S1
+TVT	HOSE	Tổng Công ty Việt Thắng - CTCP	S1
+TXM	HNX	CTCP Vicem Thạch cao Xi măng	S1
+TYA	HOSE	Công ty Cổ phần Dây và Cáp điện Taya Việt Nam	S1
+UIC	HOSE	Công ty Cổ phần Đầu tư Phát triển Nhà và Đô thị IDICO	S1
+UNI	HNX	CTCP ĐẦU TƯ VÀ PHÁT TRIỂN SAO MAI VIỆT	S1
+V12	HNX	Công ty cổ phần xây dựng số 12	S1
+V21	HNX	CTCP Vinaconex 21	S1
+VBC	HNX	CTCP Nhựa Bao bì Vinh	S1
+VC1	HNX	Công ty cổ phần xây dựng số 1	S1
+VC2	HNX	Công ty cổ phần Đầu tư và Xây dựng VINA2	S1
+VC3	HNX	Công ty Cổ phần Tập đoàn Nam Mê Kông	S1
+VC6	HNX	Công ty cổ phần Xây dựng và đầu tư Visicons	S1
+VC7	HNX	CTCP TẬP ĐOÀN BGI	S1
+VC9	HNX	Công ty cổ phần xây dựng số 9- VC9	S1
+VCA	HOSE	Công ty Cổ phần Thép VICASA	S1
+VCB	HOSE	Ngân hàng Thương mại Cổ phần Ngoại Thương Việt Nam	S1
+VCC	HNX	CTCP Vinaconex 25	S1
+VCF	HOSE	Công ty Cổ phần VINACAFÉ Biên Hòa	S1
+VCG	HOSE	Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam	S1
+VCI	HOSE	Công ty Cổ phần Chứng khoán Vietcap	S1
+VCM	HNX	CTCP BV LIFE	S1
+VCS	HNX	CTCP VICOSTONE	S1
+VDL	HNX	CTCP Thực phẩm Lâm Đồng	S1
+VDP	HOSE	Công ty Cổ phần Dược phẩm Trung Ương Vidipha	S1
+VDS	HOSE	Công ty Cổ phần Chứng khoán Rồng Việt	S1
+VE1	HNX	CTCP Xây dựng điện VNECO 1	S1
+VE3	HNX	CTCP Xây dựng điện VNECO3	S1
+VE4	HNX	CTCP Xây dựng Điện Vneco 4	S1
+VFG	HOSE	Công ty Cổ phần Khử trùng Việt Nam	S1
+VFS	HNX	Công ty Cổ phần Chứng khoán Nhất Việt	S1
+VGC	HOSE	Tổng Công ty Viglacera - CTCP	S1
+VGP	HNX	CTCP Cảng Rau Quả	S1
+VGS	HNX	Công ty Cổ Phần Ống thép Việt Đức VGPIPE	S1
+VHC	HOSE	Công ty Cổ phần Vĩnh Hoàn	S1
+VHE	HNX	CTCP Dược liệu và Thực phẩm Việt Nam	S1
+VHL	HNX	CTCP Viglacera Hạ Long	S1
+VHM	HOSE	Công ty Cổ phần Vinhomes	S1
+VIB	HOSE	Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam	S1
+VIC	HOSE	Tập đoàn Vingroup - Công ty Cổ phần	S1
+VID	HOSE	Công ty Cổ phần Đầu tư Phát triển Thương mại Viễn Đông	S1
+VIF	HNX	Tổng công ty Lâm nghiệp Việt Nam- CTCP	S1
+VIG	HNX	Công ty cổ phần Chứng khoán Đầu tư Tài chính Việt Nam	S1
+VIP	HOSE	Công ty Cổ phần Vận tải Xăng dầu VIPCO	S1
+VIT	HNX	CÔNG TY CỔ PHẦN VIGLACERA TIÊN SƠN	S1
+VIX	HOSE	Công ty Cổ phần Chứng khoán VIX	S1
+VJC	HOSE	Công ty Cổ phần Hàng không VietJet	S1
+VLA	HNX	CTCP Đầu tư và phát triển công nghệ Văn Lang	S1
+VMC	HNX	Công ty cổ phần VIMECO	S1
+VMD	HOSE	Công ty Cổ phần Y Dược phẩm Vimedimex	S1
+VMS	HNX	Công ty cổ phần Phát triển Hàng hải	S1
+VNC	HNX	CTCP Tập đoàn Vinacontrol	S1
+VND	HOSE	Công ty Cổ phần Chứng khoán VNDIRECT	S1
+VNF	HNX	CTCP Vinafreight	S1
+VNG	HOSE	Công ty Cổ phần Du lịch Thành Thành Công	S1
+VNL	HOSE	Công ty Cổ phần Logistics Vinalink	S1
+VNM	HOSE	Công ty Cổ phần Sữa Việt Nam	S1
+VNR	HNX	Tổng CTCP Tái Bảo hiểm Quốc gia Việt Nam	S1
+VNS	HOSE	Công ty Cổ phần Ánh Dương Việt Nam	S1
+VNT	HNX	CTCP Giao nhận Vận tải Ngoại thương	S1
+VOS	HOSE	Công ty Cổ phần Vận tải Biển Việt Nam	S1
+VPB	HOSE	Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng	S1
+VPD	HOSE	Công ty Cổ phần Phát triển Điện lực Việt Nam	S1
+VPG	HOSE	Công ty Cổ phần Đầu tư Thương mại Xuất nhập khẩu Việt Phát	S1
+VPH	HOSE	Công ty Cổ phần Vạn Phát Hưng	S1
+VPI	HOSE	Công ty Cổ phần Phát triển Bất động sản Văn Phú	S1
+VPS	HOSE	Công ty Cổ phần Thuốc sát trùng Việt Nam	S1
+VRC	HOSE	Công ty Cổ phần Bất động sản và Đầu tư VRC	S1
+VRE	HOSE	Công ty Cổ phần Vincom Retail	S1
+VSA	HNX	CTCP Đại lý Hàng hải Việt Nam	S1
+VSC	HOSE	Công ty Cổ phần Container Việt Nam	S1
+VSH	HOSE	Công ty Cổ phần Thủy điện Vĩnh Sơn - Sông Hinh	S1
+VSI	HOSE	Công ty Cổ phần Đầu tư và Xây dựng Cấp thoát nước	S1
+VSM	HNX	CTCP Container Miền Trung	S1
+VTB	HOSE	Công ty Cổ phần Viettronics Tân Bình	S1
+VTC	HNX	CTCP Viễn thông VTC	S1
+VTH	HNX	Công ty Cổ phần Dây cáp điện Việt Thái	S1
+VTJ	HNX	CTCP Thương mại và Đầu tư Vi na ta ba	S1
+VTO	HOSE	Công ty Cổ phần Vận tải Xăng dầu VITACO	S1
+VTP	HOSE	Tổng Công ty Cổ phần Bưu chính Viettel	S1
+VTV	HNX	Công ty Cổ phần Năng lượng và Môi trường VICEM	S1
+VTZ	HNX	CTCP Sản xuất và Thương mại Nhựa Việt Thành	S1
+WCS	HNX	CTCP Bến xe Miền Tây	S1
+WSS	HNX	Công ty Cổ phần Chứng khoán Phố Wall	S1
+X20	HNX	CTCP X20	S1
+YBM	HOSE	Công ty Cổ phần YBM	S1
+YEG	HOSE	Công ty Cổ phần Tập đoàn Yeah1	S1

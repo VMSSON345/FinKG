@@ -1,0 +1,53 @@
+# GNN-QE-style model on ULTRA code, trained from scratch (D11): UltraQuery with the relation-graph
+# model (RelNBFNet) replaced by a learned embedding per relation (finhrm.ultra_compat.LearnedRelations).
+# Same entity model, logic and optimiser as configs/exp/ultraquery_eval_transductive.yaml. Run via
+# scripts/run_ultra_query.py; num_rel = number of relation ids incl. inverses (FB15k-237: 474).
+output_dir: {{ output_dir }}
+
+dataset:
+  class: {{ dataset }}
+  root: {{ data_root }}
+
+
+model:
+  class: UltraQuery
+  model: 
+    class: Ultra
+    relation_model:
+      class: LearnedRelations
+      num_relation: {{ num_rel }}
+      input_dim: 64
+    entity_model:
+      class: QueryNBFNet
+      input_dim: 64
+      hidden_dims: [64, 64, 64, 64, 64, 64]
+      message_func: distmult
+      aggregate_func: sum
+      short_cut: yes
+      layer_norm: yes
+  logic: product
+  dropout_ratio: 0.25
+  threshold: {{ threshold }}
+  more_dropout: 0.0
+
+task:
+  name: TransductiveInference
+  strict_negative: yes
+  adversarial_temperature: 0.2
+  sample_weight: no
+  metric: [mrr, hits@1, hits@3, hits@10]   # auroc, spearmanr, mape are supported as well
+
+optimizer:
+  class: Adam
+  lr: 5.0e-4
+
+train:
+  gpus: {{ gpus }}
+  batch_size:  {{ bs }}  
+  num_epoch: {{ epochs }}                # total number of optimization steps will be num_epochs * batch_per_epoch
+  batch_per_epoch: {{ bpe }}             # number of batches to be considered as "one epoch"
+  log_interval: 100
+  fast_test: 1000                       # UltraQuery is slower in inference, use this option for a random subsample of valid data
+                 
+ultra_ckpt: null                        # trained from scratch
+ultraquery_ckpt: {{ qe_ckpt }}          # set only to resume / evaluate a GNN-QE checkpoint

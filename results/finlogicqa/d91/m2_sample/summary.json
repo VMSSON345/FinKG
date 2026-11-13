@@ -1,0 +1,154 @@
+{
+ "decision": "D91 (2)",
+ "gate": {
+  "n": 60,
+  "body": {
+   "dung": 32,
+   "sai": 26,
+   "khong_ro": 2
+  },
+  "body_dung": 32,
+  "body_rate": 0.533,
+  "body_wilson95": [
+   0.409,
+   0.654
+  ],
+  "reverse": {
+   "dung": 32
+  },
+  "reverse_dung": 32,
+  "reverse_rate": 1.0,
+  "reverse_wilson95": [
+   0.893,
+   1.0
+  ]
+ },
+ "adopt_M2": true,
+ "by_relation": {
+  "impacted_by": {
+   "n": 30,
+   "body": {
+    "dung": 27,
+    "sai": 2,
+    "khong_ro": 1
+   },
+   "body_dung": 27,
+   "body_rate": 0.9,
+   "body_wilson95": [
+    0.744,
+    0.965
+   ],
+   "reverse": {
+    "dung": 27
+   },
+   "reverse_dung": 27,
+   "reverse_rate": 1.0,
+   "reverse_wilson95": [
+    0.875,
+    1.0
+   ]
+  },
+  "impacts": {
+   "n": 30,
+   "body": {
+    "sai": 24,
+    "dung": 5,
+    "khong_ro": 1
+   },
+   "body_dung": 5,
+   "body_rate": 0.167,
+   "body_wilson95": [
+    0.073,
+    0.336
+   ],
+   "reverse": {
+    "dung": 5
+   },
+   "reverse_dung": 5,
+   "reverse_rate": 1.0,
+   "reverse_wilson95": [
+    0.566,
+    1.0
+   ]
+  },
+  "regulates": {
+   "n": 20,
+   "body": {
+    "sai": 10,
+    "dung": 8,
+    "khong_ro": 2
+   },
+   "body_dung": 8,
+   "body_rate": 0.4,
+   "body_wilson95": [
+    0.219,
+    0.613
+   ],
+   "reverse": {
+    "dung": 8
+   },
+   "reverse_dung": 8,
+   "reverse_rate": 1.0,
+   "reverse_wilson95": [
+    0.676,
+    1.0
+   ]
+  },
+  "subject_to": {
+   "n": 20,
+   "body": {
+    "sai": 9,
+    "dung": 8,
+    "khong_ro": 3
+   },
+   "body_dung": 8,
+   "body_rate": 0.4,
+   "body_wilson95": [
+    0.219,
+    0.613
+   ],
+   "reverse": {
+    "dung": 7,
+    "sai": 1
+   },
+   "reverse_dung": 7,
+   "reverse_rate": 0.875,
+   "reverse_wilson95": [
+    0.529,
+    0.978
+   ]
+  }
+ },
+ "m1_descriptive": {
+  "n": 40,
+  "body": {
+   "sai": 19,
+   "dung": 16,
+   "khong_ro": 5
+  },
+  "body_dung": 16,
+  "body_rate": 0.4,
+  "body_wilson95": [
+   0.263,
+   0.554
+  ],
+  "reverse": {
+   "dung": 15,
+   "sai": 1
+  },
+  "reverse_dung": 15,
+  "reverse_rate": 0.938,
+  "reverse_wilson95": [
+   0.717,
+   0.989
+  ]
+ },
+ "reverse_not_dung": [
+  {
+   "id": "74",
+   "edge": "subject_to(co:tko, place:u.s. state and local jurisdiction)",
+   "reverse": "sai",
+   "note": "Thuc the la TKO OpCo (cong ty con); reverse: 'place' chi danh thue, khong phai co quan quan ly/giam sat"
+  }
+ ]
+}

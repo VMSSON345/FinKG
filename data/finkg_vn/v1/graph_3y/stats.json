@@ -1,0 +1,547 @@
+{
+  "consecutive_years": {
+    "2022->2023": {
+      "by_relation": {
+        "associate_of": {
+          "both": 537,
+          "earlier_year_only": 113,
+          "later_year_only": 135
+        },
+        "audited_by": {
+          "both": 409,
+          "earlier_year_only": 70,
+          "later_year_only": 80
+        },
+        "ceo_of": {
+          "both": 354,
+          "earlier_year_only": 107,
+          "later_year_only": 99
+        },
+        "chairman_of": {
+          "both": 392,
+          "earlier_year_only": 105,
+          "later_year_only": 88
+        },
+        "headquartered_in": {
+          "both": 471,
+          "earlier_year_only": 9,
+          "later_year_only": 11
+        },
+        "subsidiary_of": {
+          "both": 2020,
+          "earlier_year_only": 360,
+          "later_year_only": 406
+        }
+      },
+      "tickers_with_facts_in_both_years": 497
+    },
+    "2023->2024": {
+      "by_relation": {
+        "associate_of": {
+          "both": 551,
+          "earlier_year_only": 145,
+          "later_year_only": 149
+        },
+        "audited_by": {
+          "both": 414,
+          "earlier_year_only": 104,
+          "later_year_only": 103
+        },
+        "ceo_of": {
+          "both": 378,
+          "earlier_year_only": 100,
+          "later_year_only": 111
+        },
+        "chairman_of": {
+          "both": 418,
+          "earlier_year_only": 91,
+          "later_year_only": 101
+        },
+        "headquartered_in": {
+          "both": 492,
+          "earlier_year_only": 16,
+          "later_year_only": 13
+        },
+        "subsidiary_of": {
+          "both": 2198,
+          "earlier_year_only": 282,
+          "later_year_only": 417
+        }
+      },
+      "tickers_with_facts_in_both_years": 527
+    },
+    "warning": "Chênh lệch giữa hai năm lẫn cả thay đổi thật lẫn dòng trích sót hoặc tên đọc khác nhau; chỉ là mô tả, không phải số thay đổi thật."
+  },
+  "distinct_extractor_edges": {
+    "by_relation": {
+      "associate_of": {
+        "fy2024": 740,
+        "relative_increase": 0.3689189189189188,
+        "three_years": 1013
+      },
+      "audited_by": {
+        "fy2024": 590,
+        "relative_increase": 0.32711864406779667,
+        "three_years": 783
+      },
+      "ceo_of": {
+        "fy2024": 556,
+        "relative_increase": 0.3902877697841727,
+        "three_years": 773
+      },
+      "chairman_of": {
+        "fy2024": 596,
+        "relative_increase": 0.33221476510067105,
+        "three_years": 794
+      },
+      "headquartered_in": {
+        "fy2024": 577,
+        "relative_increase": 0.04679376083188913,
+        "three_years": 604
+      },
+      "subsidiary_of": {
+        "fy2024": 2715,
+        "relative_increase": 0.21289134438305712,
+        "three_years": 3293
+      }
+    },
+    "fy2024": 5774,
+    "relative_increase": 0.25736058191894706,
+    "three_years": 7260
+  },
+  "distinct_extractor_edges_by_years_present": {
+    "1": 1975,
+    "2": 1602,
+    "3": 3683
+  },
+  "distinct_extractor_edges_by_years_present_by_relation": {
+    "associate_of": {
+      "1": 331,
+      "2": 241,
+      "3": 441
+    },
+    "audited_by": {
+      "1": 267,
+      "2": 179,
+      "3": 337
+    },
+    "ceo_of": {
+      "1": 285,
+      "2": 203,
+      "3": 285
+    },
+    "chairman_of": {
+      "1": 261,
+      "2": 205,
+      "3": 328
+    },
+    "headquartered_in": {
+      "1": 47,
+      "2": 99,
+      "3": 458
+    },
+    "subsidiary_of": {
+      "1": 784,
+      "2": 675,
+      "3": 1834
+    }
+  },
+  "distinct_extractor_edges_total_vs_fy2024": {
+    "distinct_extractor_edges": [
+      7260,
+      5774
+    ],
+    "nodes": [
+      5875,
+      4826
+    ]
+  },
+  "edge_rows_by_relation_year": {
+    "associate_of": {
+      "2022": 700,
+      "2023": 696,
+      "2024": 740
+    },
+    "audited_by": {
+      "2022": 527,
+      "2023": 519,
+      "2024": 590
+    },
+    "ceo_of": {
+      "2022": 511,
+      "2023": 479,
+      "2024": 556
+    },
+    "chairman_of": {
+      "2022": 549,
+      "2023": 510,
+      "2024": 596
+    },
+    "headquartered_in": {
+      "2022": 533,
+      "2023": 509,
+      "2024": 577
+    },
+    "in_sector": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 257
+    },
+    "listed_on": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 604
+    },
+    "subsidiary_of": {
+      "2022": 2441,
+      "2023": 2480,
+      "2024": 2715
+    }
+  },
+  "extractor_edge_rows_by_year": {
+    "2022": 5261,
+    "2023": 5193,
+    "2024": 5774
+  },
+  "extractor_edge_rows_total": 16228,
+  "flag_counts_by_year": {
+    "2022": {
+      "acting": 13,
+      "alias:S1": 120,
+      "alias_self": 2,
+      "auditor_not_in_brand_list": 70,
+      "below_recall_threshold": 511,
+      "count_mismatch": 609,
+      "deputy_in_charge": 6,
+      "director_as_head": 79,
+      "fy_not_dec31": 59,
+      "jv": 45,
+      "multi_ceo": 22,
+      "multi_chairman": 44,
+      "mutual_subsidiary": 2,
+      "name_suspect": 13,
+      "title_glued": 85
+    },
+    "2023": {
+      "acting": 5,
+      "alias:S1": 113,
+      "alias_self": 1,
+      "auditor_not_in_brand_list": 67,
+      "below_recall_threshold": 479,
+      "count_mismatch": 682,
+      "deputy_in_charge": 3,
+      "director_as_head": 71,
+      "fy_not_dec31": 122,
+      "jv": 33,
+      "multi_ceo": 28,
+      "multi_chairman": 16,
+      "name_suspect": 15,
+      "title_glued": 74
+    },
+    "2024": {
+      "acting": 9,
+      "alias:S1": 129,
+      "alias_self": 1,
+      "auditor_not_in_brand_list": 68,
+      "below_recall_threshold": 441,
+      "count_mismatch": 509,
+      "deputy_in_charge": 4,
+      "director_as_head": 87,
+      "fy_not_dec31": 70,
+      "jv": 31,
+      "multi_ceo": 33,
+      "multi_chairman": 30,
+      "name_suspect": 25,
+      "title_glued": 100
+    }
+  },
+  "fy2024_reference": {
+    "distinct_extractor_edges": 5774,
+    "extractor_edge_rows": 5774,
+    "nodes": 4826
+  },
+  "held_out_reserve_pairs": [
+    "AAA/2023",
+    "ABT/2022",
+    "BXH/2022",
+    "CRE/2023",
+    "HDG/2022",
+    "KMR/2023",
+    "PMS/2022",
+    "SRC/2022",
+    "TLH/2023",
+    "TV3/2023",
+    "VCB/2022",
+    "VTZ/2023"
+  ],
+  "merge_sources": [
+    "S1"
+  ],
+  "nodes_by_type": {
+    "auditor": 40,
+    "co": 610,
+    "exchange": 2,
+    "org": 3635,
+    "person": 1526,
+    "province": 52,
+    "sector": 10
+  },
+  "nodes_by_years_present": {
+    "2022": 519,
+    "2022,2023": 357,
+    "2022,2023,2024": 3301,
+    "2022,2024": 281,
+    "2023": 173,
+    "2023,2024": 547,
+    "2024": 697
+  },
+  "nodes_fy2024": 4826,
+  "nodes_new_by_type": {
+    "auditor": 9,
+    "org": 658,
+    "person": 382
+  },
+  "nodes_new_total": 1049,
+  "nodes_total": 5875,
+  "ownership_subgraph": {
+    "fy2024": {
+      "edges_distinct": 3455,
+      "nodes": 3397,
+      "share_degree_1": 0.8136591109802768,
+      "share_in_largest_component": 0.048866647041507214
+    },
+    "note": "extracted subsidiary_of and associate_of edges, undirected, distinct pairs",
+    "three_years": {
+      "edges_distinct": 4225,
+      "nodes": 4078,
+      "share_degree_1": 0.8148602256007847,
+      "share_in_largest_component": 0.08607160372731731
+    }
+  },
+  "pass_rate": {
+    "2022": {
+      "by_layer": {
+        "core": {
+          "pass": 1723,
+          "rate": 0.7671415850400712,
+          "rows": 2246
+        },
+        "ext": {
+          "pass": 2851,
+          "rate": 0.9456053067993366,
+          "rows": 3015
+        }
+      },
+      "by_relation": {
+        "associate_of": {
+          "pass": 649,
+          "rate": 0.9271428571428572,
+          "rows": 700
+        },
+        "audited_by": {
+          "pass": 527,
+          "rate": 1.0,
+          "rows": 527
+        },
+        "ceo_of": {
+          "pass": 489,
+          "rate": 0.9569471624266145,
+          "rows": 511
+        },
+        "chairman_of": {
+          "pass": 505,
+          "rate": 0.9198542805100182,
+          "rows": 549
+        },
+        "headquartered_in": {
+          "pass": 533,
+          "rate": 1.0,
+          "rows": 533
+        },
+        "subsidiary_of": {
+          "pass": 1871,
+          "rate": 0.7664891437935273,
+          "rows": 2441
+        }
+      },
+      "overall": {
+        "pass": 4574,
+        "rate": 0.8694164607489071,
+        "rows": 5261
+      }
+    },
+    "2023": {
+      "by_layer": {
+        "core": {
+          "pass": 1682,
+          "rate": 0.7593679458239277,
+          "rows": 2215
+        },
+        "ext": {
+          "pass": 2773,
+          "rate": 0.9311618535930154,
+          "rows": 2978
+        }
+      },
+      "by_relation": {
+        "associate_of": {
+          "pass": 618,
+          "rate": 0.8879310344827587,
+          "rows": 696
+        },
+        "audited_by": {
+          "pass": 519,
+          "rate": 1.0,
+          "rows": 519
+        },
+        "ceo_of": {
+          "pass": 451,
+          "rate": 0.941544885177453,
+          "rows": 479
+        },
+        "chairman_of": {
+          "pass": 494,
+          "rate": 0.9686274509803922,
+          "rows": 510
+        },
+        "headquartered_in": {
+          "pass": 509,
+          "rate": 1.0,
+          "rows": 509
+        },
+        "subsidiary_of": {
+          "pass": 1864,
+          "rate": 0.7516129032258064,
+          "rows": 2480
+        }
+      },
+      "overall": {
+        "pass": 4455,
+        "rate": 0.8578856152512998,
+        "rows": 5193
+      }
+    },
+    "2024": {
+      "by_layer": {
+        "core": {
+          "pass": 2119,
+          "rate": 0.8489583333333334,
+          "rows": 2496
+        },
+        "ext": {
+          "pass": 3063,
+          "rate": 0.934411226357535,
+          "rows": 3278
+        }
+      },
+      "by_relation": {
+        "associate_of": {
+          "pass": 665,
+          "rate": 0.8986486486486487,
+          "rows": 740
+        },
+        "audited_by": {
+          "pass": 590,
+          "rate": 1.0,
+          "rows": 590
+        },
+        "ceo_of": {
+          "pass": 523,
+          "rate": 0.9406474820143885,
+          "rows": 556
+        },
+        "chairman_of": {
+          "pass": 566,
+          "rate": 0.9496644295302014,
+          "rows": 596
+        },
+        "headquartered_in": {
+          "pass": 577,
+          "rate": 1.0,
+          "rows": 577
+        },
+        "subsidiary_of": {
+          "pass": 2261,
+          "rate": 0.8327808471454881,
+          "rows": 2715
+        }
+      },
+      "overall": {
+        "pass": 5182,
+        "rate": 0.8974714236231383,
+        "rows": 5774
+      }
+    },
+    "all": {
+      "by_layer": {
+        "core": {
+          "pass": 5524,
+          "rate": 0.794020411096737,
+          "rows": 6957
+        },
+        "ext": {
+          "pass": 8687,
+          "rate": 0.937007874015748,
+          "rows": 9271
+        }
+      },
+      "by_relation": {
+        "associate_of": {
+          "pass": 1932,
+          "rate": 0.9044943820224719,
+          "rows": 2136
+        },
+        "audited_by": {
+          "pass": 1636,
+          "rate": 1.0,
+          "rows": 1636
+        },
+        "ceo_of": {
+          "pass": 1463,
+          "rate": 0.946313065976714,
+          "rows": 1546
+        },
+        "chairman_of": {
+          "pass": 1565,
+          "rate": 0.945619335347432,
+          "rows": 1655
+        },
+        "headquartered_in": {
+          "pass": 1619,
+          "rate": 1.0,
+          "rows": 1619
+        },
+        "subsidiary_of": {
+          "pass": 5996,
+          "rate": 0.785227867993714,
+          "rows": 7636
+        }
+      },
+      "overall": {
+        "pass": 14211,
+        "rate": 0.8757086517130885,
+        "rows": 16228
+      }
+    }
+  },
+  "removed_by_rule_year": {
+    "2022": {},
+    "2023": {},
+    "2024": {}
+  },
+  "reports_with_facts": {
+    "2022": 551,
+    "2023": 528,
+    "2024": 601
+  },
+  "tickers_by_number_of_years_with_facts": {
+    "1": 24,
+    "2": 84,
+    "3": 496
+  },
+  "years": [
+    2022,
+    2023,
+    2024
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "decision": "D93 (ff)-(fi)",
+  "seed": 20261125,
+  "years": [
+    "2022",
+    "2023"
+  ],
+  "cells_order": [
+    "core",
+    "HOSE/consolidated",
+    "HOSE/other",
+    "HNX/consolidated",
+    "HNX/other"
+  ],
+  "allocation": {
+    "core": 3,
+    "HOSE/consolidated": 3,
+    "HOSE/other": 1,
+    "HNX/consolidated": 3,
+    "HNX/other": 2
+  },
+  "reserves": {
+    "core": 2,
+    "HOSE/consolidated": 1,
+    "HOSE/other": 1,
+    "HNX/consolidated": 1,
+    "HNX/other": 1
+  },
+  "listing_sha256": "7cb7de4730131caab28db6d6b9dfef51287f900f9f71e37752500e96470f5924",
+  "population": {
+    "2022": {
+      "core": 112,
+      "HOSE/consolidated": 158,
+      "HOSE/other": 80,
+      "HNX/consolidated": 67,
+      "HNX/other": 143
+    },
+    "2023": {
+      "core": 106,
+      "HOSE/consolidated": 161,
+      "HOSE/other": 69,
+      "HNX/consolidated": 72,
+      "HNX/other": 130
+    }
+  },
+  "pool_after_exclusion": {
+    "2022": {
+      "core": 112,
+      "HOSE/consolidated": 158,
+      "HOSE/other": 80,
+      "HNX/consolidated": 67,
+      "HNX/other": 143
+    },
+    "2023": {
+      "core": 101,
+      "HOSE/consolidated": 157,
+      "HOSE/other": 67,
+      "HNX/consolidated": 68,
+      "HNX/other": 127
+    }
+  },
+  "sample": {
+    "2022": {
+      "core": {
+        "main": [
+          "BCM",
+          "IDV",
+          "CTG"
+        ],
+        "reserve": [
+          "VCB",
+          "HDG"
+        ]
+      },
+      "HOSE/consolidated": {
+        "main": [
+          "DC4",
+          "HHP",
+          "CTI"
+        ],
+        "reserve": [
+          "ABT"
+        ]
+      },
+      "HOSE/other": {
+        "main": [
+          "HNA"
+        ],
+        "reserve": [
+          "SRC"
+        ]
+      },
+      "HNX/consolidated": {
+        "main": [
+          "ALT",
+          "NHC",
+          "DL1"
+        ],
+        "reserve": [
+          "PMS"
+        ]
+      },
+      "HNX/other": {
+        "main": [
+          "HVT",
+          "TPP"
+        ],
+        "reserve": [
+          "BXH"
+        ]
+      }
+    },
+    "2023": {
+      "core": {
+        "main": [
+          "GEX",
+          "VRE",
+          "SAB"
+        ],
+        "reserve": [
+          "CRE",
+          "AAA"
+        ]
+      },
+      "HOSE/consolidated": {
+        "main": [
+          "BFC",
+          "VSI",
+          "ACG"
+        ],
+        "reserve": [
+          "TLH"
+        ]
+      },
+      "HOSE/other": {
+        "main": [
+          "GSP"
+        ],
+        "reserve": [
+          "KMR"
+        ]
+      },
+      "HNX/consolidated": {
+        "main": [
+          "VC2",
+          "SDC",
+          "MVB"
+        ],
+        "reserve": [
+          "VTZ"
+        ]
+      },
+      "HNX/other": {
+        "main": [
+          "KST",
+          "HGM"
+        ],
+        "reserve": [
+          "TV3"
+        ]
+      }
+    }
+  },
+  "test_pairs": [
+    "ACG/2023",
+    "ALT/2022",
+    "BCM/2022",
+    "BFC/2023",
+    "CTG/2022",
+    "CTI/2022",
+    "DC4/2022",
+    "DL1/2022",
+    "GEX/2023",
+    "GSP/2023",
+    "HGM/2023",
+    "HHP/2022",
+    "HNA/2022",
+    "HVT/2022",
+    "IDV/2022",
+    "KST/2023",
+    "MVB/2023",
+    "NHC/2022",
+    "SAB/2023",
+    "SDC/2023",
+    "TPP/2022",
+    "VC2/2023",
+    "VRE/2023",
+    "VSI/2023"
+  ],
+  "reserve_pairs": [
+    "AAA/2023",
+    "ABT/2022",
+    "BXH/2022",
+    "CRE/2023",
+    "HDG/2022",
+    "KMR/2023",
+    "PMS/2022",
+    "SRC/2022",
+    "TLH/2023",
+    "TV3/2023",
+    "VCB/2022",
+    "VTZ/2023"
+  ],
+  "reserve_used": [],
+  "replaced": [],
+  "note": "Main and reserve pairs are blind: no report of a listed pair is opened or run through the extractor; unused reserve pairs stay out of every run until the user releases them (D93 (fi))."
+}

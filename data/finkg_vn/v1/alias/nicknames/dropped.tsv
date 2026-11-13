@@ -1,0 +1,3 @@
+ticker	nickname	source	reason	conflict_with
+GAS	PV Gas	model	duplicate_row	
+GMD	Gemadept	model	redundant_own	co:GMD

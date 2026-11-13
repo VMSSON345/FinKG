@@ -1,0 +1,42 @@
+{
+  "listed_tickers": 697,
+  "name_sources": {
+    "S1_hsx_rows": 408,
+    "S1_hnx_rows": 299,
+    "S2_hnx30_rows": 40,
+    "S2_hose_text_file": "not used (lost Vietnamese characters in every name, D93 (eu)(3))",
+    "S1_tickers_outside_listing": 32,
+    "S2_tickers_outside_listing": 0,
+    "S1_exchange_differs_from_listing": 0
+  },
+  "facts_files_used": 601,
+  "tickers_with_S1_name": 675,
+  "tickers_with_S2_name": 15,
+  "tickers_with_S3_name": 569,
+  "tickers_with_S1S2_key_in_table": 663,
+  "tickers_with_only_S3_key_in_table": 8,
+  "tickers_without_any_key_in_table": 26,
+  "listed_tickers_without_any_name": 14,
+  "keys_in_table": {
+    "S1": 663,
+    "S2": 1,
+    "S3": 120,
+    "total": 784
+  },
+  "conflicts_per_rule": {
+    "s12_shared": 1,
+    "s3_is_s12_of_other": 1,
+    "s3_shared": 6,
+    "short_key": 19
+  },
+  "holding_rows_total": 3455,
+  "holding_rows_empty_key": 0,
+  "holding_rows_linked_by_S1": 129,
+  "holding_rows_linked_by_S3_only": 7,
+  "holding_rows_self": 1,
+  "holding_rows_unlinked": 3318,
+  "distinct_linked_pairs_S1": 122,
+  "distinct_linked_pairs_S3": 5,
+  "distinct_unlinked_keys": 2971,
+  "unlinked_keys_near_score_ge_85": 95
+}

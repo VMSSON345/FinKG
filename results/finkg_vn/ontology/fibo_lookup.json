@@ -1,0 +1,1204 @@
+[
+ {
+  "code": "F01",
+  "concept_vi": "Người (cá nhân giữ chức)",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/Person",
+    "kind": "class",
+    "label": "person",
+    "definition": "individual human being, with consciousness of self",
+    "notes": [
+     "synonym: natural person"
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/Party"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/AgentsAndPeople/People.rdf",
+    "role_like": false,
+    "suggested_match": "exact",
+    "why_vi": "Lớp Person của FIBO trùng nghĩa với nút Person của ta (cá nhân, không phải vai trò)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/LegallyCompetentNaturalPerson",
+    "kind": "class",
+    "label": "legally competent natural person",
+    "definition": "person who is considered competent, under the circumstances, to enter into a contract, conduct business, or participate in other activities that generally require the mental ability to understand problems and make decisions on his or her own behalf",
+    "notes": [
+     "The definition of mental competence, and potentially of the age of majority, is a function of the situation and law in a given jurisdiction."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/Person",
+     "https://www.omg.org/spec/Commons/Organizations/LegalPerson"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/LegalPersons.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Chỉ là người có năng lực hành vi; hẹp hơn Person, ta không cần phân biệt."
+   }
+  ],
+  "not_found": []
+ },
+ {
+  "code": "F02",
+  "concept_vi": "Chủ tịch hội đồng quản trị; quan hệ 'là chủ tịch của'",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMember",
+    "kind": "class",
+    "label": "board member",
+    "definition": "party that has fiduciary responsibility with respect to the organization, including but not limited to determining and executing corporate policy",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Organizations/OrganizationMember",
+     "https://www.omg.org/spec/Commons/BusinessAuthorizations/LegallyDelegatedAuthority",
+     "https://www.omg.org/spec/Commons/BusinessAuthorizations/ResponsibleParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "broader",
+    "why_vi": "Thành viên hội đồng quản trị (vai trò); chủ tịch là trường hợp riêng, FIBO không có lớp chủ tịch."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isDirectorOf",
+    "kind": "object_property",
+    "label": "is director of",
+    "definition": "indicates the organization that the board member oversees",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMember",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Quan hệ 'là thành viên HĐQT của' tổng quát hơn chairman_of; chiều BoardMember → tổ chức."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/hasDirector",
+    "kind": "object_property",
+    "label": "has director",
+    "definition": "indicates a member of the board of directors of the organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMember",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Nghịch đảo của isDirectorOf (tổ chức → thành viên HĐQT)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardOfDirectors",
+    "kind": "class",
+    "label": "board of directors",
+    "definition": "group of people comprising the governing body of an organization that has the authority to set organizational strategy and policies as well as to select and, to some degree manage, leadership",
+    "notes": [
+     "For a public, for profit organization, its members (directors) are elected normally by the subscribers (stockholders) of the firm (generally at an annual general meeting) to govern the firm and look after the subscribers' interests. In the case of a not-for-profit organization, the board ensures the organization is acting in line with its mission. The board has the ultimate decision-making authority and, in general, is empowered to (1) set the company's policy, objectives, and overall direction, (2) adopt bylaws, (3) name members of the advisory, executive, finance, and other committees, (4) hire, monitor, evaluate, and fire the managing director and senior executives, (5) determine and pay the dividend, and (6) issue additional shares. Though all its members might not be engaged in the company's day-to-day operations, the entire board is held liable (under the doctrine of collective responsibility) for the consequences of the firm's policies, actions, and failures to act. Members of the board usually include senior-most executives (called inside directors or executive directors) as well as experts or respected persons chosen from the wider community (called outside directors or non-executive directors)."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Bản thân hội đồng quản trị (nhóm), không phải chức chủ tịch."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMembership",
+    "kind": "class",
+    "label": "board membership",
+    "definition": "situation relating an individual member of the board of directors to the organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Tình huống nối thành viên với tổ chức; dùng được nếu cần cụ thể hóa chức danh theo thời gian."
+   }
+  ],
+  "not_found": [
+   "Chairman",
+   "ChairOfTheBoard",
+   "ChairPerson",
+   "hasChair",
+   "isChairOf (không có thuật ngữ nào trong các mô-đun đã tải; chỉ thấy từ 'chairman' trong explanatoryNote của ChiefExecutiveOfficer)"
+  ]
+ },
+ {
+  "code": "F03",
+  "concept_vi": "Người đứng đầu điều hành (tổng giám đốc); quan hệ 'là CEO của'",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ChiefExecutiveOfficer",
+    "kind": "class",
+    "label": "chief executive officer",
+    "definition": "top corporate officer responsible for an organization's overall operations and performance",
+    "notes": [
+     "He or she is the leader of the firm, serves as the main link between the board of directors (the board) and the firm's various parts or levels, and is held solely responsible for the firm's success or failure. One of the major duties of a CEO is to maintain and implement corporate policy, as established by the board. Also called President or managing director, he or she may also be the chairman (or chairperson) of the board."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/PrincipalParty",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateOfficer",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExecutiveBoardMember"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "close",
+    "why_vi": "CEO = 'top corporate officer responsible for an organization's overall operations and performance'; khớp ý ceo_of; ta còn tính phó tổng giám đốc phụ trách điều hành khi không có tổng giám đốc, nên chỉ close."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isOfficerOf",
+    "kind": "object_property",
+    "label": "is officer of",
+    "definition": "indicates the organization that the person has some authority over and managerial responsibility for",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateOfficer",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Quan hệ 'là cán bộ điều hành của', tổng quát hơn ceo_of; chiều người → tổ chức."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/hasCorporateOfficer",
+    "kind": "object_property",
+    "label": "has corporate officer",
+    "definition": "indicates an officer of the organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateOfficer",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Nghịch đảo của isOfficerOf (tổ chức → cán bộ điều hành)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateOfficer",
+    "kind": "class",
+    "label": "corporate officer",
+    "definition": "high-level management executive of a corporation or other organization, hired by the board of directors or the business owner(s), charged with certain operational responsibilities, and who has the authority to act on behalf of the organization, including the authority to enter into contracts on behalf of the organization",
+    "notes": [
+     "In banking, corporate officers have the legal capacity to execute some documents and make certain decisions on behalf of the institution due to the nature of the business. The level of authority varies depending on the role the officer plays, however, and based on bank policy. In large institutions, corporate officers may include loan/lending officers, those in certain supervisory roles, and others with varying degrees of authority, and frequently they are given a 'vice president' title, particularly if they are customer facing. Hiring and other decisions related to such corporate officers may be delegated to more operational levels, rather than by the board directly, with respect to such personnel.",
+     "Note that in most cases in the United States, corporate officers, especially those with signatory capacity and other fiduciary responsibilities must be employees, especially with respect to financial institutions and other highly regulated domains. There are cases, however, when an independent contractor or professional services provider may play the role of a corporate officer, such as a 'CFO for hire', which is a common practice in start-up organizations."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Executive",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Signatory",
+     "https://www.omg.org/spec/Commons/Organizations/OrganizationMember"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "broader",
+    "why_vi": "Cán bộ điều hành cấp cao nói chung; CEO là lớp con."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Executive",
+    "kind": "class",
+    "label": "executive",
+    "definition": "person appointed and given the responsibility to manage the affairs of an organization and the authority to make decisions within specified role-specific boundaries",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/BusinessAuthorizations/LegallyDelegatedAuthority"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "broader",
+    "why_vi": "Lớp trên của CorporateOfficer."
+   }
+  ],
+  "not_found": [
+   "hasOfficer",
+   "isChiefExecutiveOf",
+   "hasCEO (không có thuộc tính riêng cho CEO)"
+  ]
+ },
+ {
+  "code": "F04",
+  "concept_vi": "Hãng kiểm toán; quan hệ 'được kiểm toán bởi'",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Auditor",
+    "kind": "class",
+    "label": "auditor",
+    "definition": "party qualified and authorized to review and verify the accuracy of financial records and ensure that companies comply with tax laws",
+    "notes": [
+     "An auditor may be an internal auditor - an individual whose primary job function is to audit his or her own company, or an external auditor - an individual from outside the company, who typically is employed by an auditing firm who handles many different clients.",
+     "An auditor is authorized to audit one or more specific organizations, i.e., by the authorizing party indicated by the situation."
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/BusinessAuthorizations/AuthorizedParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "close",
+    "why_vi": "Bên 'qualified and authorized to review and verify the accuracy of financial records'; là vai trò (con của AuthorizedParty), có thể là cá nhân hoặc hãng; ta mô hình hóa thành nút hãng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExternalAuditor",
+    "kind": "class",
+    "label": "external auditor",
+    "definition": "independent party qualified and authorized to examine and report on the accuracy of financial records and ensure that companies comply with tax laws",
+    "notes": [
+     "An external auditor is an individual or organization from outside the company, who typically is employed by an auditing firm that handles many different clients."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Auditor"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "close",
+    "why_vi": "Kiểm toán độc lập bên ngoài, đúng với hãng kiểm toán của BCTC; vẫn là vai trò."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/InternalAuditor",
+    "kind": "class",
+    "label": "internal auditor",
+    "definition": "employee who is qualified and authorized to review and verify the accuracy of financial records and evaluate internal controls and compliance",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/Employee",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Auditor"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/Executives.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Kiểm toán nội bộ, không dùng cho audited_by; ghi để loại."
+   },
+   {
+    "iri": "https://www.omg.org/spec/Commons/BusinessAuthorizations/hasAuthorizedParty",
+    "kind": "object_property",
+    "label": "has authorized party",
+    "definition": "indicates the party (role) that is endorsed, enabled, empowered, or otherwise permitted to do something in the situation",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/hasUndergoer"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/BusinessAuthorizations/Authorization",
+    "range": "https://www.omg.org/spec/Commons/BusinessAuthorizations/AuthorizedParty",
+    "maturity": "not_declared (no hasMaturityLevel in file)",
+    "source_file": "data/external/fibo/omg_commons/BusinessAuthorizations.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Chỉ là quan hệ chung của tình huống Authorization; FIBO không có thuộc tính hasAuditor/isAuditedBy riêng (không có domain/range nối Auditor với tổ chức được kiểm toán)."
+   }
+  ],
+  "not_found": [
+   "isAuditedBy",
+   "hasAuditor",
+   "AuditFirm",
+   "isAuditorOf"
+  ]
+ },
+ {
+  "code": "F05",
+  "concept_vi": "Công ty con; quan hệ 'là công ty con của' (con → mẹ)",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Subsidiary",
+    "kind": "class",
+    "label": "subsidiary",
+    "definition": "legal entity that is entirely or majority owned and controlled by another legal entity",
+    "notes": [
+     "A subsidiary is a separate, distinct legal entity from its parent company(ies) for the purposes of taxation, regulatory compliance, and with respect to liability."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "close",
+    "why_vi": "Lớp Subsidiary là vai trò (con của ControlledAffiliate ⊑ Affiliate ⊑ PartyRole) và định nghĩa gắn với 'entirely or majority owned and controlled'; khớp ý ngoại trừ ngưỡng sở hữu."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isSubsidiaryOf",
+    "kind": "object_property",
+    "label": "is subsidiary of",
+    "definition": "is controlled directly, or indirectly through one or more intermediaries and owned at least 50 percent by",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Subsidiary",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Chiều con → mẹ giống subsidiary_of; định nghĩa nêu 'owned at least 50 percent', mâu thuẫn với quy ước của ta (FPT 45,66% FTEL vẫn là công ty con theo kế toán)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasSubsidiary",
+    "kind": "object_property",
+    "label": "has subsidiary",
+    "definition": "relates a legal entity to another organization that it owns at least 50 percent of",
+    "notes": [],
+    "parents": [],
+    "domain": "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Subsidiary",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Chiều mẹ → con; định nghĩa 'owns at least 50 percent of'."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isParentCompanyOf",
+    "kind": "object_property",
+    "label": "is parent company of",
+    "definition": "indicates a controlled affiliate that it owns at least 50 percent of",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Subsidiary",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Nghịch đảo của isSubsidiaryOf."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isWhollyOwnedBy",
+    "kind": "object_property",
+    "label": "is wholly owned by",
+    "definition": "relates a legal entity to a party that has 100 percent ownership and control over it",
+    "notes": [],
+    "parents": [],
+    "domain": "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Hẹp hơn: sở hữu 100%."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+    "kind": "class",
+    "label": "controlled affiliate",
+    "definition": "controlled party in an affiliation situation",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "broader",
+    "why_vi": "Lớp cha của Subsidiary: bên bị kiểm soát trong một quan hệ liên kết, không nêu ngưỡng sở hữu."
+   }
+  ],
+  "not_found": [
+   "WhollyOwnedSubsidiary",
+   "MajorityOwnedSubsidiary"
+  ]
+ },
+ {
+  "code": "F06",
+  "concept_vi": "Công ty liên kết (ảnh hưởng đáng kể), liên doanh",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+    "kind": "class",
+    "label": "affiliate",
+    "definition": "party that is related to a legal entity, directly, or indirectly through one or more intermediaries, and controls, or is controlled by, or is under common control with that entity, typically determined by the degree of ownership",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/PartyRole"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "broader",
+    "why_vi": "Rộng hơn associate_of: bên liên quan trực tiếp/gián tiếp, kiểm soát, bị kiểm soát hoặc cùng chịu kiểm soát; cả công ty con cũng là Affiliate."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf",
+    "kind": "object_property",
+    "label": "is affiliate of",
+    "definition": "relates a party which directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control by another party to that party",
+    "notes": [],
+    "parents": [],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Quan hệ đối xứng, rộng hơn associate_of."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasAffiliate",
+    "kind": "object_property",
+    "label": "has affiliate",
+    "definition": "has a party which directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with the company",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledPartyOf"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Chiều công ty → bên liên quan; rộng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder",
+    "kind": "class",
+    "label": "significant shareholder",
+    "definition": "party that owns a significant voting stake in an organization that is less than 50 percent but greater than some threshold",
+    "notes": [
+     "Note that the concept of significance varies depending on the jurisdiction, and particularly with respect to reporting requirements. For example, in some cases, three (3) percent ownership of any class or series of shares is considered significant, and in others it means more than five or ten percent of the total combined voting power across all classes of securities."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/VotingShareholder"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Cổ đông sở hữu quyền biểu quyết đáng kể dưới 50% nhưng trên một ngưỡng; gần với liên kết theo tỷ lệ nhưng ở phía bên nắm cổ phần, không phải công ty được đầu tư."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/JointVenture",
+    "kind": "class",
+    "label": "joint venture",
+    "definition": "legal entity that is formed between parties that pool their resources for the purpose of accomplishing a specific task but otherwise retain their distinct identities",
+    "notes": [
+     "In a joint venture, each of the participants is responsible for profits, losses, and costs associated with it. However, the venture is its own entity, separate from the participants' other business interests."
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Organizations/LegalEntity"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/FormalBusinessOrganizations.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Lớp thực thể pháp lý liên doanh: là loại thực thể, hẹp hơn associate_of (ta gộp liên kết và liên doanh)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/JointVenturePartner",
+    "kind": "class",
+    "label": "joint venture partner",
+    "definition": "party that shares capital, technology, human resources, risks, and benefits of an entity under shared control",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Vai trò bên góp vốn liên doanh; không phải quan hệ."
+   }
+  ],
+  "not_found": [
+   "Associate",
+   "hasAssociate",
+   "isAssociateOf",
+   "SignificantInfluence"
+  ]
+ },
+ {
+  "code": "F07",
+  "concept_vi": "Kiểm soát (trực tiếp hoặc gián tiếp)",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control",
+    "kind": "class",
+    "label": "control",
+    "definition": "situation in which some party has the power to direct or strongly influence the direction of the management and policies related to something",
+    "notes": [
+     "Control may be direct (explicit) or indirect (implicit), derived through ownership of voting shares, beneficial ownership, other ownership relations, through provisions of a contract, or otherwise."
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/Situation"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/OwnershipAndControl/Control.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Tình huống Control (n-ary): 'party has the power to direct or strongly influence the direction of the management and policies'; note nêu kiểm soát trực tiếp hoặc gián tiếp, qua cổ phần hoặc hợp đồng. Tình huống, không phải quan hệ hai ngôi."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls",
+    "kind": "object_property",
+    "label": "controls",
+    "definition": "exercises authority or influence over",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/playsActiveRoleThatDirectlyAffects"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/PartiesAndSituations/Party",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/Relations/Relations.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Thuộc tính hai ngôi 'controls' (exercises authority or influence over) khớp quan hệ controls của ta; domain Party."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/isControlledBy",
+    "kind": "object_property",
+    "label": "is controlled by",
+    "definition": "is influenced, managed, or directed by",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/experiencesDirectly"
+    ],
+    "domain": "",
+    "range": "https://www.omg.org/spec/Commons/PartiesAndSituations/Party",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/Relations/Relations.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Nghịch đảo của controls."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty",
+    "kind": "class",
+    "label": "controlling party",
+    "definition": "actor that exercises some form of control in the context of some situation",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/Actor"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/OwnershipAndControl/Control.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Vai trò bên kiểm soát trong tình huống Control."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty",
+    "kind": "class",
+    "label": "majority controlling party",
+    "definition": "controlling party that possesses, either directly or indirectly, the power to direct or cause the direction of the management and policies of a legal person, whether through the ownership of a majority of voting securities, by contract, or otherwise",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/ControlParties.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Bên kiểm soát đa số quyền biểu quyết hoặc hợp đồng 'or otherwise' (vai trò)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty",
+    "kind": "class",
+    "label": "entity controlling party",
+    "definition": "party that has the authority to control some legal entity",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/ControlParties.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Bên có quyền kiểm soát một thực thể pháp lý (vai trò)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl",
+    "kind": "class",
+    "label": "de facto control",
+    "definition": "control that exists informally and is accepted, although not formally recognized",
+    "notes": [
+     "For example, de facto acquisition or change of control means the acquisition, directly or indirectly, by any person or group of persons acting jointly or in concert, of beneficial ownership of, or control or direction over, sufficient voting shares of some legal entity to permit such person or persons to exercise, or to control or direct the voting of, 50 percent or more of the total number of votes in that entity."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/OwnershipAndControl/Control.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Kiểm soát thực tế không chính thức; note nêu ngưỡng 50% biểu quyết."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl",
+    "kind": "class",
+    "label": "de jure control",
+    "definition": "control that exists as a matter of law, i.e., legitimate, legal control of something",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control",
+     "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalConstruct"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/OwnershipAndControl/Control.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Kiểm soát theo luật."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControl",
+    "kind": "class",
+    "label": "influence-based de facto control",
+    "definition": "informal control that involves influence over some party",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/ControlParties.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Kiểm soát thực tế dựa trên ảnh hưởng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ContractualControl",
+    "kind": "class",
+    "label": "contractual control",
+    "definition": "control established through the terms of some contract",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/ControlParties.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Kiểm soát qua hợp đồng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+    "kind": "object_property",
+    "label": "is controlling affiliate of",
+    "definition": "controls directly, or indirectly through one or more intermediaries",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf",
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/actsOn"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Kiểm soát trực tiếp hoặc gián tiếp qua trung gian, giữa các Affiliate; gần nhất với controls bắc cầu của ta."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate",
+    "kind": "object_property",
+    "label": "has controlling affiliate",
+    "definition": "is directly, or indirectly through one or more intermediaries, controlled by",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/isAffectedBy",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Nghịch đảo của isControllingAffiliateOf."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/ownsAndControls",
+    "kind": "object_property",
+    "label": "owns and controls",
+    "definition": "directs and exercises authoritative or dominating influence over some thing that is also owned",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls",
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/owns"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/PartiesAndSituations/Party",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/OwnershipAndControl/OwnershipAndControl.rdf",
+    "role_like": false,
+    "suggested_match": "narrower",
+    "why_vi": "Vừa sở hữu vừa kiểm soát; hẹp hơn controls."
+   }
+  ],
+  "not_found": [
+   "isUnderControlOf",
+   "hasControl (thuộc tính riêng)"
+  ]
+ },
+ {
+  "code": "F08",
+  "concept_vi": "Nhóm công ty / tập đoàn; công ty mẹ cao nhất",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/GlobalUltimateParent",
+    "kind": "class",
+    "label": "global ultimate parent",
+    "definition": "party that is recognized as the ultimate parent of a given organization world-wide",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "close",
+    "why_vi": "Bên được công nhận là công ty mẹ tối cao toàn cầu; vai trò, con của TotalControllingInterestParty."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasGlobalUltimateParent",
+    "kind": "object_property",
+    "label": "has global ultimate parent",
+    "definition": "relates an organization to another recognized as its ultimate parent, if it has one",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasMajorityControllingParty"
+    ],
+    "domain": "",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/GlobalUltimateParent",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Quan hệ tổ chức → mẹ tối cao; gần nhất với in_group_top (công ty đứng đầu chuỗi kiểm soát)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/DomesticUltimateParent",
+    "kind": "class",
+    "label": "domestic ultimate parent",
+    "definition": "party that is recognized as the ultimate parent of a given organization within the country or jurisdiction of incorporation or organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Mẹ tối cao trong cùng quốc gia; ta chỉ có một nước."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasDomesticUltimateParent",
+    "kind": "object_property",
+    "label": "has domestic ultimate parent",
+    "definition": "relates an organization to another recognized as its ultimate parent, within its country or jurisdiction of incorporation, if it has one",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasMajorityControllingParty"
+    ],
+    "domain": "",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/DomesticUltimateParent",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Quan hệ tương ứng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty",
+    "kind": "class",
+    "label": "total controlling interest party",
+    "definition": "voting shareholder that owns 100 percent of the voting shares in some legal entity",
+    "notes": [
+     "By virtue of holding 100 percent of the share ownership, the total controlling interest company also holds 100 percent of the controlling equity, if there is a difference. Therefore, it is both a total owner and a total controlling party.",
+     "synonym: parent company"
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/TotalOwner"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "narrower",
+    "why_vi": "Cổ đông nắm 100% quyền biểu quyết (synonym 'parent company'); hẹp, khác chuỗi kiểm soát nhiều tầng."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isUltimatelyConsolidatedBy",
+    "kind": "object_property",
+    "label": "is ultimately consolidated by",
+    "definition": "indicates that the entity considered the 'end node' or consolidating entity (parent) fully consolidates the accounting of the 'start node' (child) per the accounting rules specified, and is the most distant consolidating entity to that child in any applicable ownership hierarchy",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isConsolidatedBy"
+    ],
+    "domain": "",
+    "range": "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/LEIEntities.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Thực thể hợp nhất kế toán xa nhất trong phân cấp sở hữu (góc nhìn ISO 17442/LEI); gần với 'đứng đầu chuỗi' nhưng dựa trên hợp nhất kế toán, không phải kiểm soát."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/Group",
+    "kind": "class",
+    "label": "group",
+    "definition": "collection of agents (people, organizations, software agents, etc.) that are considered as a unit",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Collections/Collection"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/Organizations/FormalOrganizations.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Lớp Group chỉ là 'collection of agents ... considered as a unit' (con của Collection), không phải tập đoàn công ty có mẹ."
+   }
+  ],
+  "not_found": [
+   "CorporateGroup",
+   "BusinessGroup",
+   "UltimateParent (lớp chung)",
+   "hasUltimateParent",
+   "hasDirectParent",
+   "ParentCompany (chỉ là synonym của TotalControllingInterestParty)"
+  ]
+ },
+ {
+  "code": "F09",
+  "concept_vi": "Trụ sở chính ở một tỉnh; quan hệ 'có trụ sở tại'",
+  "candidates": [
+   {
+    "iri": "https://www.omg.org/spec/Commons/Organizations/isDomiciledIn",
+    "kind": "object_property",
+    "label": "is domiciled in",
+    "definition": "indicates the principal place where an entity conducts business within some country, such as where its headquarters is located",
+    "notes": [
+     "Corporate domicile refers to a place where a company's affairs are discharged. It is also typically the legal home of a corporation within a country because the place is considered by law as the center of corporate affairs. In cases where a business has incorporated in one location for convenience, such as for taxation, legal, or regulatory purposes, but operates primarily in one or more other locations, domicile refers to the operational location(s) rather than legal location. Many companies in the US have incorporated in the State of Delaware, for example, but do not have operational facilities in Delaware (or only have small offices there)."
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Locations/hasRegion"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/Organizations/FormalOrganization",
+    "range": "https://www.omg.org/spec/Commons/Locations/GeopoliticalEntity",
+    "maturity": "not_declared (no hasMaturityLevel in file)",
+    "source_file": "data/external/fibo/omg_commons/Organizations.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Nối FormalOrganization với GeopoliticalEntity; định nghĩa nêu 'principal place where an entity conducts business ... such as where its headquarters is located'; gần nhất với headquartered_in (tỉnh)."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/hasHeadquartersAddress",
+    "kind": "object_property",
+    "label": "has headquarters address",
+    "definition": "indicates the main address at which communications may be delivered for the organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/hasOperatingAddress"
+    ],
+    "domain": "",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/PhysicalAddress",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/FormalBusinessOrganizations.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Nối tổ chức với PhysicalAddress (địa chỉ), không phải đơn vị hành chính; nếu cần mô hình địa chỉ."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/hasRegisteredAddress",
+    "kind": "object_property",
+    "label": "has registered address",
+    "definition": "identifies an address that is officially recorded with some government authority and at which legal papers may be served",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/hasAddress"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/PartiesAndSituations/Party",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/ConventionalStreetAddress",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/FormalBusinessOrganizations.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Địa chỉ đăng ký pháp lý, khác trụ sở hoạt động."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/hasLegalAddress",
+    "kind": "object_property",
+    "label": "has legal address",
+    "definition": "indicates the legal address for the entity, in the jurisdiction in which the entity is established, used for registration purposes with respect to obtaining an LEI",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/hasRegisteredAddress"
+    ],
+    "domain": "https://www.omg.org/spec/Commons/Organizations/LegalEntity",
+    "range": "https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/ConventionalStreetAddress",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/LEIEntities.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Địa chỉ pháp lý theo LEI; không phải tỉnh."
+   }
+  ],
+  "not_found": [
+   "hasHeadquarters (không có thuộc tính đến vùng)",
+   "Headquarters (lớp)"
+  ]
+ },
+ {
+  "code": "F10",
+  "concept_vi": "Tỉnh, thành phố (đơn vị hành chính cấp một)",
+  "candidates": [
+   {
+    "iri": "https://www.omg.org/spec/Commons/Locations/CountrySubdivision",
+    "kind": "class",
+    "label": "country subdivision",
+    "definition": "geopolitical entity that is a legal division of a country, dependency, or other area of special geopolitical interest related to a country or other geopolitical entity",
+    "notes": [
+     "In the US, the US Census Bureau and other federal agencies may group some number of other subdivisions for statistical analysis and reporting purposes, ranging from multiple states to minor civil divisions."
+    ],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Locations/GeopoliticalEntity"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "not_declared (no hasMaturityLevel in file)",
+    "source_file": "data/external/fibo/omg_commons/Locations.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "'geopolitical entity that is a legal division of a country'; hasPrimarySubdivision nói rõ 'state or province'. Không có lớp riêng cho cấp một; CountrySubdivision rộng hơn (mọi cấp)."
+   },
+   {
+    "iri": "https://www.omg.org/spec/LCC/Countries/CountryRepresentation/CountrySubdivision",
+    "kind": "class",
+    "label": "country subdivision",
+    "definition": "a geopolitical entity, typically a division of a country, dependency, or other area of special geopolitical interest related to a country or other geopolitical entity",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/LCC/Countries/CountryRepresentation/GeopoliticalEntity"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "not_declared (no hasMaturityLevel in file)",
+    "source_file": "data/external/fibo/omg_lcc/CountryRepresentation.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Lớp tương ứng trong LCC (mã ISO 3166-2), ontology mà FIBO nhập."
+   },
+   {
+    "iri": "https://www.omg.org/spec/Commons/Locations/GeopoliticalEntity",
+    "kind": "class",
+    "label": "geopolitical entity",
+    "definition": "geographic area that represents a geophysical location associated with some form of political structure",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/Locations/GeographicRegion"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "not_declared (no hasMaturityLevel in file)",
+    "source_file": "data/external/fibo/omg_commons/Locations.rdf",
+    "role_like": false,
+    "suggested_match": "broader",
+    "why_vi": "Lớp cha của CountrySubdivision."
+   }
+  ],
+  "not_found": [
+   "Province",
+   "FederatedSovereignty (không có lớp riêng cho cấp một; hasPrimarySubdivision chỉ là thuộc tính con của hasSubdivision)"
+  ]
+ },
+ {
+  "code": "F11",
+  "concept_vi": "Tỷ lệ sở hữu, tỷ lệ quyền biểu quyết (thuộc tính của quan hệ sở hữu)",
+  "candidates": [
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/hasOwnershipPercentage",
+    "kind": "datatype_property",
+    "label": "has ownership percentage",
+    "definition": "the percentage ownership interest in the owned entity owned by owning entity, if known",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isQuantifiedBy"
+    ],
+    "domain": "",
+    "range": "http://www.w3.org/2001/XMLSchema#decimal",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/LegalEntities/LEIEntities.rdf",
+    "role_like": false,
+    "suggested_match": "close",
+    "why_vi": "Thuộc tính dữ liệu xsd:decimal 'percentage ownership interest in the owned entity owned by owning entity'; không khai domain; khớp tỷ lệ sở hữu."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership",
+    "kind": "class",
+    "label": "entity ownership",
+    "definition": "ownership by some party of an interest in some non-governmental formal organization",
+    "notes": [],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Ownership"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/OwnershipParties.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Tình huống sở hữu (n-ary) giữa bên sở hữu và tổ chức được sở hữu; chỗ để gắn tỷ lệ."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasOwningEntity",
+    "kind": "object_property",
+    "label": "has owning entity",
+    "definition": "indicates a party that owns a formal organization",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/hasActiveParty"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership",
+    "range": "https://www.omg.org/spec/Commons/Organizations/LegalPerson",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/OwnershipParties.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Nối EntityOwnership với bên sở hữu."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasOwnedEntity",
+    "kind": "object_property",
+    "label": "has owned entity",
+    "definition": "indicates a formal organization, including potentially a sole proprietorship, that is owned by a legal person",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/PartiesAndSituations/isExperiencedBy"
+    ],
+    "domain": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership",
+    "range": "_bnode",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/OwnershipParties.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Nối EntityOwnership với thực thể bị sở hữu."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/VotingShareholder",
+    "kind": "class",
+    "label": "voting shareholder",
+    "definition": "shareholder whose shares confer the right to vote in corporate elections, including the right to elect directors at annual or special meetings, and to express their views to corporate management and directors on significant issues that may affect the value of those shares",
+    "notes": [
+     "A voting shareholder may exercise control over board composition by (1) attending a shareholder meeting and voting directly, (2) assigning a proxy to vote on their behalf, either as specified in the recommendations made in the proxy card or as indicated in a manner that deviates from those recommendations but is detailed on the proxy card, (3) by rejection of the proxy, either implicitly or explicitly, or (4) through a direct ballot that they create themselves."
+    ],
+    "parents": [
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/Shareholder",
+     "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeJureControllingInterestParty"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/BE/OwnershipAndControl/CorporateControl.rdf",
+    "role_like": true,
+    "suggested_match": "related",
+    "why_vi": "Vai trò cổ đông có quyền biểu quyết; FIBO không có thuộc tính tỷ lệ quyền biểu quyết."
+   },
+   {
+    "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/PercentageMonetaryAmount",
+    "kind": "class",
+    "label": "percentage monetary amount",
+    "definition": "measure of some amount of money expressed as a percentage of some other amount, some notional amount or some concrete money amount",
+    "notes": [],
+    "parents": [
+     "https://www.omg.org/spec/Commons/QuantitiesAndUnits/Percentage"
+    ],
+    "domain": "",
+    "range": "",
+    "maturity": "Release",
+    "source_file": "data/external/fibo/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+    "role_like": false,
+    "suggested_match": "related",
+    "why_vi": "Phần trăm của một số tiền, không phải tỷ lệ sở hữu; ghi để loại."
+   }
+  ],
+  "not_found": [
+   "hasPercentageOwnership",
+   "PercentageOwnership",
+   "hasVotingRights",
+   "hasVotingPercentage (không có thuộc tính tỷ lệ quyền biểu quyết)"
+  ]
+ }
+]

@@ -1,0 +1,327 @@
+# Ontology specification of FinKG-VN v1 (D93 (8), notes (gx)-(gz) of session 34).
+# Single source for docs/finkg_vn_ontology.md, for scripts/finkg_vn_ontology.py (stats, OWL export, DL check) and
+# for the alignment tables (FinKG ontology of configs/data/finreflectkg_sub_ontology.yaml; FIBO).
+# Draft by Claude. The user agreed to the scope in one sentence (D93 (gx)) and, in one sentence again, to keeping
+# the 18 competency questions as they are, VQ12 included (D93 (hg)). Nothing in the graph is changed by this file.
+#
+# How FinKG-VN differs from FinKG for an ontology: node types are assigned by the graph builder (id prefix), not
+# read from text, so domain/range conformance is 1 by construction and is only a bug check. The informative checks
+# are the characteristics below (counted on the stored edges) and the consistency of a sampled ABox.
+
+version: 1
+namespace: "https://finhrm-kg.example/ontology/finkg-vn#"   # temporary, same .example host as the FinKG ontology
+graph_2024: data/finkg_vn/v1/graph          # snapshot used for every count unless a check says graph_3y
+graph_3y: data/finkg_vn/v1/graph_3y
+
+families_note: >-
+  A node belongs to exactly one family, given by its id prefix (the `type` column of nodes.tsv). Sector nodes are
+  split in two families by prefix: `sector:HNX:` is hnx_sector, every other `sector:` node is vnallshare_sector.
+  The hierarchy is conceptual: it is not stored in the graph and no edge is inferred from it.
+
+groups:                        # shorthands used in domain/range
+  company: [listed, other_company]      # = class Company
+
+classes:
+  - {id: Thing, parent: null, label_vi: "thực thể", label_en: "Thing", family: null}
+  - {id: Organization, parent: Thing, label_vi: "tổ chức", label_en: "Organization", family: null,
+     definition_vi: "pháp nhân: công ty hoặc hãng kiểm toán"}
+  - {id: Company, parent: Organization, label_vi: "công ty", label_en: "Company", family: other_company,
+     definition_vi: "pháp nhân kinh doanh có tên trong báo cáo tài chính (công ty con, liên kết, liên doanh, công ty lập báo cáo); họ org: chỉ gồm các công ty không nối được với một mã niêm yết"}
+  - {id: ListedCompany, parent: Company, label_vi: "công ty niêm yết", label_en: "Listed company", family: listed,
+     definition_vi: "công ty có mã trên HOSE hoặc HNX cuối năm 2024 theo bản dựng lại của danh sách niêm yết; nút mang mã chứng khoán (co:<MÃ>); mọi cạnh trích đều đọc từ báo cáo của một công ty thuộc lớp này"}
+  - {id: AuditFirm, parent: Organization, label_vi: "hãng kiểm toán", label_en: "Audit firm", family: auditor,
+     definition_vi: "hãng ký báo cáo kiểm toán độc lập; gộp theo tên hãng của bộ chấm, tên ngoài danh mục là nút riêng"}
+  - {id: Person, parent: Thing, label_vi: "người", label_en: "Person", family: person,
+     definition_vi: "người giữ chức chủ tịch hội đồng quản trị hoặc đứng đầu điều hành; nút chỉ có nghĩa trong công ty của người đó (person:<MÃ>:<khóa tên>), không gộp giữa các công ty"}
+  - {id: Place, parent: Thing, label_vi: "địa lý", label_en: "Place", family: null}
+  - {id: Province, parent: Place, label_vi: "tỉnh, thành phố", label_en: "Province", family: province,
+     definition_vi: "tỉnh hoặc thành phố trực thuộc trung ương (đơn vị hành chính trước sắp xếp năm 2025)"}
+  - {id: Exchange, parent: Thing, label_vi: "sàn niêm yết", label_en: "Exchange", family: exchange,
+     definition_vi: "sở giao dịch chứng khoán: HOSE, HNX"}
+  - {id: Classification, parent: Thing, label_vi: "phân ngành", label_en: "Classification", family: null}
+  - {id: VNAllshareSector, parent: Classification, label_vi: "ngành theo chỉ số ngành VNAllshare", label_en: "VNAllshare sector",
+     family: vnallshare_sector, definition_vi: "một trong các chỉ số ngành VNAllshare của HOSE (xây theo GICS); chỉ có cho mã HOSE thuộc VNAllshare"}
+  - {id: HNXSector, parent: Classification, label_vi: "nhóm ngành của HNX", label_en: "HNX sector group",
+     family: hnx_sector, definition_vi: "nhóm ngành trong danh sách chứng khoán niêm yết của HNX (bản tải 2026-11-10); cách phân ngành riêng của HNX, không so được với VNAllshare"}
+
+disjoint:                      # owl:AllDisjointClasses
+  - [Organization, Person, Place, Exchange, Classification]
+  - [Company, AuditFirm]
+  - [VNAllshareSector, HNXSector]
+
+# kind: extracted (read from reports by the frozen extractor) / structured (official lists) / inferred (rule).
+# characteristics (meaning, not all are OWL axioms; see `owl` for what the export declares):
+#   asymmetric, irreflexive, transitive            hold by meaning
+#   functional_per_year                            one tail per head and year by meaning
+#   inverse_functional_per_year                    one head per tail and year by meaning (one chairman per company)
+#   functional_by_construction                     one tail per head because of how the edges are built
+# owl: axioms the export may declare. Nothing that depends on the year is declared (edges are year-stamped, OWL
+# object properties are not), so *_per_year characteristics stay annotations.
+relations:
+  subsidiary_of:
+    kind: extracted
+    definition_vi: "báo cáo của b liệt kê a là công ty con (trực tiếp hoặc gián tiếp) tại ngày kết thúc năm tài chính; không suy từ tỷ lệ sở hữu"
+    domain: [company]
+    range: [listed]
+    range_note_vi: "theo nghĩa thì công ty mẹ là công ty bất kỳ; trong đồ thị luôn là công ty niêm yết lập báo cáo"
+    attributes: [ownership_pct, voting_pct, year, fy_end]
+    characteristics: [asymmetric, irreflexive]
+    owl: [AsymmetricProperty, IrreflexiveProperty]
+    quality: "D94: A ở cả ba lớp (quy tắc chất lượng mục 7, 8)"
+  associate_of:
+    kind: extracted
+    definition_vi: "báo cáo của b liệt kê a là công ty liên kết, liên doanh hoặc cơ sở kinh doanh đồng kiểm soát tại ngày kết thúc năm (cờ jv cho liên doanh)"
+    domain: [company]
+    range: [listed]
+    attributes: [ownership_pct, voting_pct, year, fy_end]
+    characteristics: [irreflexive]
+    owl: [IrreflexiveProperty]
+    quality: "D94: A ở cả ba lớp"
+  chairman_of:
+    kind: extracted
+    definition_vi: "a là chủ tịch hội đồng quản trị của b tại ngày kết thúc năm tài chính (người giữ quyền tính là giữ chức)"
+    domain: [person]
+    range: [listed]
+    attributes: [raw_title, year, fy_end]
+    characteristics: [inverse_functional_per_year]
+    owl: []
+    quality: "D94: A ở cả ba lớp"
+  ceo_of:
+    kind: extracted
+    definition_vi: "a là người đứng đầu điều hành của b tại ngày kết thúc năm: tổng giám đốc; giám đốc khi không có tổng giám đốc; người giữ quyền; phó tổng giám đốc phụ trách điều hành khi không có tổng giám đốc tại nhiệm (D93 (dn))"
+    domain: [person]
+    range: [listed]
+    attributes: [raw_title, year, fy_end]
+    characteristics: [inverse_functional_per_year]
+    owl: []
+    quality: "D94: A ở lớp lõi; B (cờ below_recall_threshold) ở lớp mở rộng và lớp lịch sử"
+  audited_by:
+    kind: extracted
+    definition_vi: "b là hãng ký báo cáo kiểm toán độc lập của báo cáo tài chính năm của a"
+    domain: [listed]
+    range: [auditor]
+    attributes: [year, fy_end]
+    characteristics: [functional_per_year]
+    owl: []
+    quality: "D94: A ở cả ba lớp"
+  headquartered_in:
+    kind: extracted
+    definition_vi: "trụ sở chính đăng ký của a ở tỉnh, thành phố b"
+    domain: [listed]
+    range: [province]
+    attributes: [year, fy_end]
+    characteristics: [functional_per_year]
+    owl: []
+    quality: "D94: A ở cả ba lớp (lớp mở rộng: ngoại lệ (b) của sổ ngoại lệ)"
+  listed_on:
+    kind: structured
+    definition_vi: "a niêm yết trên sàn b cuối năm 2024 theo bản dựng lại của danh sách niêm yết"
+    domain: [listed]
+    range: [exchange]
+    attributes: [year]
+    characteristics: [functional_by_construction]
+    owl: []
+    quality: "nguồn có cấu trúc (bản dựng lại: HOSE 390 mã so với 393 công bố); chỉ có ở năm 2024"
+  in_sector:
+    kind: structured
+    definition_vi: "a được xếp vào ngành b: chỉ số ngành VNAllshare (mã HOSE) hoặc nhóm ngành của HNX (mã HNX)"
+    domain: [listed]
+    range: [vnallshare_sector, hnx_sector]
+    attributes: [year]
+    characteristics: [functional_by_construction]
+    owl: []
+    quality: "nguồn có cấu trúc; nhánh HNX là nhãn tải năm 2026 (cờ label_after_snapshot); chỉ có ở năm 2024; 110/604 mã không có ngành"
+  controls:
+    kind: inferred
+    definition_vi: "a kiểm soát b: b là công ty con của a, trực tiếp hoặc qua nhiều tầng; suy từ subsidiary_of và bao đóng bắc cầu; không suy từ tỷ lệ sở hữu"
+    domain: [listed]
+    range: [company]
+    attributes: [rule, depth, support]
+    characteristics: [transitive, asymmetric, irreflexive]
+    owl: [TransitiveProperty]
+    owl_note_vi: "OWL 2 DL không cho khai bất đối xứng hay phi phản xạ trên thuộc tính bắc cầu, nên hai đặc tính đó chỉ là chú thích"
+    rule_vi: "subsidiary_of(b, a) → controls(a, b); controls(a, b) ∧ controls(b, c) → controls(a, c)"
+    quality: "không có mức riêng; chỉ trên ảnh chụp 2024; phụ thuộc phép gộp nút theo khóa giữa các báo cáo (chưa đo)"
+  in_group:
+    kind: inferred
+    definition_vi: "a nằm trong nhóm công ty của b, với b là công ty niêm yết cao nhất của chuỗi kiểm soát mà đồ thị thấy (b kiểm soát a và b không là công ty con của công ty nào trong đồ thị); không phải tập đoàn theo nghĩa pháp lý"
+    domain: [company]
+    range: [listed]
+    attributes: [rule, depth, support]
+    characteristics: [irreflexive]
+    owl: []
+    rule_vi: "controls(g, x) ∧ ¬∃y subsidiary_of(g, y) → in_group(x, g) (D93 (gm), (gq))"
+    quality: "không có mức riêng; trên mẫu 30 công ty đứng đầu, 4/30 có công ty mẹ theo chính báo cáo của nó (D93 (gw))"
+
+# OWL property axioms between relations (export declares them; meaning only, the stored data are not closed under them).
+property_axioms:
+  - {sub: subsidiary_of, super_inverse_of: controls, note_vi: "subsidiary_of ⊑ controls⁻¹"}
+
+# Relation names of the thesis proposal / Chapter 3 that FinKG-VN does not have.
+absent: [major_shareholder_of, owns_stake, board_member_of, borrows_from, major_supplier_of, major_customer_of,
+         group_exposed_to, supply_risk]
+
+# Checks counted on the stored edges (descriptive, no gate). scope: 2024 = graph_2024, 3y = graph_3y per year.
+data_checks:
+  - {id: K1, relation: "*", check: domain_range, scope: [2024, 3y], note_vi: "phải bằng 1 theo cách dựng; khác 1 là lỗi"}
+  - {id: K2, relation: subsidiary_of, check: asymmetric, scope: [2024, 3y], note_vi: "cặp là công ty con của nhau trong cùng một năm"}
+  - {id: K3, relation: subsidiary_of, check: disjoint_with, other: associate_of, scope: [2024, 3y], note_vi: "cùng một cặp vừa công ty con vừa liên kết trong cùng một năm"}
+  - {id: K4, relation: chairman_of, check: inverse_functional_per_year, scope: [2024, 3y]}
+  - {id: K5, relation: ceo_of, check: inverse_functional_per_year, scope: [2024, 3y]}
+  - {id: K6, relation: audited_by, check: functional_per_year, scope: [2024, 3y]}
+  - {id: K7, relation: headquartered_in, check: functional_per_year, scope: [2024, 3y]}
+  - {id: K8, relation: listed_on, check: functional_per_year, scope: [2024]}
+  - {id: K9, relation: in_sector, check: functional_per_year, scope: [2024]}
+  - {id: K10, relation: controls, check: acyclic, scope: [2024]}
+  - {id: K11, relation: controls, check: closed_under_rule, scope: [2024], note_vi: "tệp cạnh suy ra trùng bao đóng tính lại từ subsidiary_of"}
+  - {id: K12, relation: headquartered_in, check: stable_across_years, scope: [3y], note_vi: "mã có hai tỉnh khác nhau trong ba năm (mô tả; lẫn chuyển trụ sở thật với đọc sai)"}
+  # K13, K14 (D93 (hb), recorded before computing): how many subsidiary edges fall outside FIBO's definition of a
+  # subsidiary ("owned at least 50 percent"). Not violations of our own definition; "violations" = edges below 50.
+  - {id: K13, relation: subsidiary_of, check: attribute_below_50, attribute: ownership_pct, scope: [2024],
+     note_vi: "tỷ lệ sở hữu (lợi ích) dưới 50 trên các cạnh có in tỷ lệ; gồm cả công ty con gián tiếp, không phải lỗi"}
+  - {id: K14, relation: subsidiary_of, check: attribute_below_50, attribute: voting_pct, scope: [2024],
+     note_vi: "tỷ lệ quyền biểu quyết dưới 50: kiểm soát không qua đa số phiếu, hoặc cột bị đọc lệch"}
+
+# Competency questions. source: finkg_vn = relations of the graph; chapter3 = questions of Chapter 3 that the FinKG
+# ontology could not answer (CQ09, CQ10, CQ12, CQ13 of configs/data/finreflectkg_sub_ontology.yaml), moved to
+# Vietnamese companies; proposal = relations of the thesis proposal. answerable: dsl (expressible in the DSL of
+# docs/dsl.md over the 2024 snapshot), attribute (data are there but the DSL has no numeric or time filter), none.
+# anchors: surface name -> node id, fixed by hand so that the check does not depend on entity linking.
+# The list is chosen by hand, so the coverage counts describe this list, not the field.
+anchors:
+  "FPT": "co:FPT"
+  "REE": "co:REE"
+  "Vinamilk": "co:VNM"
+  "Hòa Phát": "co:HPG"
+  "GELEX": "co:GEX"
+  "Masan": "co:MSN"
+  "Viglacera": "co:VGC"
+  "Tập đoàn Công nghiệp Cao su Việt Nam": "co:GVR"
+  "Petrolimex": "co:PLX"
+  "Ernst & Young Việt Nam": "auditor:Ernst & Young Việt Nam"
+  "KPMG Việt Nam": "auditor:KPMG Việt Nam"
+  "AASC": "auditor:AASC"
+  "Đà Nẵng": "province:da nang"
+  "Quảng Ninh": "province:quang ninh"
+  "VNFinancials": "sector:VNFinancials"
+competency_questions:
+  - {id: VQ01, source: chapter3, type: 1p, answerable: dsl, question_vi: "FPT có những công ty con nào?",
+     dsl: '?Y . subsidiary_of(Y, "FPT")', note_vi: "cùng dạng CQ09 của FinKG (không trả lời được ở đó)"}
+  - {id: VQ02, source: chapter3, type: 1p, answerable: dsl, question_vi: "Công ty liên kết, liên doanh của REE là những công ty nào?",
+     dsl: '?Y . associate_of(Y, "REE")', note_vi: "cùng dạng CQ13 của FinKG"}
+  - {id: VQ03, source: proposal, type: 1p, answerable: dsl, question_vi: "Ai là chủ tịch hội đồng quản trị của Vinamilk cuối năm 2024?",
+     dsl: '?Y . chairman_of(Y, "Vinamilk")'}
+  - {id: VQ04, source: chapter3, type: 1p, answerable: dsl, question_vi: "Ai đứng đầu điều hành Hòa Phát cuối năm 2024?",
+     dsl: '?Y . ceo_of(Y, "Hòa Phát")', note_vi: "cùng dạng CQ12 của FinKG"}
+  - {id: VQ05, source: finkg_vn, type: 2i, answerable: dsl, question_vi: "Công ty niêm yết nào có trụ sở ở Đà Nẵng và do Ernst & Young Việt Nam kiểm toán?",
+     dsl: '?Y . headquartered_in(Y, "Đà Nẵng") ∧ audited_by(Y, "Ernst & Young Việt Nam")'}
+  - {id: VQ06, source: finkg_vn, type: 2i, answerable: dsl, question_vi: "Công ty ngành VNFinancials nào do KPMG Việt Nam kiểm toán?",
+     dsl: '?Y . in_sector(Y, "VNFinancials") ∧ audited_by(Y, "KPMG Việt Nam")'}
+  - {id: VQ07, source: finkg_vn, type: 2p, answerable: dsl, question_vi: "Các công ty con của GELEX do những hãng nào kiểm toán?",
+     dsl: '?Y . ∃X : subsidiary_of(X, "GELEX") ∧ audited_by(X, Y)',
+     note_vi: "chỉ trả lời được cho công ty con là nút có mã (bảng bí danh nối được); công ty con niêm yết không nối được, như GEE, bị sót"}
+  - {id: VQ08, source: proposal, type: 1p, answerable: dsl, question_vi: "Những công ty nào nằm trong nhóm công ty của Masan?",
+     dsl: '?Y . in_group(Y, "Masan")', note_vi: "quan hệ suy ra"}
+  - {id: VQ09, source: proposal, type: 1p, answerable: dsl, question_vi: "Viglacera nằm trong nhóm công ty nào?",
+     dsl: '?Y . in_group("Viglacera", Y)', note_vi: "quan hệ suy ra"}
+  - {id: VQ10, source: proposal, type: 1p, answerable: dsl, question_vi: "Petrolimex kiểm soát những công ty nào, trực tiếp hoặc gián tiếp?",
+     dsl: '?Y . controls("Petrolimex", Y)', note_vi: "quan hệ suy ra"}
+  - {id: VQ11, source: finkg_vn, type: 2in, answerable: dsl, question_vi: "Công ty niêm yết nào có trụ sở ở Quảng Ninh nhưng không do AASC kiểm toán?",
+     dsl: '?Y . headquartered_in(Y, "Quảng Ninh") ∧ ¬ audited_by(Y, "AASC")'}
+  - {id: VQ12, source: finkg_vn, type: pi, answerable: dsl,
+     question_vi: "Công ty con nào của Tập đoàn Công nghiệp Cao su Việt Nam dùng chung hãng kiểm toán với tập đoàn?",
+     dsl: '?Y . ∃A : audited_by("Tập đoàn Công nghiệp Cao su Việt Nam", A) ∧ audited_by(Y, A) ∧ subsidiary_of(Y, "Tập đoàn Công nghiệp Cao su Việt Nam")'}
+  - {id: VQ13, source: finkg_vn, type: attribute, answerable: attribute,
+     question_vi: "Công ty con nào của Petrolimex mà tỷ lệ sở hữu dưới 50%?",
+     note_vi: "tỷ lệ là thuộc tính của cạnh subsidiary_of; DSL không có phép so sánh số"}
+  - {id: VQ14, source: finkg_vn, type: attribute, answerable: attribute,
+     question_vi: "Hãng kiểm toán của FPT năm 2022 và năm 2024 có khác nhau không?",
+     note_vi: "cạnh gắn năm trong đồ thị ba năm; DSL không có điều kiện theo năm"}
+  - {id: VQ15, source: chapter3, type: 1p, answerable: none, question_vi: "Ai là cổ đông lớn (trên 5%) của FPT?",
+     dsl: '?Y . major_shareholder_of(Y, "FPT")', note_vi: "cùng dạng CQ10 của FinKG; không trích"}
+  - {id: VQ16, source: proposal, type: 1p, answerable: none, question_vi: "Hòa Phát vay những ngân hàng nào?",
+     dsl: '?Y . borrows_from("Hòa Phát", Y)', note_vi: "không trích"}
+  - {id: VQ17, source: proposal, type: 1p, answerable: none, question_vi: "Khách hàng lớn (trên 10% doanh thu) của FPT là ai?",
+     dsl: '?Y . major_customer_of(Y, "FPT")', note_vi: "không trích"}
+  - {id: VQ18, source: proposal, type: 1p, answerable: none, question_vi: "Ai là thành viên hội đồng quản trị của FPT?",
+     dsl: '?Y . board_member_of(Y, "FPT")', note_vi: "người dùng quyết không thêm (D93 (gp)(4))"}
+
+# Alignment with the FinKG ontology (configs/data/finreflectkg_sub_ontology.yaml). match: same / close / broader
+# (the FinKG term is broader) / narrower / related / none. Descriptive; no axiom links the two files.
+finkg_alignment:
+  - {ours: Company, finkg: Company, match: same}
+  - {ours: ListedCompany, finkg: Filer, match: close, note_vi: "cả hai là công ty niêm yết mà báo cáo là nguồn dữ liệu; Filer là công ty S&P 500 nộp 10-K"}
+  - {ours: Exchange, finkg: Exchange, match: same}
+  - {ours: Province, finkg: Place, match: broader, note_vi: "Place trộn quốc gia, bang, thành phố, khu vực"}
+  - {ours: Classification, finkg: Classification, match: same}
+  - {ours: VNAllshareSector, finkg: GICSSector, match: close, note_vi: "chỉ số ngành VNAllshare xây theo GICS, nhưng là rổ chỉ số, không phải nhãn GICS"}
+  - {ours: HNXSector, finkg: null, match: none}
+  - {ours: AuditFirm, finkg: null, match: none, note_vi: "FinKG không có hãng kiểm toán (Chương 3 có, không dựng được)"}
+  - {ours: Person, finkg: null, match: none, note_vi: "FinKG bỏ con người (D8)"}
+  - {ours: listed_on, finkg: listed_on, match: same, note_vi: "chỉ có ở bộ phụ v1_struct của FinKG"}
+  - {ours: in_sector, finkg: in_gics_sector, match: close}
+  - {ours: subsidiary_of, finkg: has_subsidiary, match: close, note_vi: "nghịch đảo; has_subsidiary của FinKG chỉ là ứng viên (trượt cổng D73 (8))"}
+  - {ours: associate_of, finkg: has_stake_in, match: related, note_vi: "nghịch đảo và hẹp hơn: has_stake_in gồm mọi khoản nắm vốn, không tỷ lệ"}
+  - {ours: headquartered_in, finkg: operates_in, match: broader, note_vi: "operates_in là mọi địa bàn hoạt động"}
+  - {ours: chairman_of, finkg: null, match: none}
+  - {ours: ceo_of, finkg: null, match: none}
+  - {ours: audited_by, finkg: null, match: none}
+  - {ours: controls, finkg: null, match: none}
+  - {ours: in_group, finkg: null, match: none}
+
+# FIBO alignment, release master_2026Q3 as in the FinKG ontology. SKOS mapping properties only, no FIBO axiom is
+# imported. The entries marked `verified: session17` reuse IRIs already checked for the FinKG ontology; the others
+# are filled from results/finkg_vn/ontology/fibo_lookup.json (looked up on the release files, D93 (gy)) and stay
+# out of the export until `fibo_iri` is set.
+fibo_alignment:
+  release: master_2026Q3
+  mappings:
+    - {ours: Company, match: close, fibo_iri: "https://www.omg.org/spec/Commons/Organizations/LegalEntity", verified: session17}
+    - {ours: ListedCompany, match: close, verified: session17,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/PubliclyHeldCompany"}
+    - {ours: Exchange, match: exact, verified: session17,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/Exchange"}
+    - {ours: Classification, match: close, verified: session17,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/IndustrySectorClassifier"}
+    - {ours: listed_on, match: related, verified: session17,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/isTradedOn",
+       note_vi: "chứng khoán niêm yết → sàn; đường đi công ty ← isIssuedBy – chứng khoán – isTradedOn → sàn"}
+    - {ours: in_sector, match: broader, verified: session17, fibo_iri: "https://www.omg.org/spec/Commons/Classifiers/isClassifiedBy"}
+    # ---- looked up in session 34 on the downloaded release files (results/finkg_vn/ontology/fibo_lookup.json);
+    # every IRI below was found again by Claude with rdflib in data/external/fibo/ (label and definition read).
+    # OMG Commons files are the current ones on omg.org (versionIRI 20250801), not pinned by the FIBO tag.
+    - {ours: Person, match: exact, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/Person"}
+    - {ours: AuditFirm, match: close, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExternalAuditor",
+       note_vi: "FIBO mô hình là vai trò (bên được ủy quyền kiểm tra sổ sách), không phải loại tổ chức; không có quan hệ 'được kiểm toán bởi'"}
+    - {ours: Province, match: broader, verified: session34, fibo_iri: "https://www.omg.org/spec/Commons/Locations/CountrySubdivision",
+       note_vi: "CountrySubdivision là mọi đơn vị hành chính dưới quốc gia, không riêng cấp tỉnh"}
+    - {ours: subsidiary_of, match: close, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isSubsidiaryOf",
+       note_vi: "'is controlled directly, or indirectly through one or more intermediaries and owned at least 50 percent by'; lớp Subsidiary: 'legal entity that is entirely or majority owned and controlled by another legal entity'. Của ta: thực thể báo cáo liệt kê là công ty con theo quyền kiểm soát của chuẩn mực kế toán, có thể dưới 50% vốn; FIBO mô hình Subsidiary là vai trò"}
+    - {ours: controls, match: close, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+       note_vi: "'controls directly, or indirectly through one or more intermediaries'; miền là vai trò ControllingAffiliate"}
+    - {ours: controls, match: broader, verified: session34, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls",
+       note_vi: "'exercises authority or influence over', mọi loại bên"}
+    - {ours: in_group, match: related, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasGlobalUltimateParent",
+       note_vi: "tổ chức → công ty mẹ cao nhất toàn cầu; của ta: công ty → công ty niêm yết cao nhất mà đồ thị thấy, có thể chưa phải cao nhất ngoài đời (D93 (gw))"}
+    - {ours: chairman_of, match: broader, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isDirectorOf",
+       note_vi: "FIBO không có thuật ngữ riêng cho chủ tịch hội đồng quản trị; isDirectorOf đi từ vai trò BoardMember tới tổ chức"}
+    - {ours: ceo_of, match: broader, verified: session34,
+       fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isOfficerOf",
+       note_vi: "FIBO có lớp vai trò ChiefExecutiveOfficer nhưng không có quan hệ riêng; isOfficerOf đi từ CorporateOfficer tới tổ chức. Định nghĩa rộng của ta (D93 (dn)) gồm cả người giữ quyền và phó tổng giám đốc phụ trách"}
+    - {ours: headquartered_in, match: close, verified: session34, fibo_iri: "https://www.omg.org/spec/Commons/Organizations/isDomiciledIn",
+       note_vi: "nơi kinh doanh chính trong một quốc gia, 'such as where its headquarters is located'; đuôi là GeopoliticalEntity bất kỳ"}
+  # ours without a FIBO term (looked up, not found): associate_of (FIBO has the role classes Affiliate, which also
+  # covers controlled and controlling parties, SignificantShareholder and JointVenture, but no relation for an
+  # associate under significant influence), audited_by (no hasAuditor / isAuditedBy), HNXSector, VNAllshareSector.
+  # Edge attributes: ownership_pct ~ fibo-be-le-lei:hasOwnershipPercentage (datatype property, xsd:decimal);
+  # voting_pct: not found.
+  not_found: [associate_of, audited_by, VNAllshareSector, HNXSector, voting_pct]
+  attribute_notes:
+    - {attribute: ownership_pct, fibo_iri: "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/hasOwnershipPercentage",
+       note_vi: "thuộc tính dữ liệu của FIBO; ở ta là thuộc tính của cạnh, không có trong tệp OWL"}

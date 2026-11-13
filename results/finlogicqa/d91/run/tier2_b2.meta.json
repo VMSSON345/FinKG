@@ -1,0 +1,83 @@
+{
+ "decision": "D91",
+ "commit": "9b39bf0-dirty",
+ "model": "b2",
+ "runs": [
+  "new_s0=results/finlogicqa/d91/run/final_new_s0.jsonl",
+  "new_fast=results/finlogicqa/d91/run/final_new_fast.jsonl",
+  "frozen_s0=results/finlogicqa/d91/run/nofix_frozen_s0.jsonl",
+  "oracle=results/finlogicqa/d91/run/nofix_oracle.jsonl"
+ ],
+ "setups": [
+  "M2:regulated_subject,acquire_stake",
+  "M1:regulated_subject,acquire_stake",
+  "M2:regulated_subject,acquire_stake,invest_stake",
+  "G:regulated_subject,acquire_stake,invest_stake"
+ ],
+ "topk": 10,
+ "setup_names": {
+  "M2:regulated_subject,acquire_stake": {
+   "level": "M2",
+   "rules": [
+    "regulated_subject",
+    "acquire_stake"
+   ]
+  },
+  "M1:regulated_subject,acquire_stake": {
+   "level": "M1",
+   "rules": [
+    "regulated_subject",
+    "acquire_stake"
+   ]
+  },
+  "M2:regulated_subject,acquire_stake,invest_stake": {
+   "level": "M2",
+   "rules": [
+    "regulated_subject",
+    "acquire_stake",
+    "invest_stake"
+   ]
+  },
+  "G:regulated_subject,acquire_stake,invest_stake": {
+   "level": "G",
+   "rules": [
+    "regulated_subject",
+    "acquire_stake",
+    "invest_stake"
+   ]
+  }
+ },
+ "args": [
+  "-c",
+  "configs/exp/job03a_gnnqe.yaml",
+  "--dataset",
+  "FinReflectKGSubLogicalQuery",
+  "--data_root",
+  "/workspace/data/finreflectkg_sub",
+  "--gpus",
+  "[0]",
+  "--num_rel",
+  "34",
+  "--valid_split",
+  "configs/eval/finreflectkg_sub_v1_valid_split.json",
+  "--qe_ckpt",
+  "/workspace/outputs/job03a_B2_kaggle/results_job03a_a4d5b778f1a8_20261104-103616/runs/B2_finreflectkg/ckpt/best.pt"
+ ],
+ "h_ckpt": null,
+ "h_config": null,
+ "sha256_b2": "dc98c27c2d52864a98e0cfa77f4c223f5a13c9181fc04edd86d0bc81747faeda",
+ "sha256_h": null,
+ "n_lines": 624,
+ "n_null": 10,
+ "n_out": 614,
+ "by_run": {
+  "new_s0": 156,
+  "new_fast": 156,
+  "frozen_s0": 156,
+  "oracle": 156
+ },
+ "seconds_mean": 0.06332524429967426,
+ "gpu_peak_mib": 50.5,
+ "h_info": {},
+ "lines_logit_order_differs": 0
+}

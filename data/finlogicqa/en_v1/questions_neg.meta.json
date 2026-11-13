@@ -1,0 +1,19 @@
+{
+ "decision": "D63",
+ "seed": 20261105,
+ "commit": "3b89eea-dirty",
+ "filtered": {
+  "2in": 3684,
+  "3in": 4027,
+  "inp": 685,
+  "pin": 976
+ },
+ "fewshot_pool": {},
+ "n_questions": 120,
+ "types": [
+  "2in",
+  "3in",
+  "inp",
+  "pin"
+ ]
+}

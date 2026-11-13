@@ -1,0 +1,342 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fkg: <https://finhrm-kg.example/ontology#> .
+@prefix fkgvn: <https://finhrm-kg.example/ontology/finkg-vn#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:note a owl:AnnotationProperty .
+
+skos:relatedMatch a owl:AnnotationProperty .
+
+<https://finhrm-kg.example/ontology/finkg-vn> a owl:Ontology ;
+    rdfs:label "FinKG-VN ontology (v1)"@en,
+        "Ontology FinKG-VN (v1)"@vi ;
+    dcterms:created "2026-11-11"^^xsd:date ;
+    dcterms:description "TBox của đồ thị tri thức FinKG-VN (công ty niêm yết trên HOSE và HNX: sở hữu, kiểm soát, lãnh đạo, kiểm toán, sàn, ngành, tỉnh): lớp khái niệm, quan hệ và miền dự định; không chứa dữ liệu."@vi ;
+    dcterms:source "configs/data/finkg_vn_ontology.yaml" ;
+    owl:versionInfo "1" ;
+    fkgvn:competencyQuestion "VQ01 (1p): FPT có những công ty con nào? | ?Y . subsidiary_of(Y, \"FPT\")"@vi,
+        "VQ02 (1p): Công ty liên kết, liên doanh của REE là những công ty nào? | ?Y . associate_of(Y, \"REE\")"@vi,
+        "VQ03 (1p): Ai là chủ tịch hội đồng quản trị của Vinamilk cuối năm 2024? | ?Y . chairman_of(Y, \"Vinamilk\")"@vi,
+        "VQ04 (1p): Ai đứng đầu điều hành Hòa Phát cuối năm 2024? | ?Y . ceo_of(Y, \"Hòa Phát\")"@vi,
+        "VQ05 (2i): Công ty niêm yết nào có trụ sở ở Đà Nẵng và do Ernst & Young Việt Nam kiểm toán? | ?Y . headquartered_in(Y, \"Đà Nẵng\") ∧ audited_by(Y, \"Ernst & Young Việt Nam\")"@vi,
+        "VQ06 (2i): Công ty ngành VNFinancials nào do KPMG Việt Nam kiểm toán? | ?Y . in_sector(Y, \"VNFinancials\") ∧ audited_by(Y, \"KPMG Việt Nam\")"@vi,
+        "VQ07 (2p): Các công ty con của GELEX do những hãng nào kiểm toán? | ?Y . ∃X : subsidiary_of(X, \"GELEX\") ∧ audited_by(X, Y)"@vi,
+        "VQ08 (1p): Những công ty nào nằm trong nhóm công ty của Masan? | ?Y . in_group(Y, \"Masan\")"@vi,
+        "VQ09 (1p): Viglacera nằm trong nhóm công ty nào? | ?Y . in_group(\"Viglacera\", Y)"@vi,
+        "VQ10 (1p): Petrolimex kiểm soát những công ty nào, trực tiếp hoặc gián tiếp? | ?Y . controls(\"Petrolimex\", Y)"@vi,
+        "VQ11 (2in): Công ty niêm yết nào có trụ sở ở Quảng Ninh nhưng không do AASC kiểm toán? | ?Y . headquartered_in(Y, \"Quảng Ninh\") ∧ ¬ audited_by(Y, \"AASC\")"@vi,
+        "VQ12 (pi): Công ty con nào của Tập đoàn Công nghiệp Cao su Việt Nam dùng chung hãng kiểm toán với tập đoàn? | ?Y . ∃A : audited_by(\"Tập đoàn Công nghiệp Cao su Việt Nam\", A) ∧ audited_by(Y, A) ∧ subsidiary_of(Y, \"Tập đoàn Công nghiệp Cao su Việt Nam\")"@vi,
+        "VQ13 (attribute): Công ty con nào của Petrolimex mà tỷ lệ sở hữu dưới 50%?"@vi,
+        "VQ14 (attribute): Hãng kiểm toán của FPT năm 2022 và năm 2024 có khác nhau không?"@vi,
+        "VQ15 (1p): Ai là cổ đông lớn (trên 5%) của FPT? | ?Y . major_shareholder_of(Y, \"FPT\")"@vi,
+        "VQ16 (1p): Hòa Phát vay những ngân hàng nào? | ?Y . borrows_from(\"Hòa Phát\", Y)"@vi,
+        "VQ17 (1p): Khách hàng lớn (trên 10% doanh thu) của FPT là ai? | ?Y . major_customer_of(Y, \"FPT\")"@vi,
+        "VQ18 (1p): Ai là thành viên hội đồng quản trị của FPT? | ?Y . board_member_of(Y, \"FPT\")"@vi .
+
+fkgvn:associate_of a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "associate_of"@en ;
+    skos:definition "báo cáo của b liệt kê a là công ty liên kết, liên doanh hoặc cơ sở kinh doanh đồng kiểm soát tại ngày kết thúc năm (cờ jv cho liên doanh)"@vi ;
+    skos:note "FinKG: nghịch đảo và hẹp hơn: has_stake_in gồm mọi khoản nắm vốn, không tỷ lệ"@vi ;
+    skos:relatedMatch fkg:has_stake_in ;
+    fkgvn:attribute "fy_end",
+        "ownership_pct",
+        "voting_pct",
+        "year" ;
+    fkgvn:characteristic "irreflexive" ;
+    fkgvn:dslName "associate_of" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở cả ba lớp"@vi ;
+    schema:domainIncludes fkgvn:Company ;
+    schema:rangeIncludes fkgvn:ListedCompany .
+
+fkgvn:attribute a owl:AnnotationProperty .
+
+fkgvn:audited_by a owl:ObjectProperty ;
+    rdfs:label "audited_by"@en ;
+    skos:definition "b là hãng ký báo cáo kiểm toán độc lập của báo cáo tài chính năm của a"@vi ;
+    fkgvn:attribute "fy_end",
+        "year" ;
+    fkgvn:characteristic "functional_per_year" ;
+    fkgvn:dslName "audited_by" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở cả ba lớp"@vi ;
+    schema:domainIncludes fkgvn:ListedCompany ;
+    schema:rangeIncludes fkgvn:AuditFirm .
+
+fkgvn:ceo_of a owl:ObjectProperty ;
+    rdfs:label "ceo_of"@en ;
+    skos:broadMatch <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isOfficerOf> ;
+    skos:definition "a là người đứng đầu điều hành của b tại ngày kết thúc năm: tổng giám đốc; giám đốc khi không có tổng giám đốc; người giữ quyền; phó tổng giám đốc phụ trách điều hành khi không có tổng giám đốc tại nhiệm (D93 (dn))"@vi ;
+    skos:note "FIBO: FIBO có lớp vai trò ChiefExecutiveOfficer nhưng không có quan hệ riêng; isOfficerOf đi từ CorporateOfficer tới tổ chức. Định nghĩa rộng của ta (D93 (dn)) gồm cả người giữ quyền và phó tổng giám đốc phụ trách"@vi ;
+    fkgvn:attribute "fy_end",
+        "raw_title",
+        "year" ;
+    fkgvn:characteristic "inverse_functional_per_year" ;
+    fkgvn:dslName "ceo_of" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở lớp lõi; B (cờ below_recall_threshold) ở lớp mở rộng và lớp lịch sử"@vi ;
+    schema:domainIncludes fkgvn:Person ;
+    schema:rangeIncludes fkgvn:ListedCompany .
+
+fkgvn:chairman_of a owl:ObjectProperty ;
+    rdfs:label "chairman_of"@en ;
+    skos:broadMatch <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/isDirectorOf> ;
+    skos:definition "a là chủ tịch hội đồng quản trị của b tại ngày kết thúc năm tài chính (người giữ quyền tính là giữ chức)"@vi ;
+    skos:note "FIBO: FIBO không có thuật ngữ riêng cho chủ tịch hội đồng quản trị; isDirectorOf đi từ vai trò BoardMember tới tổ chức"@vi ;
+    fkgvn:attribute "fy_end",
+        "raw_title",
+        "year" ;
+    fkgvn:characteristic "inverse_functional_per_year" ;
+    fkgvn:dslName "chairman_of" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở cả ba lớp"@vi ;
+    schema:domainIncludes fkgvn:Person ;
+    schema:rangeIncludes fkgvn:ListedCompany .
+
+fkgvn:characteristic a owl:AnnotationProperty .
+
+fkgvn:competencyQuestion a owl:AnnotationProperty .
+
+fkgvn:dslName a owl:AnnotationProperty .
+
+fkgvn:family a owl:AnnotationProperty .
+
+fkgvn:headquartered_in a owl:ObjectProperty ;
+    rdfs:label "headquartered_in"@en ;
+    skos:broadMatch fkg:operates_in ;
+    skos:closeMatch <https://www.omg.org/spec/Commons/Organizations/isDomiciledIn> ;
+    skos:definition "trụ sở chính đăng ký của a ở tỉnh, thành phố b"@vi ;
+    skos:note "FIBO: nơi kinh doanh chính trong một quốc gia, 'such as where its headquarters is located'; đuôi là GeopoliticalEntity bất kỳ"@vi,
+        "FinKG: operates_in là mọi địa bàn hoạt động"@vi ;
+    fkgvn:attribute "fy_end",
+        "year" ;
+    fkgvn:characteristic "functional_per_year" ;
+    fkgvn:dslName "headquartered_in" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở cả ba lớp (lớp mở rộng: ngoại lệ (b) của sổ ngoại lệ)"@vi ;
+    schema:domainIncludes fkgvn:ListedCompany ;
+    schema:rangeIncludes fkgvn:Province .
+
+fkgvn:in_group a owl:ObjectProperty ;
+    rdfs:label "in_group"@en ;
+    skos:definition "a nằm trong nhóm công ty của b, với b là công ty niêm yết cao nhất của chuỗi kiểm soát mà đồ thị thấy (b kiểm soát a và b không là công ty con của công ty nào trong đồ thị); không phải tập đoàn theo nghĩa pháp lý"@vi ;
+    skos:note "FIBO: tổ chức → công ty mẹ cao nhất toàn cầu; của ta: công ty → công ty niêm yết cao nhất mà đồ thị thấy, có thể chưa phải cao nhất ngoài đời (D93 (gw))"@vi ;
+    skos:relatedMatch <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasGlobalUltimateParent> ;
+    fkgvn:attribute "depth",
+        "rule",
+        "support" ;
+    fkgvn:characteristic "irreflexive" ;
+    fkgvn:dslName "in_group" ;
+    fkgvn:kind "inferred" ;
+    fkgvn:quality "không có mức riêng; trên mẫu 30 công ty đứng đầu, 4/30 có công ty mẹ theo chính báo cáo của nó (D93 (gw))"@vi ;
+    fkgvn:rule "controls(g, x) ∧ ¬∃y subsidiary_of(g, y) → in_group(x, g) (D93 (gm), (gq))"@vi ;
+    schema:domainIncludes fkgvn:Company ;
+    schema:rangeIncludes fkgvn:ListedCompany .
+
+fkgvn:in_sector a owl:ObjectProperty ;
+    rdfs:label "in_sector"@en ;
+    skos:broadMatch <https://www.omg.org/spec/Commons/Classifiers/isClassifiedBy> ;
+    skos:closeMatch fkg:in_gics_sector ;
+    skos:definition "a được xếp vào ngành b: chỉ số ngành VNAllshare (mã HOSE) hoặc nhóm ngành của HNX (mã HNX)"@vi ;
+    fkgvn:attribute "year" ;
+    fkgvn:characteristic "functional_by_construction" ;
+    fkgvn:dslName "in_sector" ;
+    fkgvn:kind "structured" ;
+    fkgvn:quality "nguồn có cấu trúc; nhánh HNX là nhãn tải năm 2026 (cờ label_after_snapshot); chỉ có ở năm 2024; 110/604 mã không có ngành"@vi ;
+    schema:domainIncludes fkgvn:ListedCompany ;
+    schema:rangeIncludes fkgvn:HNXSector,
+        fkgvn:VNAllshareSector .
+
+fkgvn:kind a owl:AnnotationProperty .
+
+fkgvn:listed_on a owl:ObjectProperty ;
+    rdfs:label "listed_on"@en ;
+    skos:definition "a niêm yết trên sàn b cuối năm 2024 theo bản dựng lại của danh sách niêm yết"@vi ;
+    skos:exactMatch fkg:listed_on ;
+    skos:note "FIBO: chứng khoán niêm yết → sàn; đường đi công ty ← isIssuedBy – chứng khoán – isTradedOn → sàn"@vi,
+        "FinKG: chỉ có ở bộ phụ v1_struct của FinKG"@vi ;
+    skos:relatedMatch <https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/isTradedOn> ;
+    fkgvn:attribute "year" ;
+    fkgvn:characteristic "functional_by_construction" ;
+    fkgvn:dslName "listed_on" ;
+    fkgvn:kind "structured" ;
+    fkgvn:quality "nguồn có cấu trúc (bản dựng lại: HOSE 390 mã so với 393 công bố); chỉ có ở năm 2024"@vi ;
+    schema:domainIncludes fkgvn:ListedCompany ;
+    schema:rangeIncludes fkgvn:Exchange .
+
+fkgvn:owlNote a owl:AnnotationProperty .
+
+fkgvn:quality a owl:AnnotationProperty .
+
+fkgvn:rangeNote a owl:AnnotationProperty .
+
+fkgvn:rule a owl:AnnotationProperty .
+
+fkgvn:subsidiary_of a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "subsidiary_of"@en ;
+    rdfs:subPropertyOf [ owl:inverseOf fkgvn:controls ] ;
+    skos:closeMatch fkg:has_subsidiary,
+        <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isSubsidiaryOf> ;
+    skos:definition "báo cáo của b liệt kê a là công ty con (trực tiếp hoặc gián tiếp) tại ngày kết thúc năm tài chính; không suy từ tỷ lệ sở hữu"@vi ;
+    skos:note "FIBO: 'is controlled directly, or indirectly through one or more intermediaries and owned at least 50 percent by'; lớp Subsidiary: 'legal entity that is entirely or majority owned and controlled by another legal entity'. Của ta: thực thể báo cáo liệt kê là công ty con theo quyền kiểm soát của chuẩn mực kế toán, có thể dưới 50% vốn; FIBO mô hình Subsidiary là vai trò"@vi,
+        "FinKG: nghịch đảo; has_subsidiary của FinKG chỉ là ứng viên (trượt cổng D73 (8))"@vi ;
+    fkgvn:attribute "fy_end",
+        "ownership_pct",
+        "voting_pct",
+        "year" ;
+    fkgvn:characteristic "asymmetric",
+        "irreflexive" ;
+    fkgvn:dslName "subsidiary_of" ;
+    fkgvn:kind "extracted" ;
+    fkgvn:quality "D94: A ở cả ba lớp (quy tắc chất lượng mục 7, 8)"@vi ;
+    fkgvn:rangeNote "theo nghĩa thì công ty mẹ là công ty bất kỳ; trong đồ thị luôn là công ty niêm yết lập báo cáo"@vi ;
+    schema:domainIncludes fkgvn:Company ;
+    schema:rangeIncludes fkgvn:ListedCompany .
+
+schema:domainIncludes a owl:AnnotationProperty .
+
+schema:rangeIncludes a owl:AnnotationProperty .
+
+fkgvn:Province a owl:Class ;
+    rdfs:label "Province"@en,
+        "tỉnh, thành phố"@vi ;
+    rdfs:subClassOf fkgvn:Place ;
+    skos:broadMatch fkg:Place,
+        <https://www.omg.org/spec/Commons/Locations/CountrySubdivision> ;
+    skos:definition "tỉnh hoặc thành phố trực thuộc trung ương (đơn vị hành chính trước sắp xếp năm 2025)"@vi ;
+    skos:note "FIBO: CountrySubdivision là mọi đơn vị hành chính dưới quốc gia, không riêng cấp tỉnh"@vi,
+        "FinKG: Place trộn quốc gia, bang, thành phố, khu vực"@vi ;
+    fkgvn:family "province" .
+
+fkgvn:controls a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "controls"@en ;
+    skos:broadMatch <https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls> ;
+    skos:closeMatch <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf> ;
+    skos:definition "a kiểm soát b: b là công ty con của a, trực tiếp hoặc qua nhiều tầng; suy từ subsidiary_of và bao đóng bắc cầu; không suy từ tỷ lệ sở hữu"@vi ;
+    skos:note "FIBO: 'controls directly, or indirectly through one or more intermediaries'; miền là vai trò ControllingAffiliate"@vi,
+        "FIBO: 'exercises authority or influence over', mọi loại bên"@vi ;
+    fkgvn:attribute "depth",
+        "rule",
+        "support" ;
+    fkgvn:characteristic "asymmetric",
+        "irreflexive",
+        "transitive" ;
+    fkgvn:dslName "controls" ;
+    fkgvn:kind "inferred" ;
+    fkgvn:owlNote "OWL 2 DL không cho khai bất đối xứng hay phi phản xạ trên thuộc tính bắc cầu, nên hai đặc tính đó chỉ là chú thích"@vi ;
+    fkgvn:quality "không có mức riêng; chỉ trên ảnh chụp 2024; phụ thuộc phép gộp nút theo khóa giữa các báo cáo (chưa đo)"@vi ;
+    fkgvn:rule "subsidiary_of(b, a) → controls(a, b); controls(a, b) ∧ controls(b, c) → controls(a, c)"@vi ;
+    schema:domainIncludes fkgvn:ListedCompany ;
+    schema:rangeIncludes fkgvn:Company .
+
+fkgvn:AuditFirm a owl:Class ;
+    rdfs:label "Audit firm"@en,
+        "hãng kiểm toán"@vi ;
+    rdfs:subClassOf fkgvn:Organization ;
+    skos:closeMatch <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExternalAuditor> ;
+    skos:definition "hãng ký báo cáo kiểm toán độc lập; gộp theo tên hãng của bộ chấm, tên ngoài danh mục là nút riêng"@vi ;
+    skos:note "FIBO: FIBO mô hình là vai trò (bên được ủy quyền kiểm tra sổ sách), không phải loại tổ chức; không có quan hệ 'được kiểm toán bởi'"@vi ;
+    fkgvn:family "auditor" .
+
+fkgvn:Exchange a owl:Class ;
+    rdfs:label "Exchange"@en,
+        "sàn niêm yết"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "sở giao dịch chứng khoán: HOSE, HNX"@vi ;
+    skos:exactMatch fkg:Exchange,
+        <https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/Exchange> ;
+    fkgvn:family "exchange" .
+
+fkgvn:HNXSector a owl:Class ;
+    rdfs:label "HNX sector group"@en,
+        "nhóm ngành của HNX"@vi ;
+    rdfs:subClassOf fkgvn:Classification ;
+    skos:definition "nhóm ngành trong danh sách chứng khoán niêm yết của HNX (bản tải 2026-11-10); cách phân ngành riêng của HNX, không so được với VNAllshare"@vi ;
+    fkgvn:family "hnx_sector" .
+
+fkgvn:Place a owl:Class ;
+    rdfs:label "Place"@en,
+        "địa lý"@vi ;
+    rdfs:subClassOf owl:Thing .
+
+fkgvn:VNAllshareSector a owl:Class ;
+    rdfs:label "VNAllshare sector"@en,
+        "ngành theo chỉ số ngành VNAllshare"@vi ;
+    rdfs:subClassOf fkgvn:Classification ;
+    skos:closeMatch fkg:GICSSector ;
+    skos:definition "một trong các chỉ số ngành VNAllshare của HOSE (xây theo GICS); chỉ có cho mã HOSE thuộc VNAllshare"@vi ;
+    skos:note "FinKG: chỉ số ngành VNAllshare xây theo GICS, nhưng là rổ chỉ số, không phải nhãn GICS"@vi ;
+    fkgvn:family "vnallshare_sector" .
+
+fkgvn:Classification a owl:Class ;
+    rdfs:label "Classification"@en,
+        "phân ngành"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:closeMatch <https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/IndustrySectorClassifier> ;
+    skos:exactMatch fkg:Classification .
+
+fkgvn:Organization a owl:Class ;
+    rdfs:label "Organization"@en,
+        "tổ chức"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "pháp nhân: công ty hoặc hãng kiểm toán"@vi .
+
+fkgvn:Person a owl:Class ;
+    rdfs:label "Person"@en,
+        "người"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "người giữ chức chủ tịch hội đồng quản trị hoặc đứng đầu điều hành; nút chỉ có nghĩa trong công ty của người đó (person:<MÃ>:<khóa tên>), không gộp giữa các công ty"@vi ;
+    skos:exactMatch <https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/Person> ;
+    fkgvn:family "person" .
+
+fkgvn:Company a owl:Class ;
+    rdfs:label "Company"@en,
+        "công ty"@vi ;
+    rdfs:subClassOf fkgvn:Organization ;
+    skos:closeMatch <https://www.omg.org/spec/Commons/Organizations/LegalEntity> ;
+    skos:definition "pháp nhân kinh doanh có tên trong báo cáo tài chính (công ty con, liên kết, liên doanh, công ty lập báo cáo); họ org: chỉ gồm các công ty không nối được với một mã niêm yết"@vi ;
+    skos:exactMatch fkg:Company ;
+    fkgvn:family "other_company" .
+
+fkgvn:ListedCompany a owl:Class ;
+    rdfs:label "Listed company"@en,
+        "công ty niêm yết"@vi ;
+    rdfs:subClassOf fkgvn:Company ;
+    skos:closeMatch fkg:Filer,
+        <https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/PubliclyHeldCompany> ;
+    skos:definition "công ty có mã trên HOSE hoặc HNX cuối năm 2024 theo bản dựng lại của danh sách niêm yết; nút mang mã chứng khoán (co:<MÃ>); mọi cạnh trích đều đọc từ báo cáo của một công ty thuộc lớp này"@vi ;
+    skos:note "FinKG: cả hai là công ty niêm yết mà báo cáo là nguồn dữ liệu; Filer là công ty S&P 500 nộp 10-K"@vi ;
+    fkgvn:family "listed" .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fkgvn:Organization fkgvn:Person fkgvn:Place fkgvn:Exchange fkgvn:Classification ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fkgvn:Company fkgvn:AuditFirm ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fkgvn:VNAllshareSector fkgvn:HNXSector ) .
+

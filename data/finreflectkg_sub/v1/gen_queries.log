@@ -1,0 +1,62 @@
+[     1s] edges 84,939: train 76,608, test 4,172, valid 4,159
+[     2s] train queries
+[     2s]   1p: 38,410
+[     7s]   2p: 38,410 / 38,410 queries (78,165 attempts)
+[    73s]   3p: 38,410 / 38,410 queries (175,654 attempts)
+[    76s]   2i: 38,410 / 38,410 queries (85,370 attempts)
+[    79s]   3i: 38,410 / 38,410 queries (146,177 attempts)
+[    88s]   2in: 3,841 / 3,841 queries (7,209 attempts)
+[   117s]   3in: 3,841 / 3,841 queries (35,719 attempts)
+[   130s]   inp: 3,841 / 3,841 queries (10,615 attempts)
+[   139s]   pin: 3,841 / 3,841 queries (7,591 attempts)
+[   148s]   pni: 3,841 / 3,841 queries (7,375 attempts)
+[   148s] valid queries
+[   148s]   1p: 5,476
+[   150s]   2p: 5,000 / 5,000 queries (17,956 attempts)
+[   157s]   3p: 5,000 / 5,000 queries (34,035 attempts)
+[   160s]   2i: 5,000 / 5,000 queries (58,760 attempts)
+[   163s]   3i: 5,000 / 5,000 queries (86,801 attempts)
+[   165s]   ip: 5,000 / 5,000 queries (9,470 attempts)
+[   167s]   pi: 5,000 / 5,000 queries (11,593 attempts)
+[   197s]   2in: 5,000 / 5,000 queries (18,326 attempts)
+[   348s]   3in: 5,000 / 5,000 queries (155,319 attempts)
+[   385s]   inp: 5,000 / 5,000 queries (20,409 attempts)
+[   414s]   pin: 5,000 / 5,000 queries (14,609 attempts)
+[   451s]   pni: 5,000 / 5,000 queries (17,556 attempts)
+[   453s]   2u: 5,000 / 5,000 queries (13,009 attempts)
+[   456s]   up: 5,000 / 5,000 queries (19,838 attempts)
+[   477s]   4p: 5,000 / 5,000 queries (52,014 attempts)
+[   482s]   4i: 5,000 / 5,000 queries (141,080 attempts)
+[   483s] test queries
+[   483s]   1p: 5,547
+[   485s]   2p: 5,000 / 5,000 queries (18,551 attempts)
+[   495s]   3p: 5,000 / 5,000 queries (37,592 attempts)
+[   498s]   2i: 5,000 / 5,000 queries (60,180 attempts)
+[   504s]   3i: 5,000 / 5,000 queries (83,671 attempts)
+[   506s]   ip: 5,000 / 5,000 queries (9,416 attempts)
+[   508s]   pi: 5,000 / 5,000 queries (11,629 attempts)
+[   543s]   2in: 5,000 / 5,000 queries (19,390 attempts)
+[   708s]   3in: 5,000 / 5,000 queries (155,141 attempts)
+[   745s]   inp: 5,000 / 5,000 queries (20,625 attempts)
+[   774s]   pin: 5,000 / 5,000 queries (14,679 attempts)
+[   815s]   pni: 5,000 / 5,000 queries (17,007 attempts)
+[   816s]   2u: 5,000 / 5,000 queries (14,055 attempts)
+[   820s]   up: 5,000 / 5,000 queries (21,328 attempts)
+[   847s]   4p: 5,000 / 5,000 queries (56,106 attempts)
+[   853s]   4i: 5,000 / 5,000 queries (131,514 attempts)
+Entities 14,526, relations 17 (34 with inverses), edges train/valid/test 76,608 / 4,159 / 4,172
+
+| split | 1p | 2p | 3p | 2i | 3i | ip | pi | 2in | 3in | inp | pin | pni | 2u | up | 4p | 4i |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| train | 38,410 | 38,410 | 38,410 | 38,410 | 38,410 |  |  | 3,841 | 3,841 | 3,841 | 3,841 | 3,841 |  |  |  |  |
+| train company-only | 11,555 | 4,862 | 4,407 | 8,540 | 7,321 |  |  | 905 | 619 | 184 | 368 | 291 |  |  |  |  |
+| train mean answers | 3.7 | 33.2 | 36.9 | 3.2 | 1.9 |  |  | 21.5 | 4.7 | 33.7 | 32.4 | 19.5 |  |  |  |  |
+| valid | 5,476 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 |
+| valid company-only | 1,068 | 623 | 553 | 735 | 657 | 177 | 290 | 1,014 | 509 | 203 | 453 | 341 | 1,151 | 342 | 343 | 556 |
+| valid mean hard | 1.4 | 4.7 | 6.3 | 1.4 | 1.3 | 6.3 | 2.8 | 2.1 | 1.7 | 4.4 | 4.5 | 2.0 | 2.6 | 4.1 | 7.7 | 1.2 |
+| valid mean answers | 12.8 | 40.7 | 45.1 | 6.6 | 3.8 | 36.7 | 23.5 | 32.1 | 10.5 | 45.1 | 43.1 | 30.9 | 47.4 | 49.6 | 48.6 | 2.5 |
+| test | 5,547 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 | 5,000 |
+| test company-only | 973 | 615 | 549 | 700 | 626 | 141 | 272 | 1,036 | 485 | 158 | 440 | 309 | 1,206 | 318 | 349 | 508 |
+| test mean hard | 1.4 | 4.7 | 6.0 | 1.4 | 1.3 | 6.3 | 2.9 | 2.1 | 1.7 | 4.9 | 4.4 | 2.0 | 2.6 | 4.1 | 7.1 | 1.2 |
+| test mean answers | 13.3 | 41.1 | 45.9 | 6.6 | 4.1 | 38.6 | 24.2 | 32.9 | 10.7 | 46.8 | 43.7 | 31.9 | 47.7 | 50.6 | 49.3 | 2.7 |
+

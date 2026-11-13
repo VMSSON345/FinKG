@@ -1,0 +1,138 @@
+{
+ "decision": "D60 (c)",
+ "sample": "results/rq2/rule_audit/sample_seed20261105.tsv",
+ "n": 60,
+ "status": "final (user-reviewed)",
+ "columns": [
+  "label_final",
+  "body_wrong_final"
+ ],
+ "per_rule": {
+  "regulated_subject": {
+   "n": 20,
+   "body_wrong": 9,
+   "body_wrong_rate": 0.45,
+   "body_wrong_ci": [
+    0.25819785703764037,
+    0.6579146589808726
+   ],
+   "n_body_ok": 11,
+   "counts_body_ok": {
+    "dung": 11,
+    "sai": 0,
+    "khong_du_thong_tin": 0
+   },
+   "strict": 1.0,
+   "strict_ci": [
+    0.7411670300055737,
+    1.0
+   ],
+   "lenient": 1.0,
+   "lenient_ci": [
+    0.7411670300055737,
+    1.0
+   ],
+   "counts_all": {
+    "dung": 13,
+    "sai": 5,
+    "khong_du_thong_tin": 2
+   }
+  },
+  "acquire_stake": {
+   "n": 20,
+   "body_wrong": 4,
+   "body_wrong_rate": 0.2,
+   "body_wrong_ci": [
+    0.08065766201776073,
+    0.41601743409331715
+   ],
+   "n_body_ok": 16,
+   "counts_body_ok": {
+    "dung": 14,
+    "sai": 2,
+    "khong_du_thong_tin": 0
+   },
+   "strict": 0.875,
+   "strict_ci": [
+    0.6397717251782153,
+    0.9650225125737311
+   ],
+   "lenient": 0.875,
+   "lenient_ci": [
+    0.6397717251782153,
+    0.9650225125737311
+   ],
+   "counts_all": {
+    "dung": 15,
+    "sai": 4,
+    "khong_du_thong_tin": 1
+   }
+  },
+  "invest_stake": {
+   "n": 20,
+   "body_wrong": 10,
+   "body_wrong_rate": 0.5,
+   "body_wrong_ci": [
+    0.2992980068701797,
+    0.7007019931298203
+   ],
+   "n_body_ok": 10,
+   "counts_body_ok": {
+    "dung": 4,
+    "sai": 6,
+    "khong_du_thong_tin": 0
+   },
+   "strict": 0.4,
+   "strict_ci": [
+    0.1681803285264069,
+    0.6873262320788047
+   ],
+   "lenient": 0.4,
+   "lenient_ci": [
+    0.1681803285264069,
+    0.6873262320788047
+   ],
+   "counts_all": {
+    "dung": 6,
+    "sai": 14,
+    "khong_du_thong_tin": 0
+   }
+  },
+  "all": {
+   "n": 60,
+   "body_wrong": 23,
+   "body_wrong_rate": 0.38333333333333336,
+   "body_wrong_ci": [
+    0.27088272295617977,
+    0.5098240427518066
+   ],
+   "n_body_ok": 37,
+   "counts_body_ok": {
+    "dung": 29,
+    "sai": 8,
+    "khong_du_thong_tin": 0
+   },
+   "strict": 0.7837837837837838,
+   "strict_ci": [
+    0.6280485147372367,
+    0.886134880646254
+   ],
+   "lenient": 0.7837837837837838,
+   "lenient_ci": [
+    0.6280485147372367,
+    0.886134880646254
+   ],
+   "counts_all": {
+    "dung": 34,
+    "sai": 23,
+    "khong_du_thong_tin": 3
+   }
+  }
+ },
+ "commit": "bc16740-dirty",
+ "changed_by_review": {
+  "label": 1,
+  "body_wrong": 2,
+  "label_rate": 0.016666666666666666
+ }
+}

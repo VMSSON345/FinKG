@@ -1,0 +1,407 @@
+{
+ "audit": "D:\\FinHRM_KG\\data\\finreflectkg_sub\\audit\\strat_seed20261107",
+ "labels": "D:\\FinHRM_KG\\results\\finreflectkg_sub\\audit_d22\\labels_final.tsv",
+ "narrow_depends_on": false,
+ "pre_d30": true,
+ "pre_d30_downgraded": 8,
+ "n_unclear": 0,
+ "drop_unclear": false,
+ "weights": {
+  "company_company": 0.20982116577779347,
+  "other": 0.7901788342222065
+ },
+ "population_edges": {
+  "other": 67117,
+  "company_company": 17822
+ },
+ "B": 10000,
+ "seed": 20261108,
+ "counts": {
+  "company_company": {
+   "correct": 17,
+   "incorrect": 2,
+   "partial": 31
+  },
+  "other": {
+   "correct": 29,
+   "incorrect": 5,
+   "partial": 16
+  }
+ },
+ "strict": {
+  "estimate": 0.5296429202133295,
+  "ci_stratified_wald": [
+   0.4180871174256149,
+   0.6411987230010441
+  ],
+  "ci_bootstrap": [
+   0.41803576684444127,
+   0.6402679570044384
+  ],
+  "strata": {
+   "company_company": {
+    "n": 50,
+    "k": 17,
+    "p": 0.34,
+    "wilson": [
+     0.2243694922250009,
+     0.478461739497674
+    ]
+   },
+   "other": {
+    "n": 50,
+    "k": 29,
+    "p": 0.58,
+    "wilson": [
+     0.4423344176857823,
+     0.7062499664528802
+    ]
+   }
+  }
+ },
+ "lenient": {
+  "estimate": 0.9125892699466676,
+  "ci_stratified_wald": [
+   0.8459015190797585,
+   0.9792770208135766
+  ],
+  "ci_bootstrap": [
+   0.8409821165777793,
+   0.9716071533688883
+  ],
+  "strata": {
+   "company_company": {
+    "n": 50,
+    "k": 48,
+    "p": 0.96,
+    "wilson": [
+     0.8653990931249297,
+     0.9889611156723802
+    ]
+   },
+   "other": {
+    "n": 50,
+    "k": 45,
+    "p": 0.9,
+    "wilson": [
+     0.7863976856252035,
+     0.9565242350681096
+    ]
+   }
+  }
+ },
+ "by_relation": {
+  "announces": {
+   "population": {
+    "company_company": 97,
+    "other": 1197
+   },
+   "strata": {
+    "company_company": {
+     "n": 1,
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 1,
+     "strict_wilson": [
+      0.0,
+      0.7934506856227626
+     ],
+     "lenient_wilson": [
+      0.0,
+      0.7934506856227626
+     ]
+    }
+   }
+  },
+  "competes_with": {
+   "population": {
+    "company_company": 2359,
+    "other": 253
+   },
+   "strata": {
+    "company_company": {
+     "n": 5,
+     "correct": 3,
+     "partial": 2,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.2307242812760128,
+      0.882379225767352
+     ],
+     "lenient_wilson": [
+      0.5655175352168251,
+      1.0
+     ]
+    }
+   }
+  },
+  "depends_on": {
+   "population": {
+    "company_company": 3918,
+    "other": 13080
+   },
+   "strata": {
+    "company_company": {
+     "n": 14,
+     "correct": 4,
+     "partial": 10,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.11721378644576919,
+      0.5464908432989318
+     ],
+     "lenient_wilson": [
+      0.7846891972623643,
+      1.0
+     ]
+    },
+    "other": {
+     "n": 10,
+     "correct": 1,
+     "partial": 5,
+     "incorrect": 4,
+     "strict_wilson": [
+      0.017876213095072896,
+      0.4041500267952385
+     ],
+     "lenient_wilson": [
+      0.31267376973365824,
+      0.8318196702937638
+     ]
+    }
+   },
+   "strict_weighted": 0.14280671675659323,
+   "lenient_weighted": 0.69219908224497
+  },
+  "has_stake_in": {
+   "population": {
+    "company_company": 2764,
+    "other": 1236
+   },
+   "strata": {
+    "company_company": {
+     "n": 7,
+     "correct": 5,
+     "partial": 2,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.35893445183261935,
+      0.9177810759959433
+     ],
+     "lenient_wilson": [
+      0.6456695649333126,
+      1.0
+     ]
+    }
+   }
+  },
+  "impacted_by": {
+   "population": {
+    "company_company": 155,
+    "other": 8369
+   },
+   "strata": {
+    "other": {
+     "n": 9,
+     "correct": 3,
+     "partial": 6,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.1205838183869109,
+      0.6457978644196036
+     ],
+     "lenient_wilson": [
+      0.7008549515804559,
+      1.0
+     ]
+    }
+   }
+  },
+  "invests_in": {
+   "population": {
+    "company_company": 790,
+    "other": 1575
+   },
+   "strata": {
+    "company_company": {
+     "n": 2,
+     "correct": 1,
+     "partial": 1,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.09453120573423074,
+      0.9054687942657693
+     ],
+     "lenient_wilson": [
+      0.34238022750665303,
+      1.0
+     ]
+    }
+   }
+  },
+  "involved_in": {
+   "population": {
+    "company_company": 535,
+    "other": 486
+   },
+   "strata": {
+    "company_company": {
+     "n": 1,
+     "correct": 0,
+     "partial": 1,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.0,
+      0.7934506856227626
+     ],
+     "lenient_wilson": [
+      0.20654931437723745,
+      1.0
+     ]
+    }
+   }
+  },
+  "operates_in": {
+   "population": {
+    "company_company": 190,
+    "other": 22407
+   },
+   "strata": {
+    "other": {
+     "n": 16,
+     "correct": 16,
+     "partial": 0,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.8063923194655637,
+      1.0000000000000002
+     ],
+     "lenient_wilson": [
+      0.8063923194655637,
+      1.0000000000000002
+     ]
+    }
+   }
+  },
+  "partners_with": {
+   "population": {
+    "company_company": 4609,
+    "other": 639
+   },
+   "strata": {
+    "company_company": {
+     "n": 17,
+     "correct": 3,
+     "partial": 14,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.06191126637620997,
+      0.41029458568834126
+     ],
+     "lenient_wilson": [
+      0.8156818649911483,
+      1.0
+     ]
+    }
+   }
+  },
+  "produces": {
+   "population": {
+    "company_company": 131,
+    "other": 7499
+   },
+   "strata": {
+    "other": {
+     "n": 7,
+     "correct": 7,
+     "partial": 0,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.6456695649333126,
+      1.0
+     ],
+     "lenient_wilson": [
+      0.6456695649333126,
+      1.0
+     ]
+    }
+   }
+  },
+  "subject_to": {
+   "population": {
+    "company_company": 398,
+    "other": 4327
+   },
+   "strata": {
+    "company_company": {
+     "n": 2,
+     "correct": 0,
+     "partial": 1,
+     "incorrect": 1,
+     "strict_wilson": [
+      0.0,
+      0.6576197724933469
+     ],
+     "lenient_wilson": [
+      0.09453120573423074,
+      0.9054687942657693
+     ]
+    },
+    "other": {
+     "n": 4,
+     "correct": 2,
+     "partial": 1,
+     "incorrect": 1,
+     "strict_wilson": [
+      0.15003898915214947,
+      0.8499610108478506
+     ],
+     "lenient_wilson": [
+      0.30064184258240184,
+      0.9544127391902995
+     ]
+    }
+   },
+   "strict_weighted": 0.4578835978835979,
+   "lenient_weighted": 0.7289417989417989
+  },
+  "supplies": {
+   "population": {
+    "company_company": 1319,
+    "other": 2447
+   },
+   "strata": {
+    "company_company": {
+     "n": 1,
+     "correct": 1,
+     "partial": 0,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.20654931437723745,
+      1.0
+     ],
+     "lenient_wilson": [
+      0.20654931437723745,
+      1.0
+     ]
+    },
+    "other": {
+     "n": 4,
+     "correct": 0,
+     "partial": 4,
+     "incorrect": 0,
+     "strict_wilson": [
+      0.0,
+      0.4898908364545973
+     ],
+     "lenient_wilson": [
+      0.5101091635454027,
+      1.0
+     ]
+    }
+   },
+   "strict_weighted": 0.3502389803505045,
+   "lenient_weighted": 1.0
+  }
+ }
+}

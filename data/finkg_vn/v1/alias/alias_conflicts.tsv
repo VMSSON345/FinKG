@@ -1,0 +1,28 @@
+key	rule	tickers	names	sources
+namviet	s12_shared	ANV;NAV	Công ty Cổ phần Nam Việt	S1
+tongphanbonvahoachatdaukhi	s3_is_s12_of_other	DPM;PMB	TỔNG CÔNG TY PHÂN BỐN VÀ HÓA CHẤT DẦU KHÍ CÔNG TY CỔ PHẦN | TỔNG CÔNG TY PHÂN BỐN VÀ HÓA CHẤT DẦU KHÍ – CTCP | Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần	S1;S3
+dichvutuvantaichinhketoankiemtoanphianam	s3_shared	GIL;MCC	CÔNG TY TNHH DỊCH VỤ TƯ VĂN TÀI CHÍNH KẾ TOÁN & KIỂM TOÁN PHÍA NAM | CÔNG TY TNHH DỊCH VỤ TỪ VĂN TÀI CHÍNH KẾ TOÁN & KIỂM TOÁN PHÍA NAM	S3
+kiemtoanvaketoanaac	s3_shared	ADC;DAE;HCC;QTC;S55;STC	CÔNG TY TNHH KIÊM TOÁN VÀ KẾ TOÁN AAC | CÔNG TY TNHH KIỂM TOÁN VÀ KẾ TOÁN AAC	S3
+tapdoan	s3_shared	AAT;BVH	TẬP DOẠN CƠNG TY | TẬP ĐOÀN	S3
+tong	s3_shared	BIC;VCG;VIF	TỔNG CÔNG TY	S3
+tongximangvietnam	s3_shared	DXV;HVX	TỔNG CÔNG TY XI MĂNG VIỆT NAM	S3
+xaydungdien	s3_shared	VE1;VE3	CÔNG TY CP XÂY DỰNG ĐIÊN | CÔNG TY CỔ PHẦN XÂY DỰNG ĐIỆN	S3
+cmc	short_key	CVT	Công ty Cổ phần CMC	S1
+cmc	short_key	CVT	CÔNG TY CỔ PHẦN CMC	S3
+ds3	short_key	DS3	Công ty cổ phần DS3	S1
+ds3	short_key	DS3	CÔNG TY CỔ PHẦN DS3	S3
+fpt	short_key	FPT	Công ty Cổ phần FPT	S1
+fpt	short_key	FPT	CÔNG TY CỔ PHẦN FPT	S3
+lix	short_key	LIX	Công ty Cổ phần LIX	S1
+mhc	short_key	MHC	Công ty Cổ phần MHC	S1
+mhc	short_key	MHC	CÔNG TY CỔ PHẦN MHC	S3
+oto	short_key	TMT	CÔNG TY CỔ PHẦN Ô TÔ	S3
+pvi	short_key	PVI	CTCP PVI	S1
+pvi	short_key	PVI	CÔNG TY CỔ PHẦN PVI	S3
+sci	short_key	S99	Công ty cổ phần SCI	S1
+sci	short_key	S99	CÔNG TY CỔ PHẦN SCI	S3
+spm	short_key	SPM	Công ty Cổ phần S.P.M	S1
+spm	short_key	SPM	CÔNG TY CỔ PHẦN S.P.M	S3
+x20	short_key	X20	CTCP X20	S1
+x20	short_key	X20	CÔNG TY CỔ PHẦN X20	S3
+ybm	short_key	YBM	Công ty Cổ phần YBM	S1

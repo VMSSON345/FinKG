@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>FinHRM-KG · Hỏi đáp tài chính có dẫn chứng</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5bea'/%3E%3Cpath d='M9 22l7-12 7 12' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='10' r='2.6' fill='white'/%3E%3Ccircle cx='9' cy='22' r='2.6' fill='white'/%3E%3Ccircle cx='23' cy='22' r='2.6' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-brand">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M9 22l7-12 7 12"/><circle cx="16" cy="10" r="2.6"/><circle cx="9" cy="22" r="2.6"/><circle cx="23" cy="22" r="2.6"/></svg></span>
+      <div>
+        <div class="brand-name">FinHRM-KG</div>
+        <div class="brand-tag" data-i18n="brand_tag"></div>
+      </div>
+    </div>
+    <button class="btn-new" id="btn-new"><i data-icon="plus"></i><span data-i18n="new_question"></span><kbd>/</kbd></button>
+    <div class="sb-label"><i data-icon="clock"></i><span data-i18n="history"></span></div>
+    <ul class="history" id="history"></ul>
+    <p class="sb-empty" id="history-empty" data-i18n="history_empty"></p>
+    <button class="sb-link" id="btn-clear" data-i18n="history_clear"></button>
+    <div class="sb-foot">
+      <div class="sys-row"><span class="dot" id="dot-llm"></span><span id="st-llm">…</span></div>
+      <div class="sys-row"><span class="dot" id="dot-t2"></span><span id="st-t2">…</span></div>
+      <div class="sys-row sys-kg" id="st-kg"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="btn-menu" data-i18n-aria="menu"><i data-icon="menu"></i></button>
+      <div class="top-title" id="top-title"></div>
+      <nav class="top-actions">
+        <button class="tb-btn" id="btn-examples"><i data-icon="book"></i><span data-i18n="examples"></span></button>
+        <button class="tb-btn" id="btn-expert"><i data-icon="code"></i><span data-i18n="expert"></span></button>
+        <button class="tb-btn" id="btn-about"><i data-icon="info"></i><span data-i18n="about"></span></button>
+        <div class="seg seg-sm" id="ui-lang" role="group" aria-label="UI language"><button data-v="vi">VI</button><button data-v="en">EN</button></div>
+        <button class="icon-btn" id="btn-theme"><i data-icon="auto"></i></button>
+      </nav>
+    </header>
+
+    <main class="view" id="view">
+      <section class="home" id="home">
+        <div class="hero">
+          <div class="hero-badge"><i data-icon="shield"></i><span data-i18n="hero_badge"></span></div>
+          <h1 data-i18n="hero_title"></h1>
+          <p class="hero-sub" data-i18n="hero_sub"></p>
+        </div>
+        <div class="home-slot" id="home-slot"></div>
+        <div class="suggest-head">
+          <span data-i18n="try_asking"></span>
+          <button class="link-btn" id="btn-more-ex"><span data-i18n="browse_examples"></span><i data-icon="arrow"></i></button>
+        </div>
+        <div class="suggest" id="suggest"></div>
+        <div class="features">
+          <div class="feature"><span class="f-ic f-ok"><i data-icon="file"></i></span><h3 data-i18n="f1_t"></h3><p data-i18n="f1_d"></p></div>
+          <div class="feature"><span class="f-ic f-brand"><i data-icon="nodes"></i></span><h3 data-i18n="f2_t"></h3><p data-i18n="f2_d"></p></div>
+          <div class="feature"><span class="f-ic f-warn"><i data-icon="spark"></i></span><h3 data-i18n="f3_t"></h3><p data-i18n="f3_d"></p></div>
+        </div>
+        <p class="home-foot" data-i18n="home_foot"></p>
+      </section>
+
+      <section class="run hidden" id="run">
+        <div class="run-inner">
+          <div class="run-head">
+            <h1 class="run-q" id="run-q"></h1>
+            <div class="run-meta" id="run-meta"></div>
+            <div class="run-actions" id="run-actions"></div>
+          </div>
+          <div class="progress" id="progress"></div>
+          <div id="run-error" class="hidden"></div>
+          <div id="result" class="hidden">
+            <div class="stats" id="stats"></div>
+            <div class="tabs" role="tablist" id="tabs">
+              <button role="tab" data-tab="answers"><i data-icon="check"></i><span data-i18n="tab_answers"></span></button>
+              <button role="tab" data-tab="query"><i data-icon="code"></i><span data-i18n="tab_query"></span></button>
+              <button role="tab" data-tab="trace"><i data-icon="nodes"></i><span data-i18n="tab_trace"></span></button>
+              <button role="tab" data-tab="tech"><i data-icon="gauge"></i><span data-i18n="tab_tech"></span></button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="tab-answers"></div>
+            <div class="tabpanel hidden" role="tabpanel" id="tab-query"></div>
+            <div class="tabpanel hidden" role="tabpanel" id="tab-trace"></div>
+            <div class="tabpanel hidden" role="tabpanel" id="tab-tech"></div>
+          </div>
+        </div>
+        <div class="dock" id="dock-slot"></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- the composer is moved between the home screen and the bottom dock -->
+<div class="composer" id="composer">
+  <textarea id="q" rows="1" spellcheck="false"></textarea>
+  <div class="composer-bar">
+    <div class="cb-left">
+      <div class="seg" id="mode" role="radiogroup">
+        <button data-v="think" role="radio"><i data-icon="spark"></i><span data-i18n="mode_think"></span></button>
+        <button data-v="fast" role="radio"><i data-icon="bolt"></i><span data-i18n="mode_fast"></span></button>
+      </div>
+      <label class="select-pill" data-i18n-title="qlang_tip"><i data-icon="globe"></i>
+        <select id="qlang"><option value="auto" data-i18n="qlang_auto"></option><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+      </label>
+    </div>
+    <div class="cb-right">
+      <span class="cb-hint" data-i18n="send_hint"></span>
+      <button class="send" id="btn-send" data-i18n-aria="send" data-i18n-title="send"><i data-icon="send"></i></button>
+    </div>
+  </div>
+</div>
+
+<div class="modal hidden" id="m-examples" role="dialog" aria-modal="true" aria-labelledby="ex-h">
+  <div class="modal-card modal-lg">
+    <header class="modal-head"><h2 id="ex-h" data-i18n="ex_title"></h2><button class="icon-btn" data-close data-i18n-aria="close"><i data-icon="x"></i></button></header>
+    <div class="modal-tools">
+      <label class="search"><i data-icon="search"></i><input id="ex-search" type="search" data-i18n-ph="ex_search"></label>
+      <div class="seg seg-sm" id="ex-lang" role="group"><button data-v="vi">Tiếng Việt</button><button data-v="en">English</button></div>
+    </div>
+    <div class="chips" id="ex-types"></div>
+    <p class="modal-note" id="ex-note"></p>
+    <ul class="ex-list" id="ex-list"></ul>
+  </div>
+</div>
+
+<div class="modal hidden" id="m-dsl" role="dialog" aria-modal="true" aria-labelledby="dsl-h">
+  <div class="modal-card">
+    <header class="modal-head"><h2 id="dsl-h" data-i18n="dsl_title"></h2><button class="icon-btn" data-close data-i18n-aria="close"><i data-icon="x"></i></button></header>
+    <p class="modal-note" data-i18n="dsl_note"></p>
+    <textarea id="dsl-input" class="mono dsl-input" rows="5" spellcheck="false" placeholder='?Y . ∃X : competes_with("Apple", X) ∧ produces(X, Y)'></textarea>
+    <div class="sym-row">
+      <button class="sym" data-s="∃">∃</button><button class="sym" data-s="∧">∧</button><button class="sym" data-s="∨">∨</button><button class="sym" data-s="¬">¬</button><button class="sym" data-s="⁻¹">⁻¹</button>
+      <span class="grow"></span>
+      <button class="btn btn-primary" id="btn-run-dsl"><i data-icon="play"></i><span data-i18n="dsl_run"></span></button>
+    </div>
+    <details class="fold"><summary data-i18n="dsl_syntax"></summary><pre class="mono help-pre" id="dsl-help"></pre></details>
+    <details class="fold"><summary data-i18n="dsl_rels"></summary><div class="rel-ref" id="rel-ref"></div></details>
+  </div>
+</div>
+
+<div class="modal hidden" id="m-about" role="dialog" aria-modal="true" aria-labelledby="ab-h">
+  <div class="modal-card">
+    <header class="modal-head"><h2 id="ab-h" data-i18n="ab_title"></h2><button class="icon-btn" data-close data-i18n-aria="close"><i data-icon="x"></i></button></header>
+    <div id="about-body" class="about-body"></div>
+  </div>
+</div>
+
+<div class="drawer hidden" id="drawer" role="dialog" aria-modal="true" aria-labelledby="ev-h">
+  <div class="drawer-card">
+    <header class="drawer-head">
+      <div><div class="eyebrow" data-i18n="ev_eyebrow"></div><h2 id="ev-h" data-i18n="ev_title"></h2></div>
+      <button class="icon-btn" data-close data-i18n-aria="close"><i data-icon="x"></i></button>
+    </header>
+    <div class="ev-edge" id="ev-edge"></div>
+    <div class="ev-read" id="ev-read"></div>
+    <dl class="ev-meta" id="ev-meta"></dl>
+    <blockquote class="ev-text" id="ev-text"></blockquote>
+    <div class="drawer-actions"><button class="btn" id="ev-copy"><i data-icon="copy"></i><span data-i18n="ev_copy"></span></button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

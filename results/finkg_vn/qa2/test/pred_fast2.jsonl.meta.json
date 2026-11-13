@@ -1,0 +1,47 @@
+{
+ "decision": "D93 (is)-(iz)",
+ "linker": "v2",
+ "config": "fast",
+ "n": 132,
+ "questions": "results/finkg_vn/qa2/test/questions.jsonl",
+ "questions_sha256": "15c98eac36b6fd4f41c1118ad78c367b5bbcb993de25bbed8be55e8117cf2d4c",
+ "nickname_files": [
+  {
+   "path": "D:/FinHRM_KG/data/finkg_vn/v1/alias/nicknames/checked.tsv",
+   "sha256": "2a14c8ef05734693bff14b37614f3e69451e6aa962d6f8f1aecf384f9dd2529d"
+  }
+ ],
+ "nickname_rows_loaded": 90,
+ "nickname_forms": 90,
+ "fewshot_file": "results/finkg_vn/qa/fewshot/questions.jsonl",
+ "fixed_shots": [
+  "vf-1p-01",
+  "vf-2p-01",
+  "vf-3p-01",
+  "vf-2i-01",
+  "vf-ip-01",
+  "vf-2u-01",
+  "vf-up-01",
+  "vf-2in-01",
+  "vf-3in-01",
+  "vf-inp-01",
+  "vf-pin-01"
+ ],
+ "kbb_pool": null,
+ "model_file": "data/models/Qwen3-8B-GGUF/Qwen3-8B-Q4_K_M.gguf",
+ "grammar_max_entity_chars": 120,
+ "system_vi_sha256": "c08c20667c2ba16fa4778bd39d8d7df80a2c309a624de55d0184e50806629a65",
+ "ontology": "configs/data/finkg_vn_ontology.yaml",
+ "llm_calls_this_run": 168,
+ "cache_hits_this_run": 0,
+ "server_build": "b12121-e56f006ed",
+ "commit": "6a48aca-dirty",
+ "limit": null,
+ "seconds_this_run": 145.5747103691101,
+ "think_seed": 0,
+ "chosen_attempt_counts": {
+  "0": 111,
+  "2": 14,
+  "1": 7
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "decision": "D79",
+ "commit": "9b39bf0-dirty",
+ "questions": "questions_d91_test.jsonl",
+ "n": 156,
+ "pool": [
+  "results/finlogicqa/en_v1/d70/pool.csv",
+  "results/finlogicqa/d79/neg_pool.csv"
+ ],
+ "pool_size": 220,
+ "seed_offset": 0,
+ "draft_status": {
+  "ok": 743,
+  "no_answer": 182,
+  "parse_error": 11
+ },
+ "no_answer_questions": 28,
+ "mean_seconds": 5.655565842604026,
+ "cached_calls": 0,
+ "level": "M2",
+ "rules": [
+  "regulated_subject",
+  "acquire_stake"
+ ],
+ "graph_edges": 192986,
+ "wrapper": "scripts/d91_kbbinder.py"
+}

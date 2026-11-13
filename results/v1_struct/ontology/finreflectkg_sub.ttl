@@ -1,0 +1,403 @@
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers/> .
+@prefix cmns-col: <https://www.omg.org/spec/Commons/Collections/> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations/> .
+@prefix cmns-org: <https://www.omg.org/spec/Commons/Organizations/> .
+@prefix cmns-rga: <https://www.omg.org/spec/Commons/RegulatoryAgencies/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fibo-be-le-cb: <https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/> .
+@prefix fibo-be-oac-cctl: <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/> .
+@prefix fibo-fbc-fct-mkt: <https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/> .
+@prefix fibo-fbc-fi-fi: <https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/> .
+@prefix fibo-fnd-arr-cls: <https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/> .
+@prefix fibo-fnd-dt-oc: <https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/> .
+@prefix fibo-fnd-pas-pas: <https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/> .
+@prefix fibo-fnd-rel-rel: <https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/> .
+@prefix fibo-sec-sec-cls: <https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/> .
+@prefix fibo-sec-sec-lst: <https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/> .
+@prefix fkg: <https://finhrm-kg.example/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:note a owl:AnnotationProperty .
+
+skos:relatedMatch a owl:AnnotationProperty .
+
+<https://finhrm-kg.example/ontology> a owl:Ontology ;
+    rdfs:label "FinReflectKG-sub ontology (v1 + v1_struct)"@en,
+        "Ontology FinReflectKG-sub (v1 và bộ phụ v1_struct)"@vi ;
+    dcterms:created "2026-11-06"^^xsd:date ;
+    dcterms:description "TBox của KG tài chính FinReflectKG-sub (khóa luận FinHRM-KG): lớp khái niệm, quan hệ và miền dự định; không chứa dữ liệu. Dữ liệu theo giấy phép nguồn (FinReflectKG CC BY-NC 4.0, Wikipedia CC BY-SA 4.0); xem docs/ontology.md."@vi ;
+    dcterms:source "configs/data/finreflectkg_sub_ontology.yaml" ;
+    owl:versionInfo "1" ;
+    fkg:competencyQuestion "CQ01 (1p): Intel nêu những đối thủ cạnh tranh nào? | ?Y . competes_with(\"Intel\", Y)"@vi,
+        "CQ02 (2p): Công ty nào cung cấp cho các đối thủ của Intel? | ?Y . ∃X : competes_with(\"Intel\", X) ∧ supplies(Y, X)"@vi,
+        "CQ03 (2i): Công ty nào vừa hoạt động ở Đức vừa phụ thuộc vào lithium? | ?Y . operates_in(Y, \"Germany\") ∧ depends_on(Y, \"lithium\")"@vi,
+        "CQ04 (2i): Công ty nào chịu sự quản lý của FERC và chịu tác động của COVID-19? | ?Y . regulates(\"FERC\", Y) ∧ impacted_by(Y, \"COVID-19\")"@vi,
+        "CQ05 (2in): Công ty nào chịu tác động của COVID-19 nhưng không hoạt động ở Trung Quốc? | ?Y . impacted_by(Y, \"COVID-19\") ∧ ¬ operates_in(Y, \"China\")"@vi,
+        "CQ06 (2p): Các công ty mà Apple nắm cổ phần sản xuất những gì? | ?Y . ∃X : has_stake_in(\"Apple\", X) ∧ produces(X, Y)"@vi,
+        "CQ07 (2i): Công ty nào thuộc tiểu ngành GICS Semiconductors và là đối thủ Intel nêu tên? | ?Y . in_gics_sub_industry(Y, \"Semiconductors\") ∧ competes_with(\"Intel\", Y)"@vi,
+        "CQ08 (2i): Công ty ngành GICS Financials nào niêm yết trên Nasdaq? | ?Y . in_gics_sector(Y, \"Financials\") ∧ listed_on(Y, \"Nasdaq\")"@vi,
+        "CQ09 (1p): Berkshire Hathaway có những công ty con nào? | ?Y . has_subsidiary(\"Berkshire Hathaway\", Y)"@vi,
+        "CQ10 (1p): Ai là cổ đông lớn (trên 5%) của Apple? | ?Y . major_shareholder_of(Y, \"Apple\")"@vi,
+        "CQ11 (pin): Những công ty con của các nhà cung cấp cho Apple không thuộc tiểu ngành Bán dẫn là công ty nào? (ví dụ pin, Chương 3 mục 3.3.2) | ?Y . ∃X : supplies(X, \"Apple\") ∧ has_subsidiary(X, Y) ∧ ¬ in_gics_sub_industry(Y, \"Semiconductors\")"@vi,
+        "CQ12 (1p): Ai là CEO của Apple? | ?Y . ceo_of(Y, \"Apple\")"@vi,
+        "CQ13 (1p): Công ty liên kết của Apple là những công ty nào? | ?Y . affiliate_of(Y, \"Apple\")"@vi,
+        "CQ14 (1p): Khách hàng (là công ty) của Skyworks là những công ty nào? | ?Y . supplies(\"Skyworks\", Y)"@vi,
+        "CQ15 (2p): Tập đoàn nào có công ty con chịu rủi ro lãi suất (luật R9)? | ?Y . ∃X : exposed_to_risk(X, \"interest rate risk\") ∧ has_subsidiary(Y, X)"@vi .
+
+fkg:acquires a owl:ObjectProperty ;
+    rdfs:label "acquires"@en ;
+    skos:definition "a mua (đã mua hoặc đã ký thỏa thuận mua) b hoặc tài sản/mảng của b"@vi ;
+    fkg:dslName "acquires" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Company,
+        fkg:Goods .
+
+fkg:announces a owl:ObjectProperty ;
+    rdfs:label "announces"@en ;
+    skos:definition "a công bố b (sản phẩm, giao dịch, chương trình, kết quả, kế hoạch)"@vi ;
+    fkg:dslName "announces" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Organization ;
+    schema:rangeIncludes fkg:Event,
+        fkg:Goods .
+
+fkg:causes_shortage_of a owl:ObjectProperty ;
+    rdfs:label "causes_shortage_of"@en ;
+    skos:definition "a (sự kiện, yếu tố) gây thiếu hụt b"@vi ;
+    skos:note "domain mở (open): ý nghĩa không giới hạn họ nút"@vi ;
+    fkg:dslName "causes_shortage_of" ;
+    fkg:layer "v1" ;
+    schema:rangeIncludes fkg:Goods .
+
+fkg:competencyQuestion a owl:AnnotationProperty .
+
+fkg:competes_with a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "competes_with"@en ;
+    skos:definition "a cạnh tranh với b (đối thủ được nêu tên)"@vi ;
+    skos:note "đối xứng về nghĩa; KG lưu có hướng, không sinh cạnh ngược"@vi ;
+    fkg:dslName "competes_with" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Company .
+
+fkg:depends_on a owl:ObjectProperty ;
+    rdfs:label "depends_on"@en ;
+    skos:definition "a dùng hoặc phụ thuộc vào b (nhà cung cấp, đầu vào, công nghệ, hạ tầng, khách hàng lớn) (D19)"@vi ;
+    skos:note "authority: khách hàng lớn có thể là cơ quan nhà nước (ORG_GOV)"@vi ;
+    fkg:dslName "depends_on" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Authority,
+        fkg:Company,
+        fkg:Goods .
+
+fkg:dslName a owl:AnnotationProperty .
+
+fkg:evidenceCriterion a owl:AnnotationProperty .
+
+fkg:has_stake_in a owl:ObjectProperty ;
+    rdfs:label "has_stake_in"@en ;
+    skos:closeMatch fibo-fbc-fi-fi:holdsSharesIn ;
+    skos:definition "a sở hữu vốn hoặc lợi ích sở hữu trong b (công ty con, liên doanh, khoản đầu tư cổ phần); không tỷ lệ"@vi ;
+    skos:note "không bắc cầu"@vi,
+        "tỷ lệ sở hữu gián tiếp là tích các tỷ lệ, không bắc cầu (CLAUDE.md mục 8)"@vi ;
+    fkg:dslName "has_stake_in" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Company .
+
+fkg:has_subsidiary a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "has_subsidiary"@en ;
+    skos:closeMatch fibo-be-oac-cctl:hasSubsidiary ;
+    skos:definition "b là công ty con hợp nhất, trực tiếp hoặc gián tiếp, của a"@vi ;
+    skos:note "trượt cổng D73 (8) (0,66 / 0,82); chỉ ở processed/has_subsidiary_candidates.tsv, không trong tập cạnh"@vi ;
+    fkg:dslName "has_subsidiary" ;
+    fkg:evidenceCriterion "Bằng chứng: một dòng Exhibit 21 (\"Subsidiaries of the registrant\", Reg S-K Item 601(b)(21)) trong một 10-K do a nộp trong cửa sổ D73 (nộp 2022–2025, kỳ kết thúc ≤ 2024-12-31), nối được vào nút b của v1. Tiêu chí chấm D73 (8)(b), nguyên văn (nhãn đổi thành correct / incorrect / insufficient_info theo ghi chú D73 (8)(i), nghĩa không đổi): `dung` khi ít nhất một dòng EX-21 của cặp gọi tên chính tổ chức mà nút b chỉ trong ngữ cảnh 10-K của v1 (cho phép khác hậu tố pháp lý, dấu câu, viết hoa); `sai` khi nút b chỉ tổ chức khác (trùng tên, nhầm thương hiệu/công ty mẹ, ví dụ \"Chubb (NI) Limited\" ↔ Chubb bảo hiểm, công ty con theo quốc gia \"X (China) Co.\" ↔ nút công ty X) hoặc dòng không phải tên công ty con; `khong_du_thong_tin` khi không quyết được từ dòng EX-21 và ngữ cảnh."@vi ;
+    fkg:layer "candidates" ;
+    fkg:status "candidate only: not in the edge set (D73 (8) audit gate failed)" ;
+    schema:domainIncludes fkg:Filer ;
+    schema:rangeIncludes fkg:Company .
+
+fkg:idPrefix a owl:AnnotationProperty .
+
+fkg:impacts a owl:ObjectProperty ;
+    rdfs:label "impacts"@en ;
+    owl:inverseOf fkg:impacted_by ;
+    skos:definition "a tác động tới b"@vi ;
+    skos:note "domain mở (open): ý nghĩa không giới hạn họ nút"@vi,
+        "nghịch đảo của impacted_by theo nghĩa của tên (D91, mức gộp M2); KG lưu có hướng, đồ thị gộp chỉ dựng trong bộ nhớ của tầng ký hiệu"@vi,
+        "range mở (open): ý nghĩa không giới hạn họ nút"@vi,
+        "trong dữ liệu nguồn không phải nghịch đảo của impacted_by (PCA 0,001, docs/system.md); D91 gộp hai quan hệ ở mức M2 theo nghĩa của tên; mẫu kiểm D91 (d): cạnh impacts gốc chỉ đúng 5/30 (một lượt đọc, do mô hình, không có người)"@vi ;
+    fkg:dslName "impacts" ;
+    fkg:layer "v1" .
+
+fkg:in_gics_sector a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "in_gics_sector"@en ;
+    skos:broadMatch cmns-cls:isClassifiedBy ;
+    skos:definition "ngành GICS của công ty nộp a theo Wikipedia, revision mới nhất trước 2025-01-01 (quyết định (f))"@vi ;
+    fkg:dslName "in_gics_sector" ;
+    fkg:layer "v1_struct" ;
+    schema:domainIncludes fkg:Filer ;
+    schema:rangeIncludes fkg:GICSSector .
+
+fkg:in_gics_sub_industry a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "in_gics_sub_industry"@en ;
+    skos:broadMatch cmns-cls:isClassifiedBy ;
+    skos:definition "tiểu ngành GICS của công ty nộp a, cùng revision với ngành"@vi ;
+    fkg:dslName "in_gics_sub_industry" ;
+    fkg:layer "v1_struct" ;
+    schema:domainIncludes fkg:Filer ;
+    schema:rangeIncludes fkg:GICSSubIndustry .
+
+fkg:invests_in a owl:ObjectProperty ;
+    rdfs:label "invests_in"@en ;
+    skos:definition "a bỏ vốn vào b (dự án, khu vực, công nghệ, công ty)"@vi ;
+    fkg:dslName "invests_in" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Company,
+        fkg:Goods,
+        fkg:Place .
+
+fkg:involved_in a owl:ObjectProperty ;
+    rdfs:label "involved_in"@en ;
+    skos:definition "a là một bên trong b (vụ kiện, sự kiện, chương trình, giao dịch)"@vi ;
+    fkg:dslName "involved_in" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Organization ;
+    schema:rangeIncludes fkg:Event .
+
+fkg:layer a owl:AnnotationProperty .
+
+fkg:listed_on a owl:ObjectProperty ;
+    rdfs:label "listed_on"@en ;
+    skos:definition "a niêm yết trên sàn b, suy từ template cột Symbol của Wikipedia"@vi ;
+    skos:note "hàm theo cách dựng (một template mỗi dòng), không hàm trong thực tế (niêm yết kép: FDS, VZ)"@vi,
+        "hàm trong dữ liệu theo cách dựng, không hàm trong thực tế"@vi ;
+    skos:relatedMatch fibo-sec-sec-lst:isTradedOn ;
+    fkg:dslName "listed_on" ;
+    fkg:layer "v1_struct" ;
+    schema:domainIncludes fkg:Filer ;
+    schema:rangeIncludes fkg:Exchange .
+
+fkg:member_of a owl:ObjectProperty ;
+    rdfs:label "member_of"@en ;
+    skos:broadMatch cmns-col:isMemberOf ;
+    skos:definition "a là thành viên của b (chỉ số, hiệp hội, tập đoàn, mạng lưới)"@vi ;
+    skos:note "hiệp hội có thể mang nhãn ORG (company) hoặc ORG_REG (authority)"@vi ;
+    fkg:dslName "member_of" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Authority,
+        fkg:Company,
+        fkg:Market .
+
+fkg:operates_in a owl:ObjectProperty ;
+    rdfs:label "operates_in"@en ;
+    skos:broadMatch cmns-loc:hasLocation ;
+    skos:definition "a có hoạt động (cơ sở, bán hàng, kinh doanh) tại địa điểm, thị trường hoặc ngành b"@vi ;
+    fkg:dslName "operates_in" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:FreeSector,
+        fkg:Market,
+        fkg:Place .
+
+fkg:partners_with a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "partners_with"@en ;
+    skos:definition "a hợp tác, liên minh, liên doanh với b (không gồm mua bán, thuê thuần túy)"@vi ;
+    skos:note "đối tác có thể là cơ quan nhà nước"@vi,
+        "đối xứng về nghĩa; KG lưu có hướng, không sinh cạnh ngược"@vi ;
+    fkg:dslName "partners_with" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Organization .
+
+fkg:produces a owl:ObjectProperty ;
+    rdfs:label "produces"@en ;
+    skos:closeMatch fibo-fnd-rel-rel:produces ;
+    skos:definition "a sản xuất, phát triển hoặc cung cấp b như sản phẩm của mình"@vi ;
+    fkg:dslName "produces" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Goods .
+
+fkg:regulates a owl:ObjectProperty ;
+    rdfs:label "regulates"@en ;
+    owl:inverseOf fkg:subject_to ;
+    skos:definition "a (cơ quan) quản lý, giám sát, cấp phép cho b; chiều sửa ở D18"@vi ;
+    skos:exactMatch cmns-rga:regulates ;
+    skos:note "nghịch đảo của subject_to theo nghĩa của tên (D91, mức gộp M1, M2); KG lưu có hướng, đồ thị gộp chỉ dựng trong bộ nhớ của tầng ký hiệu"@vi,
+        "range mở (open): ý nghĩa không giới hạn họ nút"@vi ;
+    fkg:dslName "regulates" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Authority .
+
+fkg:status a owl:AnnotationProperty .
+
+fkg:sub_industry_of a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "sub_industry_of"@en ;
+    skos:definition "tiểu ngành a thuộc ngành b (đồng xuất hiện trong bảng)"@vi ;
+    fkg:dslName "sub_industry_of" ;
+    fkg:layer "v1_struct" ;
+    schema:domainIncludes fkg:GICSSubIndustry ;
+    schema:rangeIncludes fkg:GICSSector .
+
+fkg:supplies a owl:ObjectProperty ;
+    rdfs:label "supplies"@en ;
+    skos:definition "a cung cấp hàng hóa, dịch vụ cho b, hoặc b là sản phẩm a cung cấp (D30)"@vi ;
+    skos:relatedMatch fibo-fnd-pas-pas:supplies ;
+    fkg:dslName "supplies" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Company,
+        fkg:Goods .
+
+schema:domainIncludes a owl:AnnotationProperty .
+
+schema:rangeIncludes a owl:AnnotationProperty .
+
+fkg:Exchange a owl:Class ;
+    rdfs:label "Exchange"@en,
+        "sàn niêm yết"@vi ;
+    rdfs:subClassOf fkg:Market ;
+    skos:definition "sàn giao dịch chứng khoán (v1_struct); không gộp với nút market: của v1"@vi ;
+    skos:exactMatch fibo-fbc-fct-mkt:Exchange ;
+    fkg:idPrefix "exchange:" .
+
+fkg:impacted_by a owl:ObjectProperty ;
+    rdfs:label "impacted_by"@en ;
+    skos:definition "a chịu tác động của b (sự kiện, rủi ro, yếu tố); gồm rủi ro giả định (D30)"@vi ;
+    skos:note "domain mở (open): ý nghĩa không giới hạn họ nút"@vi,
+        "range mở (open): ý nghĩa không giới hạn họ nút"@vi ;
+    fkg:dslName "impacted_by" ;
+    fkg:layer "v1" .
+
+fkg:subject_to a owl:ObjectProperty ;
+    rdfs:label "subject_to"@en ;
+    skos:definition "a chịu sự điều chỉnh của b (cơ quan; luật, quy định, thuế không có họ nút riêng)"@vi ;
+    fkg:dslName "subject_to" ;
+    fkg:layer "v1" ;
+    schema:domainIncludes fkg:Company ;
+    schema:rangeIncludes fkg:Authority .
+
+fkg:FreeSector a owl:Class ;
+    rdfs:label "Free-text sector"@en,
+        "ngành tự do"@vi ;
+    rdfs:subClassOf fkg:Classification ;
+    skos:definition "nhãn ngành do LLM trích từ văn bản, không theo chuẩn"@vi ;
+    fkg:idPrefix "sector:" .
+
+fkg:Event a owl:Class ;
+    rdfs:label "Event"@en,
+        "sự kiện"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:broadMatch fibo-fnd-dt-oc:Occurrence ;
+    skos:definition "sự kiện, giao dịch, chương trình, rủi ro có tên"@vi ;
+    fkg:idPrefix "event:" .
+
+fkg:GICSSector a owl:Class ;
+    rdfs:label "GICS Sector"@en,
+        "ngành GICS"@vi ;
+    rdfs:subClassOf fkg:Classification ;
+    skos:broadMatch fibo-sec-sec-cls:GlobalIndustryClassificationStandardsClassifier ;
+    fkg:idPrefix "gics_sector:" .
+
+fkg:GICSSubIndustry a owl:Class ;
+    rdfs:label "GICS Sub-Industry"@en,
+        "tiểu ngành GICS"@vi ;
+    rdfs:subClassOf fkg:Classification ;
+    skos:broadMatch fibo-sec-sec-cls:GlobalIndustryClassificationStandardsClassifier ;
+    fkg:idPrefix "gics_sub_industry:" .
+
+fkg:Place a owl:Class ;
+    rdfs:label "Place"@en,
+        "địa lý"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:closeMatch cmns-loc:GeopoliticalEntity ;
+    skos:definition "quốc gia, bang, thành phố, khu vực"@vi ;
+    fkg:idPrefix "place:" .
+
+fkg:Authority a owl:Class ;
+    rdfs:label "Authority"@en,
+        "cơ quan"@vi ;
+    rdfs:subClassOf fkg:Organization ;
+    skos:closeMatch cmns-rga:RegulatoryAgency ;
+    skos:definition "cơ quan quản lý, cơ quan nhà nước; gồm cả hãng xếp hạng vì FinReflectKG gán ORG_REG"@vi ;
+    fkg:idPrefix "authority:" .
+
+fkg:Classification a owl:Class ;
+    rdfs:label "Classification"@en,
+        "phân ngành"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:closeMatch fibo-fnd-arr-cls:IndustrySectorClassifier .
+
+fkg:Filer a owl:Class ;
+    rdfs:label "Filer"@en,
+        "công ty nộp"@vi ;
+    rdfs:subClassOf fkg:Company ;
+    skos:closeMatch fibo-be-le-cb:PubliclyHeldCompany ;
+    skos:definition "công ty S&P 500 nộp 10-K có trong FinReflectKG; nút mang mã chứng khoán"@vi ;
+    fkg:idPrefix "co:" .
+
+fkg:Market a owl:Class ;
+    rdfs:label "Market"@en,
+        "thị trường"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "nhãn FIN_MARKET của FinReflectKG: trộn sàn, chỉ số và thị trường"@vi ;
+    fkg:idPrefix "market:" .
+
+fkg:Organization a owl:Class ;
+    rdfs:label "Organization"@en,
+        "tổ chức"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "tổ chức có thể hành động (mua, sở hữu, hợp tác, quản lý): công ty hoặc cơ quan"@vi .
+
+fkg:Goods a owl:Class ;
+    rdfs:label "Goods"@en,
+        "hàng hóa, dịch vụ"@vi ;
+    rdfs:subClassOf owl:Thing ;
+    skos:closeMatch fibo-fnd-pas-pas:Product ;
+    skos:definition "sản phẩm, dịch vụ, nguyên liệu, công nghệ, logistics"@vi ;
+    fkg:idPrefix "goods:" .
+
+fkg:Company a owl:Class ;
+    rdfs:label "Company"@en,
+        "công ty"@vi ;
+    rdfs:subClassOf fkg:Organization ;
+    skos:closeMatch cmns-org:LegalEntity ;
+    skos:definition "công ty hoặc thương hiệu có tên, kể cả công ty nộp (Filer); họ company: chỉ gồm các công ty không phải công ty nộp"@vi ;
+    fkg:idPrefix "company:" .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fkg:Organization fkg:Place fkg:Goods fkg:Event fkg:Market fkg:Classification ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fkg:FreeSector fkg:GICSSector fkg:GICSSubIndustry ) .
+

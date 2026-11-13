@@ -1,0 +1,3 @@
+$ robot reason --reasoner hermit --input results\v1_struct\ontology\finreflectkg_sub.ttl
+# exit 0
+

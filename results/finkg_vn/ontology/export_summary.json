@@ -1,0 +1,68 @@
+{
+ "triples": 305,
+ "classes": 11,
+ "object_properties": 10,
+ "relations_by_axiom": {
+  "AsymmetricProperty": [
+   "subsidiary_of"
+  ],
+  "IrreflexiveProperty": [
+   "associate_of",
+   "subsidiary_of"
+  ],
+  "TransitiveProperty": [
+   "controls"
+  ]
+ },
+ "competency_questions": 18,
+ "fibo_mappings": 16,
+ "finkg_mappings": 11,
+ "file": "finkg_vn.ttl",
+ "sha256": "2bc4dbb913c55fc56fe43930a1cc5b1375519365d6f9bd94eea9faf2cea9bb42",
+ "namespace": "https://finhrm-kg.example/ontology/finkg-vn#",
+ "spec": "configs/data/finkg_vn_ontology.yaml",
+ "dl_check": {
+  "ttl_sha256": "2bc4dbb913c55fc56fe43930a1cc5b1375519365d6f9bd94eea9faf2cea9bb42",
+  "robot_version": "1.9.11",
+  "robot_sha256": "53cd275c8e4c0dad1fc2c1c34174876795cd7d6b6926e1444adcbb0cb3c7ab26",
+  "java": "java version \"25\" 2025-09-16 LTS",
+  "profile": {
+   "report": "robot_profile.txt",
+   "violations": 0,
+   "robot_exit": 0
+  },
+  "hermit": {
+   "log": "robot_reason.txt",
+   "robot_exit": 0,
+   "consistent": true
+  },
+  "abox": {
+   "seed": 20261127,
+   "stored": 240,
+   "controls": 30,
+   "in_group": 30,
+   "versions": {
+    "A": {
+     "edges": 300,
+     "individuals": 440,
+     "robot_exit": 0,
+     "consistent": true
+    },
+    "B": {
+     "edges": 300,
+     "individuals": 440,
+     "robot_exit": 0,
+     "consistent": true
+    },
+    "C": {
+     "edges": 302,
+     "individuals": 441,
+     "robot_exit": 1,
+     "consistent": false,
+     "mutual_subsidiary_edges": 2,
+     "explanation": "dl_check/explain_C.md"
+    }
+   }
+  }
+ }
+}

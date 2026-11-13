@@ -1,0 +1,1230 @@
+{"qid": "d77-1p#778", "type": "1p", "nested": [795, [24]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2450", "type": "1p", "nested": [13736, [23]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1062", "type": "1p", "nested": [875, [10]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#372", "type": "1p", "nested": [670, [24]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2528", "type": "1p", "nested": [14181, [23]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#581", "type": "1p", "nested": [734, [30]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1449", "type": "1p", "nested": [991, [8]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#364", "type": "1p", "nested": [668, [16]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1731", "type": "1p", "nested": [1076, [30]], "n_easy": 6, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#2267", "type": "1p", "nested": [12716, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1537", "type": "1p", "nested": [1016, [18]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-1p#346", "type": "1p", "nested": [660, [24]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#613", "type": "1p", "nested": [745, [12]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#509", "type": "1p", "nested": [711, [30]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1511", "type": "1p", "nested": [1007, [24]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#548", "type": "1p", "nested": [725, [8]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#251", "type": "1p", "nested": [636, [22]], "n_easy": 46, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#725", "type": "1p", "nested": [776, [24]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1931", "type": "1p", "nested": [1142, [18]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1978", "type": "1p", "nested": [1155, [12]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1265", "type": "1p", "nested": [936, [24]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1182", "type": "1p", "nested": [914, [8]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1080", "type": "1p", "nested": [879, [25]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2246", "type": "1p", "nested": [12600, [11]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1169", "type": "1p", "nested": [908, [26]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#602", "type": "1p", "nested": [740, [10]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#488", "type": "1p", "nested": [705, [24]], "n_easy": 2, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#755", "type": "1p", "nested": [787, [12]], "n_easy": 13, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1622", "type": "1p", "nested": [1041, [30]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#45", "type": "1p", "nested": [142, [31]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#975", "type": "1p", "nested": [849, [12]], "n_easy": 25, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#749", "type": "1p", "nested": [785, [12]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1803", "type": "1p", "nested": [1099, [32]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#273", "type": "1p", "nested": [641, [12]], "n_easy": 30, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-1p#338", "type": "1p", "nested": [658, [9]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1874", "type": "1p", "nested": [1122, [32]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#320", "type": "1p", "nested": [653, [26]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2288", "type": "1p", "nested": [12852, [9]], "n_easy": 7, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1127", "type": "1p", "nested": [895, [24]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2022", "type": "1p", "nested": [1164, [33]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#326", "type": "1p", "nested": [655, [8]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#191", "type": "1p", "nested": [584, [28]], "n_easy": 31, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#1754", "type": "1p", "nested": [1082, [22]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1867", "type": "1p", "nested": [1119, [29]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1643", "type": "1p", "nested": [1048, [18]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1025", "type": "1p", "nested": [866, [11]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#5", "type": "1p", "nested": [33, [28]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#626", "type": "1p", "nested": [746, [24]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1941", "type": "1p", "nested": [1143, [30]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2160", "type": "1p", "nested": [12173, [23]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1310", "type": "1p", "nested": [951, [16]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1100", "type": "1p", "nested": [887, [8]], "n_easy": 33, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#386", "type": "1p", "nested": [677, [12]], "n_easy": 12, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#103", "type": "1p", "nested": [314, [28]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2405", "type": "1p", "nested": [13460, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#20", "type": "1p", "nested": [74, [28]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1206", "type": "1p", "nested": [919, [6]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#286", "type": "1p", "nested": [643, [29]], "n_easy": 8, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#2243", "type": "1p", "nested": [12580, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#334", "type": "1p", "nested": [657, [12]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2451", "type": "1p", "nested": [13740, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1590", "type": "1p", "nested": [1030, [2]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2096", "type": "1p", "nested": [11878, [9]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#879", "type": "1p", "nested": [822, [2]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#724", "type": "1p", "nested": [776, [20]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1827", "type": "1p", "nested": [1107, [8]], "n_easy": 25, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#306", "type": "1p", "nested": [649, [20]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#728", "type": "1p", "nested": [777, [18]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1980", "type": "1p", "nested": [1155, [29]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2039", "type": "1p", "nested": [1173, [9]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2126", "type": "1p", "nested": [12050, [23]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#547", "type": "1p", "nested": [725, [2]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-1p#936", "type": "1p", "nested": [838, [0]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-1p#13", "type": "1p", "nested": [53, [31]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2224", "type": "1p", "nested": [12517, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#352", "type": "1p", "nested": [663, [26]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1927", "type": "1p", "nested": [1141, [12]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2046", "type": "1p", "nested": [1174, [12]], "n_easy": 24, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#1208", "type": "1p", "nested": [919, [26]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1141", "type": "1p", "nested": [900, [26]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2426", "type": "1p", "nested": [13600, [23]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2440", "type": "1p", "nested": [13667, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#15", "type": "1p", "nested": [56, [31]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#277", "type": "1p", "nested": [642, [2]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#984", "type": "1p", "nested": [851, [22]], "n_easy": 34, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2301", "type": "1p", "nested": [12901, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2397", "type": "1p", "nested": [13442, [13]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-1p#2433", "type": "1p", "nested": [13628, [23]], "n_easy": 12, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-1p#1503", "type": "1p", "nested": [1006, [18]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#279", "type": "1p", "nested": [642, [12]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#223", "type": "1p", "nested": [630, [16]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#886", "type": "1p", "nested": [823, [12]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1122", "type": "1p", "nested": [892, [30]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#910", "type": "1p", "nested": [831, [18]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1045", "type": "1p", "nested": [871, [8]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#100", "type": "1p", "nested": [292, [28]], "n_easy": 37, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-1p#1621", "type": "1p", "nested": [1041, [24]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#712", "type": "1p", "nested": [770, [16]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#2291", "type": "1p", "nested": [12861, [23]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-1p#1043", "type": "1p", "nested": [870, [12]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#467", "type": "2p", "nested": [12888, [23, 10]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#359", "type": "2p", "nested": [11754, [13, 22]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#488", "type": "2p", "nested": [13128, [23, 30]], "n_easy": 43, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#147", "type": "2p", "nested": [763, [32, 26]], "n_easy": 39, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#364", "type": "2p", "nested": [11818, [11, 22]], "n_easy": 30, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#240", "type": "2p", "nested": [960, [10, 24]], "n_easy": 27, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#399", "type": "2p", "nested": [12135, [23, 2]], "n_easy": 36, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#72", "type": "2p", "nested": [512, [28, 29]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#426", "type": "2p", "nested": [12386, [23, 22]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#271", "type": "2p", "nested": [1015, [25, 22]], "n_easy": 26, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#78", "type": "2p", "nested": [562, [9, 26]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#614", "type": "2p", "nested": [14410, [9, 30]], "n_easy": 36, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#447", "type": "2p", "nested": [12621, [23, 16]], "n_easy": 35, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#215", "type": "2p", "nested": [916, [11, 6]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#418", "type": "2p", "nested": [12306, [23, 26]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#204", "type": "2p", "nested": [883, [30, 2]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#276", "type": "2p", "nested": [1022, [2, 33]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-2p#193", "type": "2p", "nested": [860, [22, 22]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#222", "type": "2p", "nested": [938, [6, 26]], "n_easy": 43, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-2p#555", "type": "2p", "nested": [13804, [9, 10]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#301", "type": "2p", "nested": [1070, [25, 26]], "n_easy": 17, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#503", "type": "2p", "nested": [13261, [23, 20]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#179", "type": "2p", "nested": [830, [7, 20]], "n_easy": 4, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#595", "type": "2p", "nested": [14232, [17, 12]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#515", "type": "2p", "nested": [13351, [23, 12]], "n_easy": 16, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#425", "type": "2p", "nested": [12372, [23, 8]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#126", "type": "2p", "nested": [724, [8, 17]], "n_easy": 20, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#477", "type": "2p", "nested": [13015, [23, 10]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#84", "type": "2p", "nested": [601, [31, 32]], "n_easy": 31, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-2p#576", "type": "2p", "nested": [14090, [9, 8]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#95", "type": "2p", "nested": [641, [18, 3]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#99", "type": "2p", "nested": [647, [8, 10]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#324", "type": "2p", "nested": [1105, [26, 27]], "n_easy": 29, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#558", "type": "2p", "nested": [13853, [23, 32]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#535", "type": "2p", "nested": [13558, [23, 10]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#14", "type": "2p", "nested": [103, [31, 0]], "n_easy": 6, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#206", "type": "2p", "nested": [889, [6, 10]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#208", "type": "2p", "nested": [895, [8, 25]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#305", "type": "2p", "nested": [1077, [24, 12]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#360", "type": "2p", "nested": [11784, [9, 24]], "n_easy": 7, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-2p#286", "type": "2p", "nested": [1042, [18, 30]], "n_easy": 25, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#516", "type": "2p", "nested": [13354, [13, 32]], "n_easy": 41, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#129", "type": "2p", "nested": [737, [8, 17]], "n_easy": 30, "n_hard": 16, "tier1_empty": false}
+{"qid": "d77-2p#315", "type": "2p", "nested": [1093, [8, 30]], "n_easy": 42, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#10", "type": "2p", "nested": [74, [28, 33]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#210", "type": "2p", "nested": [903, [19, 16]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#372", "type": "2p", "nested": [11896, [21, 30]], "n_easy": 0, "n_hard": 10, "tier1_empty": true}
+{"qid": "d77-2p#60", "type": "2p", "nested": [432, [28, 26]], "n_easy": 13, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#202", "type": "2p", "nested": [882, [24, 22]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#68", "type": "2p", "nested": [484, [9, 10]], "n_easy": 40, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#404", "type": "2p", "nested": [12167, [23, 20]], "n_easy": 46, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#536", "type": "2p", "nested": [13559, [23, 24]], "n_easy": 38, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#11", "type": "2p", "nested": [78, [31, 8]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#59", "type": "2p", "nested": [421, [31, 2]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#57", "type": "2p", "nested": [409, [23, 32]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#230", "type": "2p", "nested": [947, [7, 24]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#66", "type": "2p", "nested": [477, [11, 26]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#90", "type": "2p", "nested": [634, [8, 7]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#159", "type": "2p", "nested": [792, [8, 25]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#257", "type": "2p", "nested": [997, [6, 8]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#285", "type": "2p", "nested": [1032, [6, 32]], "n_easy": 20, "n_hard": 23, "tier1_empty": false}
+{"qid": "d77-2p#500", "type": "2p", "nested": [13254, [11, 22]], "n_easy": 46, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#557", "type": "2p", "nested": [13841, [23, 6]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#346", "type": "2p", "nested": [1155, [10, 26]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#47", "type": "2p", "nested": [326, [9, 24]], "n_easy": 43, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#31", "type": "2p", "nested": [203, [13, 26]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#565", "type": "2p", "nested": [13978, [23, 10]], "n_easy": 32, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#446", "type": "2p", "nested": [12610, [23, 20]], "n_easy": 6, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#544", "type": "2p", "nested": [13636, [23, 12]], "n_easy": 29, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#347", "type": "2p", "nested": [1157, [25, 30]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#121", "type": "2p", "nested": [713, [31, 21]], "n_easy": 9, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#579", "type": "2p", "nested": [14099, [23, 2]], "n_easy": 14, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-2p#61", "type": "2p", "nested": [434, [31, 32]], "n_easy": 19, "n_hard": 22, "tier1_empty": false}
+{"qid": "d77-2p#311", "type": "2p", "nested": [1086, [17, 26]], "n_easy": 26, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#549", "type": "2p", "nested": [13721, [33, 26]], "n_easy": 27, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#130", "type": "2p", "nested": [737, [8, 23]], "n_easy": 27, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#228", "type": "2p", "nested": [944, [9, 26]], "n_easy": 28, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#243", "type": "2p", "nested": [962, [26, 33]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#548", "type": "2p", "nested": [13715, [9, 24]], "n_easy": 35, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#135", "type": "2p", "nested": [740, [22, 22]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#436", "type": "2p", "nested": [12505, [23, 12]], "n_easy": 27, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#540", "type": "2p", "nested": [13599, [31, 30]], "n_easy": 40, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#143", "type": "2p", "nested": [755, [24, 26]], "n_easy": 12, "n_hard": 13, "tier1_empty": false}
+{"qid": "d77-2p#102", "type": "2p", "nested": [660, [9, 24]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#302", "type": "2p", "nested": [1073, [32, 9]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#462", "type": "2p", "nested": [12817, [23, 29]], "n_easy": 39, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2p#482", "type": "2p", "nested": [13039, [23, 26]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#421", "type": "2p", "nested": [12345, [23, 4]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#30", "type": "2p", "nested": [197, [31, 6]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#278", "type": "2p", "nested": [1023, [10, 24]], "n_easy": 49, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#191", "type": "2p", "nested": [853, [24, 21]], "n_easy": 9, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#602", "type": "2p", "nested": [14289, [9, 6]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2p#348", "type": "2p", "nested": [1160, [24, 9]], "n_easy": 41, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#63", "type": "2p", "nested": [453, [31, 12]], "n_easy": 17, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2p#83", "type": "2p", "nested": [601, [9, 16]], "n_easy": 35, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-2p#528", "type": "2p", "nested": [13487, [23, 16]], "n_easy": 18, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-2p#310", "type": "2p", "nested": [1085, [11, 10]], "n_easy": 27, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2p#92", "type": "2p", "nested": [637, [7, 30]], "n_easy": 11, "n_hard": 11, "tier1_empty": false}
+{"qid": "d77-2p#216", "type": "2p", "nested": [916, [30, 33]], "n_easy": 5, "n_hard": 21, "tier1_empty": false}
+{"qid": "d77-2p#89", "type": "2p", "nested": [632, [10, 10]], "n_easy": 34, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-3p#86", "type": "3p", "nested": [428, [31, 16, 15]], "n_easy": 1, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1011", "type": "3p", "nested": [1099, [26, 27, 2]], "n_easy": 21, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#1067", "type": "3p", "nested": [1117, [24, 33, 2]], "n_easy": 15, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3p#392", "type": "3p", "nested": [779, [32, 1, 26]], "n_easy": 26, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#850", "type": "3p", "nested": [1010, [10, 25, 0]], "n_easy": 11, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#526", "type": "3p", "nested": [848, [18, 3, 16]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1319", "type": "3p", "nested": [13261, [23, 16, 16]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#274", "type": "3p", "nested": [713, [10, 25, 2]], "n_easy": 23, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#827", "type": "3p", "nested": [1002, [24, 23, 6]], "n_easy": 16, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#1124", "type": "3p", "nested": [1142, [32, 17, 12]], "n_easy": 11, "n_hard": 10, "tier1_empty": false}
+{"qid": "d77-3p#1138", "type": "3p", "nested": [1152, [0, 3, 32]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#339", "type": "3p", "nested": [745, [32, 25, 30]], "n_easy": 25, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#920", "type": "3p", "nested": [1045, [24, 11, 29]], "n_easy": 36, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#894", "type": "3p", "nested": [1028, [25, 26, 7]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#844", "type": "3p", "nested": [1008, [8, 31, 6]], "n_easy": 48, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1231", "type": "3p", "nested": [12051, [9, 8, 26]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#537", "type": "3p", "nested": [853, [6, 33, 2]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1257", "type": "3p", "nested": [12460, [23, 19, 22]], "n_easy": 42, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3p#122", "type": "3p", "nested": [631, [0, 7, 8]], "n_easy": 37, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#882", "type": "3p", "nested": [1026, [10, 11, 20]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#405", "type": "3p", "nested": [789, [18, 11, 22]], "n_easy": 0, "n_hard": 33, "tier1_empty": true}
+{"qid": "d77-3p#1206", "type": "3p", "nested": [11744, [9, 11, 12]], "n_easy": 12, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1221", "type": "3p", "nested": [11897, [9, 26, 27]], "n_easy": 39, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#1128", "type": "3p", "nested": [1145, [24, 19, 26]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#561", "type": "3p", "nested": [863, [30, 33, 24]], "n_easy": 17, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#970", "type": "3p", "nested": [1072, [30, 9, 6]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1349", "type": "3p", "nested": [13656, [23, 24, 18]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1357", "type": "3p", "nested": [13736, [23, 26, 11]], "n_easy": 41, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-3p#362", "type": "3p", "nested": [762, [10, 7, 8]], "n_easy": 44, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#226", "type": "3p", "nested": [688, [18, 25, 12]], "n_easy": 28, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#186", "type": "3p", "nested": [666, [6, 31, 12]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#307", "type": "3p", "nested": [728, [30, 13, 32]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1307", "type": "3p", "nested": [13121, [23, 11, 24]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3p#846", "type": "3p", "nested": [1009, [18, 11, 10]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#168", "type": "3p", "nested": [650, [24, 31, 20]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3p#632", "type": "3p", "nested": [901, [16, 9, 2]], "n_easy": 4, "n_hard": 33, "tier1_empty": false}
+{"qid": "d77-3p#1123", "type": "3p", "nested": [1141, [26, 33, 16]], "n_easy": 25, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-3p#1010", "type": "3p", "nested": [1099, [14, 9, 8]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#622", "type": "3p", "nested": [895, [18, 9, 32]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#763", "type": "3p", "nested": [972, [26, 27, 16]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#602", "type": "3p", "nested": [883, [18, 1, 24]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#319", "type": "3p", "nested": [736, [8, 15, 18]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1347", "type": "3p", "nested": [13599, [32, 8, 9]], "n_easy": 2, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3p#766", "type": "3p", "nested": [973, [24, 25, 2]], "n_easy": 27, "n_hard": 13, "tier1_empty": false}
+{"qid": "d77-3p#10", "type": "3p", "nested": [47, [28, 29, 23]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#123", "type": "3p", "nested": [631, [0, 17, 24]], "n_easy": 9, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3p#460", "type": "3p", "nested": [821, [10, 11, 26]], "n_easy": 0, "n_hard": 20, "tier1_empty": false}
+{"qid": "d77-3p#106", "type": "3p", "nested": [584, [31, 26, 29]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#787", "type": "3p", "nested": [981, [10, 31, 6]], "n_easy": 24, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-3p#73", "type": "3p", "nested": [361, [28, 10, 29]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#221", "type": "3p", "nested": [682, [10, 31, 30]], "n_easy": 38, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#275", "type": "3p", "nested": [714, [6, 7, 10]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1287", "type": "3p", "nested": [12876, [23, 25, 24]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#871", "type": "3p", "nested": [1021, [11, 24, 16]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3p#160", "type": "3p", "nested": [644, [8, 9, 4]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#615", "type": "3p", "nested": [892, [10, 25, 8]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#631", "type": "3p", "nested": [900, [26, 33, 32]], "n_easy": 19, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-3p#417", "type": "3p", "nested": [797, [16, 9, 18]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#58", "type": "3p", "nested": [254, [31, 6, 22]], "n_easy": 34, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#579", "type": "3p", "nested": [873, [24, 9, 2]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#57", "type": "3p", "nested": [252, [31, 9, 16]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#60", "type": "3p", "nested": [258, [31, 29, 2]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#130", "type": "3p", "nested": [635, [8, 33, 25]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#291", "type": "3p", "nested": [721, [18, 3, 12]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#878", "type": "3p", "nested": [1024, [10, 23, 12]], "n_easy": 0, "n_hard": 31, "tier1_empty": true}
+{"qid": "d77-3p#1227", "type": "3p", "nested": [11954, [13, 9, 30]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#958", "type": "3p", "nested": [1066, [16, 33, 8]], "n_easy": 41, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#784", "type": "3p", "nested": [979, [25, 10, 11]], "n_easy": 15, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3p#446", "type": "3p", "nested": [814, [16, 27, 24]], "n_easy": 25, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3p#1042", "type": "3p", "nested": [1110, [10, 17, 32]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1204", "type": "3p", "nested": [11714, [13, 10, 25]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#374", "type": "3p", "nested": [771, [2, 19, 26]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#254", "type": "3p", "nested": [701, [18, 7, 30]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1201", "type": "3p", "nested": [1178, [2, 9, 32]], "n_easy": 4, "n_hard": 11, "tier1_empty": false}
+{"qid": "d77-3p#906", "type": "3p", "nested": [1038, [32, 9, 24]], "n_easy": 31, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#665", "type": "3p", "nested": [919, [11, 26, 9]], "n_easy": 7, "n_hard": 23, "tier1_empty": false}
+{"qid": "d77-3p#21", "type": "3p", "nested": [92, [30, 28, 9]], "n_easy": 30, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-3p#483", "type": "3p", "nested": [829, [26, 33, 32]], "n_easy": 41, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3p#1354", "type": "3p", "nested": [13721, [23, 17, 16]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#385", "type": "3p", "nested": [777, [10, 1, 2]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-3p#899", "type": "3p", "nested": [1032, [6, 10, 26]], "n_easy": 8, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-3p#210", "type": "3p", "nested": [676, [16, 33, 8]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1177", "type": "3p", "nested": [1165, [0, 19, 26]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1134", "type": "3p", "nested": [1148, [26, 11, 6]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#317", "type": "3p", "nested": [735, [4, 13, 8]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1", "type": "3p", "nested": [13, [31, 10, 29]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#351", "type": "3p", "nested": [754, [32, 27, 16]], "n_easy": 34, "n_hard": 15, "tier1_empty": false}
+{"qid": "d77-3p#154", "type": "3p", "nested": [643, [6, 7, 0]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1003", "type": "3p", "nested": [1097, [6, 27, 18]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#423", "type": "3p", "nested": [801, [8, 17, 14]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#714", "type": "3p", "nested": [943, [24, 10, 26]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-3p#1265", "type": "3p", "nested": [12538, [23, 6, 8]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#1374", "type": "3p", "nested": [13948, [23, 1, 8]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#820", "type": "3p", "nested": [997, [26, 9, 8]], "n_easy": 42, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#192", "type": "3p", "nested": [668, [8, 25, 6]], "n_easy": 39, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1032", "type": "3p", "nested": [1106, [26, 27, 6]], "n_easy": 45, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-3p#513", "type": "3p", "nested": [842, [12, 17, 6]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3p#134", "type": "3p", "nested": [637, [26, 23, 26]], "n_easy": 21, "n_hard": 12, "tier1_empty": false}
+{"qid": "d77-3p#502", "type": "3p", "nested": [836, [26, 27, 29]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3p#1338", "type": "3p", "nested": [13446, [23, 22, 22]], "n_easy": 26, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#945", "type": "2i", "nested": [[761, [22]], [832, [22]]], "n_easy": 5, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#1840", "type": "2i", "nested": [[905, [16]], [877, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2629", "type": "2i", "nested": [[1036, [12]], [1059, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#570", "type": "2i", "nested": [[698, [2]], [698, [32]]], "n_easy": 1, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#3406", "type": "2i", "nested": [[1154, [22]], [1080, [30]]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#1366", "type": "2i", "nested": [[825, [8]], [1009, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2102", "type": "2i", "nested": [[946, [22]], [811, [22]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3574", "type": "2i", "nested": [[1180, [8]], [625, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#369", "type": "2i", "nested": [[670, [10]], [761, [24]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1256", "type": "2i", "nested": [[810, [22]], [659, [22]]], "n_easy": 12, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#1788", "type": "2i", "nested": [[897, [8]], [1010, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#837", "type": "2i", "nested": [[745, [8]], [812, [26]]], "n_easy": 2, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#955", "type": "2i", "nested": [[762, [32]], [762, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2716", "type": "2i", "nested": [[1046, [24]], [33, [28]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#323", "type": "2i", "nested": [[658, [8]], [839, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2397", "type": "2i", "nested": [[993, [24]], [194, [28]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3254", "type": "2i", "nested": [[1132, [24]], [765, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1856", "type": "2i", "nested": [[908, [30]], [890, [30]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#86", "type": "2i", "nested": [[625, [22]], [1154, [22]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2899", "type": "2i", "nested": [[1077, [22]], [904, [22]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3250", "type": "2i", "nested": [[1132, [8]], [781, [22]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3567", "type": "2i", "nested": [[1179, [8]], [683, [16]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2108", "type": "2i", "nested": [[947, [8]], [625, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#387", "type": "2i", "nested": [[674, [22]], [698, [22]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#604", "type": "2i", "nested": [[703, [8]], [914, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#507", "type": "2i", "nested": [[689, [26]], [705, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3029", "type": "2i", "nested": [[1098, [22]], [918, [22]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#324", "type": "2i", "nested": [[658, [8]], [1091, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3168", "type": "2i", "nested": [[1117, [26]], [934, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1417", "type": "2i", "nested": [[833, [12]], [904, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2863", "type": "2i", "nested": [[1072, [26]], [657, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#841", "type": "2i", "nested": [[745, [10]], [990, [22]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3744", "type": "2i", "nested": [[13937, [33]], [14201, [9]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3194", "type": "2i", "nested": [[1121, [8]], [1121, [26]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3436", "type": "2i", "nested": [[1159, [26]], [695, [22]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#162", "type": "2i", "nested": [[637, [8]], [668, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2139", "type": "2i", "nested": [[950, [12]], [822, [12]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3717", "type": "2i", "nested": [[13692, [23]], [12371, [23]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1976", "type": "2i", "nested": [[927, [8]], [939, [22]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3011", "type": "2i", "nested": [[1095, [12]], [879, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1808", "type": "2i", "nested": [[900, [26]], [932, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2990", "type": "2i", "nested": [[1092, [12]], [1001, [12]]], "n_easy": 5, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#339", "type": "2i", "nested": [[663, [18]], [12293, [23]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#351", "type": "2i", "nested": [[667, [12]], [925, [12]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#679", "type": "2i", "nested": [[719, [8]], [782, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2616", "type": "2i", "nested": [[1034, [8]], [968, [8]]], "n_easy": 2, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#1032", "type": "2i", "nested": [[771, [12]], [1073, [12]]], "n_easy": 1, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#1298", "type": "2i", "nested": [[814, [24]], [135, [33]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1917", "type": "2i", "nested": [[920, [10]], [839, [30]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#712", "type": "2i", "nested": [[725, [30]], [714, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3391", "type": "2i", "nested": [[1152, [8]], [756, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1188", "type": "2i", "nested": [[798, [24]], [1149, [22]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2241", "type": "2i", "nested": [[968, [8]], [1162, [26]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2394", "type": "2i", "nested": [[992, [22]], [1160, [22]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#20", "type": "2i", "nested": [[159, [28]], [861, [6]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2258", "type": "2i", "nested": [[970, [26]], [883, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#300", "type": "2i", "nested": [[654, [26]], [806, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#544", "type": "2i", "nested": [[695, [8]], [1137, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3292", "type": "2i", "nested": [[1139, [22]], [907, [22]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1968", "type": "2i", "nested": [[926, [8]], [1151, [22]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1878", "type": "2i", "nested": [[913, [32]], [880, [8]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#178", "type": "2i", "nested": [[639, [8]], [1115, [26]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#916", "type": "2i", "nested": [[756, [8]], [662, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1096", "type": "2i", "nested": [[781, [12]], [1142, [30]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3472", "type": "2i", "nested": [[1164, [8]], [709, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1836", "type": "2i", "nested": [[904, [26]], [891, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2316", "type": "2i", "nested": [[978, [24]], [978, [10]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2556", "type": "2i", "nested": [[1023, [26]], [825, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2313", "type": "2i", "nested": [[978, [22]], [772, [22]]], "n_easy": 15, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#36", "type": "2i", "nested": [[199, [20]], [924, [20]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#354", "type": "2i", "nested": [[667, [12]], [1157, [12]]], "n_easy": 1, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#254", "type": "2i", "nested": [[647, [22]], [904, [22]]], "n_easy": 22, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#1010", "type": "2i", "nested": [[767, [30]], [681, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1818", "type": "2i", "nested": [[903, [22]], [847, [22]]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2206", "type": "2i", "nested": [[964, [22]], [825, [22]]], "n_easy": 5, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#1202", "type": "2i", "nested": [[800, [8]], [1165, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2966", "type": "2i", "nested": [[1087, [30]], [1087, [8]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#705", "type": "2i", "nested": [[724, [8]], [1081, [8]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#677", "type": "2i", "nested": [[718, [26]], [1080, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3107", "type": "2i", "nested": [[1108, [8]], [1001, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2686", "type": "2i", "nested": [[1043, [22]], [729, [22]]], "n_easy": 23, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#2762", "type": "2i", "nested": [[1055, [6]], [797, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1586", "type": "2i", "nested": [[863, [26]], [785, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#273", "type": "2i", "nested": [[649, [32]], [987, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3721", "type": "2i", "nested": [[13715, [9]], [12937, [23]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1678", "type": "2i", "nested": [[879, [10]], [978, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#3345", "type": "2i", "nested": [[1146, [32]], [637, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#348", "type": "2i", "nested": [[666, [22]], [951, [22]]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1861", "type": "2i", "nested": [[909, [22]], [868, [22]]], "n_easy": 19, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2i#3299", "type": "2i", "nested": [[1141, [12]], [871, [12]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#2905", "type": "2i", "nested": [[1078, [22]], [711, [22]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2i#2502", "type": "2i", "nested": [[1013, [8]], [933, [8]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#813", "type": "2i", "nested": [[740, [24]], [863, [6]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#1102", "type": "2i", "nested": [[781, [22]], [1036, [10]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#601", "type": "2i", "nested": [[702, [12]], [1047, [12]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#1991", "type": "2i", "nested": [[927, [24]], [1025, [24]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2i#3024", "type": "2i", "nested": [[1098, [2]], [1074, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#82", "type": "2i", "nested": [[584, [33]], [942, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#2960", "type": "2i", "nested": [[1087, [8]], [1163, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2i#31", "type": "2i", "nested": [[190, [31]], [697, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#507", "type": "3i", "nested": [[698, [16]], [1015, [32]], [698, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#354", "type": "3i", "nested": [[675, [26]], [1096, [26]], [921, [22]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#810", "type": "3i", "nested": [[751, [22]], [884, [22]], [754, [22]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3326", "type": "3i", "nested": [[11867, [21]], [12600, [23]], [12014, [23]]], "n_easy": 22, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3i#1959", "type": "3i", "nested": [[950, [4]], [1048, [32]], [666, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#29", "type": "3i", "nested": [[171, [28]], [645, [18]], [969, [6]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#3473", "type": "3i", "nested": [[13937, [23]], [12231, [23]], [12297, [23]]], "n_easy": 5, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#513", "type": "3i", "nested": [[698, [30]], [941, [30]], [1058, [30]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2103", "type": "3i", "nested": [[976, [8]], [927, [8]], [745, [30]]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-3i#13", "type": "3i", "nested": [[130, [9]], [1105, [33]], [130, [33]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#268", "type": "3i", "nested": [[656, [22]], [1046, [22]], [668, [22]]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#231", "type": "3i", "nested": [[649, [22]], [874, [22]], [1135, [22]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1906", "type": "3i", "nested": [[942, [24]], [584, [33]], [942, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#571", "type": "3i", "nested": [[711, [22]], [1034, [22]], [1109, [22]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#943", "type": "3i", "nested": [[770, [8]], [888, [8]], [1104, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#2401", "type": "3i", "nested": [[1028, [22]], [1154, [22]], [951, [22]]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#3066", "type": "3i", "nested": [[1143, [22]], [784, [22]], [950, [22]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2920", "type": "3i", "nested": [[1114, [12]], [904, [12]], [1020, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#897", "type": "3i", "nested": [[764, [22]], [1101, [22]], [750, [22]]], "n_easy": 5, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#2222", "type": "3i", "nested": [[992, [22]], [928, [22]], [790, [22]]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#3205", "type": "3i", "nested": [[1160, [22]], [1161, [22]], [738, [22]]], "n_easy": 2, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#1100", "type": "3i", "nested": [[797, [22]], [997, [22]], [684, [22]]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#115", "type": "3i", "nested": [[633, [8]], [971, [8]], [848, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#3446", "type": "3i", "nested": [[13442, [23]], [13863, [23]], [12533, [23]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2340", "type": "3i", "nested": [[1016, [8]], [892, [8]], [785, [8]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#489", "type": "3i", "nested": [[698, [0]], [655, [18]], [698, [18]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1510", "type": "3i", "nested": [[870, [10]], [839, [30]], [920, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1803", "type": "3i", "nested": [[924, [22]], [809, [22]], [1141, [22]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#650", "type": "3i", "nested": [[726, [22]], [1135, [22]], [1083, [12]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1568", "type": "3i", "nested": [[878, [6]], [678, [6]], [934, [6]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1083", "type": "3i", "nested": [[794, [2]], [1042, [8]], [635, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1606", "type": "3i", "nested": [[885, [12]], [882, [12]], [652, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1239", "type": "3i", "nested": [[818, [24]], [1063, [10]], [1052, [30]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#959", "type": "3i", "nested": [[772, [24]], [734, [24]], [651, [24]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#210", "type": "3i", "nested": [[645, [22]], [1105, [22]], [1064, [22]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3428", "type": "3i", "nested": [[13238, [23]], [12120, [23]], [13863, [23]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3223", "type": "3i", "nested": [[1164, [22]], [680, [22]], [944, [22]]], "n_easy": 29, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3i#557", "type": "3i", "nested": [[709, [26]], [958, [32]], [709, [32]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3218", "type": "3i", "nested": [[1164, [8]], [653, [8]], [869, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#862", "type": "3i", "nested": [[761, [18]], [761, [6]], [809, [6]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#243", "type": "3i", "nested": [[651, [22]], [646, [22]], [1020, [22]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#550", "type": "3i", "nested": [[708, [12]], [919, [12]], [765, [14]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#979", "type": "3i", "nested": [[777, [22]], [765, [22]], [736, [22]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3154", "type": "3i", "nested": [[1157, [8]], [753, [30]], [861, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1924", "type": "3i", "nested": [[946, [8]], [771, [26]], [709, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1177", "type": "3i", "nested": [[810, [22]], [876, [22]], [1124, [22]]], "n_easy": 9, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3i#934", "type": "3i", "nested": [[768, [30]], [1016, [30]], [754, [30]]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-3i#3268", "type": "3i", "nested": [[1171, [22]], [1160, [16]], [1160, [22]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2285", "type": "3i", "nested": [[1006, [0]], [1129, [0]], [1129, [18]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#721", "type": "3i", "nested": [[737, [12]], [1022, [12]], [816, [12]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3476", "type": "3i", "nested": [[13938, [16]], [942, [8]], [1000, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1169", "type": "3i", "nested": [[810, [8]], [996, [8]], [866, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#689", "type": "3i", "nested": [[731, [12]], [915, [12]], [772, [12]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1313", "type": "3i", "nested": [[831, [22]], [900, [22]], [1134, [22]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1376", "type": "3i", "nested": [[843, [14]], [1133, [2]], [664, [12]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1875", "type": "3i", "nested": [[936, [22]], [953, [22]], [751, [22]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#458", "type": "3i", "nested": [[694, [6]], [795, [24]], [1124, [6]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#100", "type": "3i", "nested": [[630, [30]], [1046, [30]], [866, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#523", "type": "3i", "nested": [[701, [12]], [649, [12]], [718, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#136", "type": "3i", "nested": [[635, [32]], [1078, [26]], [911, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#3146", "type": "3i", "nested": [[1156, [22]], [1117, [22]], [650, [22]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1806", "type": "3i", "nested": [[924, [26]], [927, [8]], [808, [26]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1502", "type": "3i", "nested": [[869, [8]], [663, [22]], [869, [22]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#1925", "type": "3i", "nested": [[946, [8]], [1120, [2]], [929, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1884", "type": "3i", "nested": [[939, [22]], [668, [22]], [810, [22]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#3449", "type": "3i", "nested": [[13454, [23]], [12843, [23]], [12600, [23]]], "n_easy": 20, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-3i#2306", "type": "3i", "nested": [[1009, [26]], [842, [6]], [1009, [6]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1920", "type": "3i", "nested": [[945, [22]], [729, [22]], [650, [22]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1336", "type": "3i", "nested": [[833, [30]], [1012, [29]], [1138, [29]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#444", "type": "3i", "nested": [[690, [22]], [942, [32]], [684, [22]]], "n_easy": 6, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3i#247", "type": "3i", "nested": [[652, [22]], [1024, [10]], [949, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1702", "type": "3i", "nested": [[903, [8]], [1123, [10]], [903, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#3075", "type": "3i", "nested": [[1145, [8]], [968, [8]], [831, [8]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#874", "type": "3i", "nested": [[762, [22]], [657, [22]], [786, [22]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2625", "type": "3i", "nested": [[1061, [14]], [712, [8]], [1042, [12]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#615", "type": "3i", "nested": [[721, [8]], [1041, [8]], [721, [32]]], "n_easy": 4, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#139", "type": "3i", "nested": [[636, [8]], [975, [12]], [1090, [12]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1140", "type": "3i", "nested": [[805, [6]], [786, [6]], [770, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#3097", "type": "3i", "nested": [[1148, [16]], [1105, [16]], [1158, [16]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#186", "type": "3i", "nested": [[641, [32]], [1097, [8]], [691, [24]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1301", "type": "3i", "nested": [[829, [22]], [1063, [22]], [885, [22]]], "n_easy": 5, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#649", "type": "3i", "nested": [[726, [22]], [1024, [22]], [1045, [30]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2836", "type": "3i", "nested": [[1101, [12]], [906, [12]], [885, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1903", "type": "3i", "nested": [[942, [22]], [905, [22]], [915, [22]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1647", "type": "3i", "nested": [[893, [8]], [636, [8]], [918, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1193", "type": "3i", "nested": [[811, [22]], [923, [22]], [674, [22]]], "n_easy": 5, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3i#300", "type": "3i", "nested": [[666, [8]], [1044, [8]], [641, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#952", "type": "3i", "nested": [[771, [8]], [771, [32]], [915, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#1139", "type": "3i", "nested": [[805, [0]], [974, [9]], [805, [32]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#91", "type": "3i", "nested": [[630, [6]], [884, [24]], [954, [6]]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-3i#202", "type": "3i", "nested": [[643, [22]], [1036, [22]], [652, [22]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1929", "type": "3i", "nested": [[946, [22]], [975, [22]], [963, [22]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#327", "type": "3i", "nested": [[672, [12]], [1061, [12]], [836, [12]]], "n_easy": 2, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3i#1043", "type": "3i", "nested": [[786, [32]], [786, [26]], [805, [26]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1462", "type": "3i", "nested": [[860, [26]], [817, [26]], [650, [26]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#748", "type": "3i", "nested": [[740, [30]], [863, [6]], [740, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3i#914", "type": "3i", "nested": [[765, [26]], [948, [26]], [1171, [26]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#922", "type": "3i", "nested": [[766, [22]], [953, [22]], [1160, [22]]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#1030", "type": "3i", "nested": [[784, [22]], [968, [22]], [1149, [22]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3i#2745", "type": "3i", "nested": [[1083, [23]], [1083, [32]], [948, [24]]], "n_easy": 4, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#36", "type": "ip", "nested": [[[689, [30]], [681, [24]]], [28]], "n_easy": 0, "n_hard": 12, "tier1_empty": true}
+{"qid": "d77-ip#187", "type": "ip", "nested": [[[13938, [9]], [12868, [23]]], [0]], "n_easy": 19, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#27", "type": "ip", "nested": [[[564, [31]], [234, [9]]], [8]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#158", "type": "ip", "nested": [[[13267, [23]], [383, [31]]], [8]], "n_easy": 28, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#119", "type": "ip", "nested": [[[12428, [23]], [364, [31]]], [22]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#169", "type": "ip", "nested": [[[13446, [23]], [1100, [25]]], [8]], "n_easy": 44, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-ip#53", "type": "ip", "nested": [[[820, [16]], [739, [26]]], [17]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#45", "type": "ip", "nested": [[[768, [6]], [734, [24]]], [9]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#162", "type": "ip", "nested": [[[13300, [31]], [13905, [23]]], [12]], "n_easy": 23, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#72", "type": "ip", "nested": [[[983, [8]], [779, [26]]], [9]], "n_easy": 0, "n_hard": 9, "tier1_empty": true}
+{"qid": "d77-ip#16", "type": "ip", "nested": [[[343, [9]], [12407, [11]]], [30]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#65", "type": "ip", "nested": [[[947, [24]], [681, [30]]], [28]], "n_easy": 0, "n_hard": 12, "tier1_empty": true}
+{"qid": "d77-ip#0", "type": "ip", "nested": [[[85, [9]], [1016, [7]]], [26]], "n_easy": 35, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#61", "type": "ip", "nested": [[[904, [32]], [1153, [32]]], [27]], "n_easy": 0, "n_hard": 6, "tier1_empty": true}
+{"qid": "d77-ip#196", "type": "ip", "nested": [[[14217, [23]], [12663, [23]]], [6]], "n_easy": 36, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-ip#9", "type": "ip", "nested": [[[190, [31]], [14405, [15]]], [8]], "n_easy": 17, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#75", "type": "ip", "nested": [[[1001, [25]], [633, [7]]], [12]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#70", "type": "ip", "nested": [[[979, [17]], [90, [31]]], [8]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#194", "type": "ip", "nested": [[[14112, [33]], [1007, [7]]], [8]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#39", "type": "ip", "nested": [[[713, [30]], [967, [29]]], [28]], "n_easy": 30, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#150", "type": "ip", "nested": [[[13116, [23]], [150, [28]]], [12]], "n_easy": 36, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#24", "type": "ip", "nested": [[[493, [11]], [347, [28]]], [8]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#202", "type": "ip", "nested": [[[14287, [17]], [12905, [23]]], [8]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#26", "type": "ip", "nested": [[[541, [11]], [176, [31]]], [12]], "n_easy": 37, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#112", "type": "ip", "nested": [[[12295, [23]], [12869, [23]]], [16]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#113", "type": "ip", "nested": [[[12371, [9]], [12734, [23]]], [8]], "n_easy": 31, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-ip#85", "type": "ip", "nested": [[[1077, [10]], [13442, [9]]], [8]], "n_easy": 43, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-ip#122", "type": "ip", "nested": [[[12483, [31]], [13937, [23]]], [14]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#181", "type": "ip", "nested": [[[13840, [23]], [14131, [15]]], [10]], "n_easy": 32, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#34", "type": "ip", "nested": [[[675, [22]], [635, [22]]], [26]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-ip#96", "type": "ip", "nested": [[[11721, [9]], [12600, [23]]], [26]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#11", "type": "ip", "nested": [[[202, [28]], [12809, [23]]], [24]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#151", "type": "ip", "nested": [[[13161, [23]], [13247, [23]]], [30]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#180", "type": "ip", "nested": [[[13827, [23]], [11966, [9]]], [22]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#183", "type": "ip", "nested": [[[13937, [23]], [478, [31]]], [10]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#176", "type": "ip", "nested": [[[13733, [23]], [12121, [23]]], [8]], "n_easy": 0, "n_hard": 25, "tier1_empty": true}
+{"qid": "d77-ip#170", "type": "ip", "nested": [[[13454, [23]], [13454, [9]]], [16]], "n_easy": 36, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#8", "type": "ip", "nested": [[[173, [9]], [13488, [23]]], [2]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#123", "type": "ip", "nested": [[[12541, [23]], [12855, [31]]], [24]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#118", "type": "ip", "nested": [[[12426, [23]], [12609, [23]]], [29]], "n_easy": 14, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-ip#174", "type": "ip", "nested": [[[13628, [23]], [477, [31]]], [18]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#129", "type": "ip", "nested": [[[12629, [23]], [847, [7]]], [8]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#116", "type": "ip", "nested": [[[12405, [23]], [632, [24]]], [12]], "n_easy": 34, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#134", "type": "ip", "nested": [[[12674, [23]], [12165, [23]]], [22]], "n_easy": 31, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#182", "type": "ip", "nested": [[[13909, [23]], [12460, [23]]], [32]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#54", "type": "ip", "nested": [[[822, [8]], [1159, [30]]], [2]], "n_easy": 4, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-ip#40", "type": "ip", "nested": [[[726, [6]], [173, [9]]], [26]], "n_easy": 0, "n_hard": 32, "tier1_empty": true}
+{"qid": "d77-ip#157", "type": "ip", "nested": [[[13254, [23]], [13068, [23]]], [6]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#131", "type": "ip", "nested": [[[12659, [23]], [13022, [23]]], [16]], "n_easy": 33, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#63", "type": "ip", "nested": [[[927, [30]], [727, [30]]], [28]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#30", "type": "ip", "nested": [[[600, [9]], [13455, [23]]], [30]], "n_easy": 32, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#4", "type": "ip", "nested": [[[156, [28]], [12852, [9]]], [26]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#154", "type": "ip", "nested": [[[13205, [23]], [13118, [23]]], [26]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#179", "type": "ip", "nested": [[[13826, [23]], [14085, [23]]], [8]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#25", "type": "ip", "nested": [[[521, [31]], [478, [28]]], [8]], "n_easy": 41, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#84", "type": "ip", "nested": [[[1071, [7]], [12096, [9]]], [32]], "n_easy": 17, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#46", "type": "ip", "nested": [[[770, [8]], [13133, [23]]], [16]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#69", "type": "ip", "nested": [[[976, [10]], [1143, [8]]], [25]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#191", "type": "ip", "nested": [[[14057, [23]], [436, [31]]], [16]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#111", "type": "ip", "nested": [[[12293, [23]], [340, [31]]], [8]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#20", "type": "ip", "nested": [[[436, [31]], [14002, [9]]], [8]], "n_easy": 0, "n_hard": 40, "tier1_empty": true}
+{"qid": "d77-ip#177", "type": "ip", "nested": [[[13780, [23]], [213, [9]]], [22]], "n_easy": 25, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#102", "type": "ip", "nested": [[[12027, [23]], [14167, [23]]], [26]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#60", "type": "ip", "nested": [[[902, [6]], [14353, [27]]], [22]], "n_easy": 45, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#107", "type": "ip", "nested": [[[12181, [23]], [12293, [23]]], [6]], "n_easy": 0, "n_hard": 23, "tier1_empty": true}
+{"qid": "d77-ip#197", "type": "ip", "nested": [[[14221, [23]], [276, [21]]], [26]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#156", "type": "ip", "nested": [[[13242, [23]], [354, [31]]], [12]], "n_easy": 21, "n_hard": 12, "tier1_empty": false}
+{"qid": "d77-ip#106", "type": "ip", "nested": [[[12165, [13]], [13618, [23]]], [8]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#136", "type": "ip", "nested": [[[12704, [11]], [13676, [17]]], [8]], "n_easy": 33, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#101", "type": "ip", "nested": [[[11937, [31]], [621, [25]]], [10]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#173", "type": "ip", "nested": [[[13590, [23]], [13170, [23]]], [16]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#28", "type": "ip", "nested": [[[571, [31]], [12499, [23]]], [22]], "n_easy": 29, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#91", "type": "ip", "nested": [[[1141, [25]], [29, [31]]], [26]], "n_easy": 36, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#201", "type": "ip", "nested": [[[14282, [23]], [1157, [7]]], [12]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#206", "type": "ip", "nested": [[[14467, [23]], [420, [31]]], [24]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#147", "type": "ip", "nested": [[[13040, [23]], [13708, [23]]], [10]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#87", "type": "ip", "nested": [[[1098, [6]], [12437, [23]]], [32]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#185", "type": "ip", "nested": [[[13938, [9]], [1106, [8]]], [8]], "n_easy": 24, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-ip#80", "type": "ip", "nested": [[[1045, [24]], [1055, [24]]], [32]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-ip#67", "type": "ip", "nested": [[[972, [11]], [12456, [23]]], [32]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#92", "type": "ip", "nested": [[[1149, [10]], [13246, [23]]], [8]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#58", "type": "ip", "nested": [[[871, [30]], [205, [31]]], [30]], "n_easy": 38, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#52", "type": "ip", "nested": [[[803, [14]], [631, [30]]], [28]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#3", "type": "ip", "nested": [[[150, [25]], [348, [9]]], [22]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#165", "type": "ip", "nested": [[[13397, [23]], [168, [31]]], [26]], "n_easy": 0, "n_hard": 19, "tier1_empty": true}
+{"qid": "d77-ip#172", "type": "ip", "nested": [[[13561, [23]], [12362, [23]]], [24]], "n_easy": 28, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#86", "type": "ip", "nested": [[[1081, [30]], [943, [29]]], [9]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#5", "type": "ip", "nested": [[[158, [31]], [838, [8]]], [6]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#115", "type": "ip", "nested": [[[12403, [23]], [13085, [17]]], [26]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#127", "type": "ip", "nested": [[[12598, [9]], [12728, [17]]], [18]], "n_easy": 0, "n_hard": 3, "tier1_empty": true}
+{"qid": "d77-ip#43", "type": "ip", "nested": [[[753, [11]], [13024, [23]]], [2]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#49", "type": "ip", "nested": [[[796, [25]], [12494, [23]]], [10]], "n_easy": 0, "n_hard": 3, "tier1_empty": true}
+{"qid": "d77-ip#104", "type": "ip", "nested": [[[12094, [23]], [1103, [8]]], [22]], "n_easy": 38, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#89", "type": "ip", "nested": [[[1110, [32]], [12845, [23]]], [12]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-ip#37", "type": "ip", "nested": [[[692, [12]], [1058, [6]]], [32]], "n_easy": 7, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#195", "type": "ip", "nested": [[[14185, [17]], [13840, [23]]], [8]], "n_easy": 24, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-ip#94", "type": "ip", "nested": [[[1169, [26]], [969, [8]]], [27]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#79", "type": "ip", "nested": [[[1039, [24]], [12293, [23]]], [6]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-ip#32", "type": "ip", "nested": [[[638, [26]], [1042, [6]]], [27]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-ip#10", "type": "ip", "nested": [[[198, [28]], [213, [31]]], [8]], "n_easy": 38, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#62", "type": "pi", "nested": [[168, [31, 30]], [1002, [29]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1097", "type": "pi", "nested": [[13261, [23, 16]], [657, [16]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#751", "type": "pi", "nested": [[12418, [23, 8]], [1068, [32]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1053", "type": "pi", "nested": [[13160, [23, 22]], [860, [22]]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1384", "type": "pi", "nested": [[14053, [23, 16]], [1160, [16]]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#678", "type": "pi", "nested": [[12251, [23, 22]], [698, [8]]], "n_easy": 2, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#4", "type": "pi", "nested": [[33, [9, 22]], [668, [22]]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#121", "type": "pi", "nested": [[325, [28, 33]], [887, [24]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#1137", "type": "pi", "nested": [[13352, [23, 24]], [643, [24]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#146", "type": "pi", "nested": [[388, [33, 26]], [934, [26]]], "n_easy": 27, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1405", "type": "pi", "nested": [[14170, [9, 24]], [1105, [24]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#567", "type": "pi", "nested": [[11895, [21, 22]], [798, [22]]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#925", "type": "pi", "nested": [[12865, [23, 12]], [1038, [12]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#942", "type": "pi", "nested": [[12877, [23, 12]], [627, [12]]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1122", "type": "pi", "nested": [[13300, [23, 29]], [1008, [8]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#283", "type": "pi", "nested": [[690, [8, 27]], [12858, [23]]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#967", "type": "pi", "nested": [[12912, [23, 8]], [892, [12]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#120", "type": "pi", "nested": [[325, [25, 16]], [803, [22]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#170", "type": "pi", "nested": [[428, [28, 8]], [709, [8]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#798", "type": "pi", "nested": [[12575, [23, 10]], [822, [10]]], "n_easy": 31, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#909", "type": "pi", "nested": [[12845, [23, 24]], [968, [24]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1294", "type": "pi", "nested": [[13868, [23, 8]], [843, [32]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#354", "type": "pi", "nested": [[822, [22, 29]], [822, [29]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#600", "type": "pi", "nested": [[12051, [23, 8]], [646, [8]]], "n_easy": 20, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#155", "type": "pi", "nested": [[410, [31, 10]], [721, [10]]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#95", "type": "pi", "nested": [[235, [31, 8]], [632, [30]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#996", "type": "pi", "nested": [[13046, [25, 32]], [1083, [32]]], "n_easy": 16, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pi#217", "type": "pi", "nested": [[539, [25, 10]], [1081, [24]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#342", "type": "pi", "nested": [[807, [22, 23]], [13714, [23]]], "n_easy": 43, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pi#941", "type": "pi", "nested": [[12877, [23, 10]], [1029, [10]]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#365", "type": "pi", "nested": [[846, [8, 8]], [1053, [8]]], "n_easy": 24, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#180", "type": "pi", "nested": [[444, [25, 12]], [1149, [12]]], "n_easy": 8, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#12", "type": "pi", "nested": [[74, [28, 24]], [913, [30]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#265", "type": "pi", "nested": [[641, [31, 28]], [981, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#535", "type": "pi", "nested": [[11867, [21, 8]], [659, [8]]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#343", "type": "pi", "nested": [[808, [22, 23]], [1048, [10]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#359", "type": "pi", "nested": [[830, [7, 22]], [633, [22]]], "n_easy": 16, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-pi#215", "type": "pi", "nested": [[521, [9, 8]], [721, [30]]], "n_easy": 6, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-pi#222", "type": "pi", "nested": [[560, [25, 8]], [655, [8]]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#558", "type": "pi", "nested": [[11879, [23, 8]], [943, [26]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1049", "type": "pi", "nested": [[13147, [23, 4]], [961, [8]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1100", "type": "pi", "nested": [[13263, [23, 22]], [990, [22]]], "n_easy": 45, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1050", "type": "pi", "nested": [[13147, [23, 12]], [1095, [12]]], "n_easy": 17, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pi#1380", "type": "pi", "nested": [[14018, [23, 30]], [924, [30]]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#956", "type": "pi", "nested": [[12896, [23, 26]], [1013, [26]]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1309", "type": "pi", "nested": [[13936, [23, 22]], [1142, [22]]], "n_easy": 10, "n_hard": 19, "tier1_empty": false}
+{"qid": "d77-pi#100", "type": "pi", "nested": [[251, [31, 32]], [709, [26]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1428", "type": "pi", "nested": [[14291, [23, 26]], [625, [26]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#377", "type": "pi", "nested": [[879, [33, 0]], [913, [0]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#1389", "type": "pi", "nested": [[14055, [23, 26]], [678, [22]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#99", "type": "pi", "nested": [[251, [31, 12]], [85, [2]]], "n_easy": 0, "n_hard": 2, "tier1_empty": true}
+{"qid": "d77-pi#1068", "type": "pi", "nested": [[13213, [23, 24]], [810, [24]]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#863", "type": "pi", "nested": [[12704, [23, 14]], [763, [12]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1028", "type": "pi", "nested": [[13115, [23, 8]], [1131, [8]]], "n_easy": 16, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-pi#847", "type": "pi", "nested": [[12676, [23, 22]], [1133, [22]]], "n_easy": 34, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#655", "type": "pi", "nested": [[12132, [23, 8]], [1087, [32]]], "n_easy": 1, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-pi#1024", "type": "pi", "nested": [[13115, [23, 8]], [681, [8]]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#345", "type": "pi", "nested": [[810, [8, 27]], [1081, [24]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#294", "type": "pi", "nested": [[708, [8, 8]], [949, [8]]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1162", "type": "pi", "nested": [[13442, [23, 4]], [1044, [8]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#88", "type": "pi", "nested": [[224, [31, 22]], [1039, [22]]], "n_easy": 26, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-pi#41", "type": "pi", "nested": [[150, [28, 10]], [641, [10]]], "n_easy": 40, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#794", "type": "pi", "nested": [[12564, [23, 24]], [707, [24]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#1301", "type": "pi", "nested": [[13903, [23, 8]], [948, [26]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#104", "type": "pi", "nested": [[292, [28, 8]], [784, [8]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#38", "type": "pi", "nested": [[150, [9, 12]], [875, [12]]], "n_easy": 5, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#161", "type": "pi", "nested": [[417, [31, 16]], [1173, [16]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#908", "type": "pi", "nested": [[12845, [23, 22]], [962, [10]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#325", "type": "pi", "nested": [[764, [10, 1]], [430, [31]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#1232", "type": "pi", "nested": [[13688, [23, 22]], [1088, [22]]], "n_easy": 40, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#126", "type": "pi", "nested": [[349, [9, 8]], [1040, [22]]], "n_easy": 13, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#894", "type": "pi", "nested": [[12835, [23, 22]], [937, [22]]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1152", "type": "pi", "nested": [[13424, [23, 6]], [1119, [6]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#30", "type": "pi", "nested": [[137, [31, 8]], [849, [8]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#608", "type": "pi", "nested": [[12051, [23, 32]], [744, [8]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#232", "type": "pi", "nested": [[584, [9, 8]], [729, [24]]], "n_easy": 16, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#938", "type": "pi", "nested": [[12877, [23, 6]], [877, [6]]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#685", "type": "pi", "nested": [[12283, [23, 24]], [979, [6]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1422", "type": "pi", "nested": [[14257, [9, 12]], [632, [30]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#70", "type": "pi", "nested": [[188, [28, 24]], [1137, [24]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#709", "type": "pi", "nested": [[12293, [23, 24]], [883, [24]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#10", "type": "pi", "nested": [[73, [31, 12]], [870, [12]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1160", "type": "pi", "nested": [[13437, [23, 26]], [1039, [26]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#508", "type": "pi", "nested": [[1143, [25, 24]], [1087, [24]]], "n_easy": 42, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#385", "type": "pi", "nested": [[895, [25, 22]], [978, [22]]], "n_easy": 12, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pi#447", "type": "pi", "nested": [[1025, [8, 27]], [641, [10]]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1144", "type": "pi", "nested": [[13381, [23, 12]], [1074, [12]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#237", "type": "pi", "nested": [[584, [11, 26]], [85, [28]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#153", "type": "pi", "nested": [[408, [31, 8]], [742, [8]]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1465", "type": "pi", "nested": [[14483, [23, 22]], [876, [22]]], "n_easy": 11, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#443", "type": "pi", "nested": [[1015, [8, 9]], [13238, [23]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#946", "type": "pi", "nested": [[12877, [23, 22]], [990, [22]]], "n_easy": 45, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#106", "type": "pi", "nested": [[292, [28, 26]], [698, [2]]], "n_easy": 5, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pi#300", "type": "pi", "nested": [[723, [11, 8]], [1040, [10]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pi#935", "type": "pi", "nested": [[12868, [23, 26]], [990, [8]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#534", "type": "pi", "nested": [[11867, [21, 8]], [635, [8]]], "n_easy": 22, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pi#315", "type": "pi", "nested": [[739, [24, 30]], [1091, [30]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#1202", "type": "pi", "nested": [[13586, [23, 22]], [848, [22]]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pi#1214", "type": "pi", "nested": [[13629, [23, 8]], [915, [8]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pi#407", "type": "pi", "nested": [[924, [8, 23]], [12700, [23]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1359", "type": "2u", "nested": [[1008, [8]], [784, [8]], [-1]], "n_easy": 46, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1873", "type": "2u", "nested": [[1165, [12]], [892, [12]], [-1]], "n_easy": 41, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1340", "type": "2u", "nested": [[1003, [24]], [789, [24]], [-1]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1288", "type": "2u", "nested": [[982, [24]], [879, [24]], [-1]], "n_easy": 14, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1467", "type": "2u", "nested": [[1041, [10]], [1041, [24]], [-1]], "n_easy": 33, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#851", "type": "2u", "nested": [[861, [16]], [879, [6]], [-1]], "n_easy": 38, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1823", "type": "2u", "nested": [[1152, [26]], [728, [26]], [-1]], "n_easy": 38, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#472", "type": "2u", "nested": [[739, [30]], [1034, [10]], [-1]], "n_easy": 32, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#172", "type": "2u", "nested": [[653, [29]], [838, [30]], [-1]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1536", "type": "2u", "nested": [[1068, [12]], [1162, [8]], [-1]], "n_easy": 44, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1728", "type": "2u", "nested": [[1129, [30]], [1132, [30]], [-1]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1188", "type": "2u", "nested": [[955, [8]], [994, [26]], [-1]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#958", "type": "2u", "nested": [[887, [24]], [887, [32]], [-1]], "n_easy": 17, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#578", "type": "2u", "nested": [[770, [16]], [736, [2]], [-1]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1219", "type": "2u", "nested": [[961, [26]], [1098, [26]], [-1]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1238", "type": "2u", "nested": [[969, [6]], [729, [24]], [-1]], "n_easy": 36, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#274", "type": "2u", "nested": [[686, [6]], [966, [8]], [-1]], "n_easy": 24, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1896", "type": "2u", "nested": [[1173, [26]], [1173, [30]], [-1]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1423", "type": "2u", "nested": [[1027, [16]], [893, [8]], [-1]], "n_easy": 36, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#308", "type": "2u", "nested": [[695, [26]], [1077, [8]], [-1]], "n_easy": 30, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1379", "type": "2u", "nested": [[1013, [12]], [1087, [26]], [-1]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#714", "type": "2u", "nested": [[818, [2]], [1023, [2]], [-1]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1941", "type": "2u", "nested": [[12850, [23]], [636, [18]], [-1]], "n_easy": 40, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1582", "type": "2u", "nested": [[1083, [16]], [1083, [24]], [-1]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#502", "type": "2u", "nested": [[748, [26]], [836, [22]], [-1]], "n_easy": 29, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#992", "type": "2u", "nested": [[897, [24]], [669, [12]], [-1]], "n_easy": 45, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#900", "type": "2u", "nested": [[871, [30]], [924, [29]], [-1]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#118", "type": "2u", "nested": [[641, [30]], [641, [32]], [-1]], "n_easy": 48, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#263", "type": "2u", "nested": [[682, [8]], [1107, [8]], [-1]], "n_easy": 38, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#350", "type": "2u", "nested": [[708, [10]], [708, [22]], [-1]], "n_easy": 33, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#9", "type": "2u", "nested": [[85, [2]], [763, [12]], [-1]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1091", "type": "2u", "nested": [[924, [24]], [924, [16]], [-1]], "n_easy": 43, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1189", "type": "2u", "nested": [[955, [8]], [1120, [6]], [-1]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#398", "type": "2u", "nested": [[727, [30]], [929, [30]], [-1]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#468", "type": "2u", "nested": [[739, [26]], [1162, [26]], [-1]], "n_easy": 44, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1892", "type": "2u", "nested": [[1171, [24]], [1062, [24]], [-1]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1232", "type": "2u", "nested": [[966, [22]], [818, [0]], [-1]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#242", "type": "2u", "nested": [[676, [26]], [970, [26]], [-1]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#721", "type": "2u", "nested": [[820, [24]], [871, [24]], [-1]], "n_easy": 29, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1618", "type": "2u", "nested": [[1096, [8]], [1034, [22]], [-1]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1786", "type": "2u", "nested": [[1141, [10]], [963, [0]], [-1]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#451", "type": "2u", "nested": [[735, [8]], [919, [16]], [-1]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1677", "type": "2u", "nested": [[1113, [24]], [120, [21]], [-1]], "n_easy": 21, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1740", "type": "2u", "nested": [[1132, [6]], [971, [6]], [-1]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1746", "type": "2u", "nested": [[1132, [24]], [1132, [10]], [-1]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#339", "type": "2u", "nested": [[703, [22]], [895, [22]], [-1]], "n_easy": 42, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1331", "type": "2u", "nested": [[1000, [12]], [1021, [12]], [-1]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#189", "type": "2u", "nested": [[657, [8]], [1072, [8]], [-1]], "n_easy": 44, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2u#776", "type": "2u", "nested": [[838, [26]], [961, [8]], [-1]], "n_easy": 43, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1151", "type": "2u", "nested": [[944, [8]], [1120, [8]], [-1]], "n_easy": 45, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1334", "type": "2u", "nested": [[1000, [26]], [1070, [26]], [-1]], "n_easy": 31, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1825", "type": "2u", "nested": [[1152, [26]], [1152, [8]], [-1]], "n_easy": 34, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1888", "type": "2u", "nested": [[1170, [30]], [1170, [8]], [-1]], "n_easy": 41, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1832", "type": "2u", "nested": [[1155, [6]], [949, [32]], [-1]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1361", "type": "2u", "nested": [[1009, [10]], [1009, [24]], [-1]], "n_easy": 47, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#434", "type": "2u", "nested": [[733, [6]], [1108, [24]], [-1]], "n_easy": 28, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1143", "type": "2u", "nested": [[943, [10]], [943, [8]], [-1]], "n_easy": 40, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2u#1772", "type": "2u", "nested": [[1137, [24]], [681, [30]], [-1]], "n_easy": 17, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2u#521", "type": "2u", "nested": [[754, [6]], [846, [6]], [-1]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#458", "type": "2u", "nested": [[736, [12]], [990, [12]], [-1]], "n_easy": 39, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#592", "type": "2u", "nested": [[775, [26]], [1114, [26]], [-1]], "n_easy": 31, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#530", "type": "2u", "nested": [[757, [12]], [712, [12]], [-1]], "n_easy": 35, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-2u#924", "type": "2u", "nested": [[875, [32]], [875, [8]], [-1]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1721", "type": "2u", "nested": [[1128, [10]], [1070, [32]], [-1]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1767", "type": "2u", "nested": [[1137, [10]], [913, [30]], [-1]], "n_easy": 32, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#525", "type": "2u", "nested": [[756, [26]], [816, [8]], [-1]], "n_easy": 22, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#771", "type": "2u", "nested": [[838, [8]], [761, [8]], [-1]], "n_easy": 37, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#563", "type": "2u", "nested": [[767, [12]], [755, [12]], [-1]], "n_easy": 32, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1964", "type": "2u", "nested": [[14345, [9]], [14467, [9]], [-1]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1932", "type": "2u", "nested": [[12537, [23]], [13442, [23]], [-1]], "n_easy": 23, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1661", "type": "2u", "nested": [[1108, [8]], [1108, [10]], [-1]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1271", "type": "2u", "nested": [[977, [12]], [668, [12]], [-1]], "n_easy": 28, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1611", "type": "2u", "nested": [[1093, [6]], [1101, [10]], [-1]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#168", "type": "2u", "nested": [[652, [12]], [833, [12]], [-1]], "n_easy": 49, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#544", "type": "2u", "nested": [[763, [26]], [803, [8]], [-1]], "n_easy": 31, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2u#1841", "type": "2u", "nested": [[1156, [26]], [1100, [8]], [-1]], "n_easy": 36, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#839", "type": "2u", "nested": [[858, [16]], [858, [8]], [-1]], "n_easy": 45, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1835", "type": "2u", "nested": [[1155, [12]], [1177, [12]], [-1]], "n_easy": 34, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#121", "type": "2u", "nested": [[642, [10]], [33, [31]], [-1]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#678", "type": "2u", "nested": [[808, [2]], [1002, [30]], [-1]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1887", "type": "2u", "nested": [[1170, [26]], [1006, [26]], [-1]], "n_easy": 38, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1904", "type": "2u", "nested": [[1176, [26]], [1106, [32]], [-1]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#520", "type": "2u", "nested": [[753, [26]], [753, [8]], [-1]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#870", "type": "2u", "nested": [[865, [32]], [627, [8]], [-1]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#625", "type": "2u", "nested": [[787, [8]], [787, [24]], [-1]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#90", "type": "2u", "nested": [[636, [16]], [1002, [24]], [-1]], "n_easy": 27, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1910", "type": "2u", "nested": [[1178, [8]], [703, [8]], [-1]], "n_easy": 35, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1456", "type": "2u", "nested": [[1038, [16]], [909, [16]], [-1]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#338", "type": "2u", "nested": [[703, [8]], [1178, [8]], [-1]], "n_easy": 35, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#91", "type": "2u", "nested": [[636, [24]], [764, [16]], [-1]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#829", "type": "2u", "nested": [[854, [8]], [854, [10]], [-1]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#1483", "type": "2u", "nested": [[1046, [16]], [1046, [8]], [-1]], "n_easy": 31, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1412", "type": "2u", "nested": [[1025, [2]], [640, [2]], [-1]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#1606", "type": "2u", "nested": [[1092, [6]], [766, [24]], [-1]], "n_easy": 26, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#285", "type": "2u", "nested": [[689, [24]], [1046, [8]], [-1]], "n_easy": 32, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1706", "type": "2u", "nested": [[1121, [16]], [742, [8]], [-1]], "n_easy": 34, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2u#908", "type": "2u", "nested": [[873, [12]], [823, [12]], [-1]], "n_easy": 19, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#25", "type": "2u", "nested": [[260, [14]], [639, [16]], [-1]], "n_easy": 17, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2u#933", "type": "2u", "nested": [[878, [6]], [850, [32]], [-1]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2u#1660", "type": "2u", "nested": [[1108, [8]], [849, [26]], [-1]], "n_easy": 37, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-up#41", "type": "up", "nested": [[[1082, [26]], [746, [26]], [-1]], [29]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#54", "type": "up", "nested": [[[12899, [23]], [892, [10]], [-1]], [22]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#4", "type": "up", "nested": [[[561, [25]], [12167, [9]], [-1]], [16]], "n_easy": 47, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-up#3", "type": "up", "nested": [[[279, [31]], [562, [31]], [-1]], [2]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#50", "type": "up", "nested": [[[12165, [13]], [13618, [23]], [-1]], [32]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#37", "type": "up", "nested": [[[1052, [30]], [1131, [22]], [-1]], [30]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#18", "type": "up", "nested": [[[773, [16]], [879, [32]], [-1]], [9]], "n_easy": 34, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#59", "type": "up", "nested": [[[13451, [3]], [591, [9]], [-1]], [10]], "n_easy": 17, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#65", "type": "up", "nested": [[[14246, [23]], [14496, [9]], [-1]], [30]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#63", "type": "up", "nested": [[[13823, [23]], [13313, [23]], [-1]], [29]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#13", "type": "up", "nested": [[[692, [12]], [670, [10]], [-1]], [10]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#62", "type": "up", "nested": [[[13668, [23]], [13292, [23]], [-1]], [26]], "n_easy": 35, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-up#47", "type": "up", "nested": [[[1153, [24]], [1105, [10]], [-1]], [26]], "n_easy": 42, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#29", "type": "up", "nested": [[[968, [22]], [1139, [22]], [-1]], [11]], "n_easy": 36, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#0", "type": "up", "nested": [[[74, [28]], [179, [31]], [-1]], [20]], "n_easy": 28, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-up#53", "type": "up", "nested": [[[12872, [23]], [14476, [15]], [-1]], [26]], "n_easy": 46, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-up#22", "type": "up", "nested": [[[821, [16]], [821, [6]], [-1]], [8]], "n_easy": 35, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-up#14", "type": "up", "nested": [[[707, [22]], [1027, [22]], [-1]], [22]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#43", "type": "up", "nested": [[[1124, [12]], [915, [12]], [-1]], [4]], "n_easy": 17, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#20", "type": "up", "nested": [[[794, [30]], [729, [24]], [-1]], [2]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#51", "type": "up", "nested": [[[12227, [23]], [997, [6]], [-1]], [24]], "n_easy": 28, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#52", "type": "up", "nested": [[[12507, [11]], [13195, [23]], [-1]], [24]], "n_easy": 36, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#19", "type": "up", "nested": [[[779, [8]], [779, [10]], [-1]], [26]], "n_easy": 37, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#21", "type": "up", "nested": [[[802, [10]], [802, [24]], [-1]], [26]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#12", "type": "up", "nested": [[[677, [10]], [677, [8]], [-1]], [8]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-up#49", "type": "up", "nested": [[[11750, [23]], [11786, [23]], [-1]], [12]], "n_easy": 24, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-up#48", "type": "up", "nested": [[[1157, [10]], [1157, [26]], [-1]], [11]], "n_easy": 1, "n_hard": 13, "tier1_empty": false}
+{"qid": "d77-up#16", "type": "up", "nested": [[[762, [22]], [777, [22]], [-1]], [15]], "n_easy": 17, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-up#64", "type": "up", "nested": [[[14201, [9]], [13705, [23]], [-1]], [6]], "n_easy": 24, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-up#2", "type": "up", "nested": [[[271, [25]], [1002, [0]], [-1]], [24]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2349", "type": "2in", "nested": [[1020, [8]], [1124, [8, -2]]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1989", "type": "2in", "nested": [[959, [8]], [798, [26, -2]]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2590", "type": "2in", "nested": [[1062, [8]], [1151, [8, -2]]], "n_easy": 29, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#836", "type": "2in", "nested": [[746, [22]], [744, [22, -2]]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2246", "type": "2in", "nested": [[1006, [32]], [939, [32, -2]]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2936", "type": "2in", "nested": [[1120, [8]], [756, [32, -2]]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2011", "type": "2in", "nested": [[964, [22]], [843, [22, -2]]], "n_easy": 30, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#371", "type": "2in", "nested": [[669, [8]], [736, [8, -2]]], "n_easy": 41, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2140", "type": "2in", "nested": [[985, [22]], [1049, [22, -2]]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#3085", "type": "2in", "nested": [[1145, [22]], [775, [22, -2]]], "n_easy": 36, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#888", "type": "2in", "nested": [[756, [8]], [784, [8, -2]]], "n_easy": 44, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#1191", "type": "2in", "nested": [[817, [26]], [1154, [32, -2]]], "n_easy": 12, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#565", "type": "2in", "nested": [[698, [26]], [1038, [26, -2]]], "n_easy": 27, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#2271", "type": "2in", "nested": [[1009, [26]], [1021, [12, -2]]], "n_easy": 47, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#3312", "type": "2in", "nested": [[12364, [23]], [13754, [23, -2]]], "n_easy": 44, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#896", "type": "2in", "nested": [[756, [32]], [658, [26, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1381", "type": "2in", "nested": [[849, [22]], [937, [22, -2]]], "n_easy": 18, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#1279", "type": "2in", "nested": [[831, [22]], [976, [22, -2]]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1208", "type": "2in", "nested": [[818, [30]], [975, [30, -2]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2055", "type": "2in", "nested": [[972, [8]], [1038, [32, -2]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#202", "type": "2in", "nested": [[643, [20]], [924, [20, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#624", "type": "2in", "nested": [[712, [8]], [933, [8, -2]]], "n_easy": 46, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1844", "type": "2in", "nested": [[932, [26]], [173, [28, -2]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2309", "type": "2in", "nested": [[1013, [26]], [737, [8, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2077", "type": "2in", "nested": [[976, [24]], [745, [24, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#753", "type": "2in", "nested": [[733, [26]], [779, [8, -2]]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1488", "type": "2in", "nested": [[872, [8]], [1011, [24, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1077", "type": "2in", "nested": [[794, [2]], [630, [2, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#705", "type": "2in", "nested": [[728, [26]], [763, [32, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1738", "type": "2in", "nested": [[915, [8]], [837, [8, -2]]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#1020", "type": "2in", "nested": [[777, [8]], [803, [32, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#638", "type": "2in", "nested": [[713, [22]], [890, [22, -2]]], "n_easy": 38, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#503", "type": "2in", "nested": [[692, [8]], [1042, [8, -2]]], "n_easy": 33, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#355", "type": "2in", "nested": [[667, [26]], [1078, [26, -2]]], "n_easy": 28, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2877", "type": "2in", "nested": [[1110, [24]], [748, [0, -2]]], "n_easy": 32, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#786", "type": "2in", "nested": [[739, [22]], [1131, [8, -2]]], "n_easy": 35, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2340", "type": "2in", "nested": [[1019, [26]], [770, [8, -2]]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#179", "type": "2in", "nested": [[641, [12]], [818, [12, -2]]], "n_easy": 21, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#1695", "type": "2in", "nested": [[904, [8]], [649, [26, -2]]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#3152", "type": "2in", "nested": [[1152, [26]], [1100, [26, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#3149", "type": "2in", "nested": [[1152, [26]], [733, [26, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#45", "type": "2in", "nested": [[625, [22]], [1046, [22, -2]]], "n_easy": 24, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2431", "type": "2in", "nested": [[1031, [22]], [1155, [22, -2]]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2608", "type": "2in", "nested": [[1065, [8]], [929, [16, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#3034", "type": "2in", "nested": [[1137, [26]], [763, [26, -2]]], "n_easy": 13, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#2395", "type": "2in", "nested": [[1028, [8]], [669, [22, -2]]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#373", "type": "2in", "nested": [[669, [8]], [911, [8, -2]]], "n_easy": 39, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2242", "type": "2in", "nested": [[1006, [26]], [765, [32, -2]]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#477", "type": "2in", "nested": [[688, [22]], [784, [22, -2]]], "n_easy": 39, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#2049", "type": "2in", "nested": [[971, [32]], [1073, [8, -2]]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2846", "type": "2in", "nested": [[1107, [8]], [644, [8, -2]]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#821", "type": "2in", "nested": [[745, [18]], [873, [2, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#314", "type": "2in", "nested": [[657, [8]], [1072, [8, -2]]], "n_easy": 19, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1334", "type": "2in", "nested": [[839, [30]], [725, [26, -2]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#927", "type": "2in", "nested": [[762, [24]], [770, [10, -2]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#3335", "type": "2in", "nested": [[13263, [23]], [12096, [23, -2]]], "n_easy": 35, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2656", "type": "2in", "nested": [[1076, [24]], [636, [8, -2]]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1444", "type": "2in", "nested": [[863, [8]], [748, [8, -2]]], "n_easy": 24, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#623", "type": "2in", "nested": [[712, [8]], [813, [8, -2]]], "n_easy": 45, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#1063", "type": "2in", "nested": [[786, [26]], [1019, [26, -2]]], "n_easy": 43, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#634", "type": "2in", "nested": [[712, [26]], [649, [26, -2]]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#60", "type": "2in", "nested": [[628, [26]], [173, [28, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1505", "type": "2in", "nested": [[874, [22]], [697, [8, -2]]], "n_easy": 41, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#120", "type": "2in", "nested": [[634, [22]], [1099, [22, -2]]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2329", "type": "2in", "nested": [[1017, [8]], [787, [8, -2]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1521", "type": "2in", "nested": [[876, [8]], [657, [8, -2]]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#909", "type": "2in", "nested": [[760, [8]], [820, [8, -2]]], "n_easy": 39, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#1768", "type": "2in", "nested": [[919, [26]], [12600, [8, -2]]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#539", "type": "2in", "nested": [[696, [8]], [872, [26, -2]]], "n_easy": 30, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#3012", "type": "2in", "nested": [[1134, [8]], [1150, [8, -2]]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#524", "type": "2in", "nested": [[695, [8]], [903, [8, -2]]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#551", "type": "2in", "nested": [[697, [10]], [742, [24, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#616", "type": "2in", "nested": [[710, [26]], [938, [26, -2]]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#639", "type": "2in", "nested": [[713, [22]], [1112, [22, -2]]], "n_easy": 45, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1079", "type": "2in", "nested": [[794, [8]], [670, [24, -2]]], "n_easy": 48, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1636", "type": "2in", "nested": [[890, [30]], [699, [30, -2]]], "n_easy": 16, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2233", "type": "2in", "nested": [[1005, [30]], [916, [30, -2]]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1946", "type": "2in", "nested": [[948, [22]], [824, [26, -2]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1587", "type": "2in", "nested": [[884, [12]], [1050, [12, -2]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#178", "type": "2in", "nested": [[641, [12]], [764, [12, -2]]], "n_easy": 25, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#886", "type": "2in", "nested": [[756, [8]], [742, [8, -2]]], "n_easy": 44, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-2in#1541", "type": "2in", "nested": [[878, [26]], [853, [16, -2]]], "n_easy": 42, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1820", "type": "2in", "nested": [[927, [12]], [672, [12, -2]]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1166", "type": "2in", "nested": [[810, [24]], [939, [32, -2]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#1997", "type": "2in", "nested": [[960, [16]], [1024, [16, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2547", "type": "2in", "nested": [[1057, [16]], [1036, [10, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1124", "type": "2in", "nested": [[801, [8]], [1025, [8, -2]]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#3049", "type": "2in", "nested": [[1141, [8]], [809, [8, -2]]], "n_easy": 23, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#2183", "type": "2in", "nested": [[993, [29]], [993, [30, -2]]], "n_easy": 10, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-2in#1572", "type": "2in", "nested": [[883, [12]], [925, [12, -2]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1708", "type": "2in", "nested": [[908, [16]], [689, [26, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#895", "type": "2in", "nested": [[756, [26]], [1013, [8, -2]]], "n_easy": 10, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#2827", "type": "2in", "nested": [[1103, [26]], [891, [26, -2]]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1760", "type": "2in", "nested": [[919, [6]], [971, [6, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#306", "type": "2in", "nested": [[655, [26]], [698, [26, -2]]], "n_easy": 35, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#2413", "type": "2in", "nested": [[1028, [26]], [1028, [10, -2]]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1898", "type": "2in", "nested": [[942, [22]], [904, [22, -2]]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-2in#1446", "type": "2in", "nested": [[863, [8]], [952, [26, -2]]], "n_easy": 29, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-2in#12", "type": "2in", "nested": [[159, [28]], [978, [2, -2]]], "n_easy": 27, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-2in#128", "type": "2in", "nested": [[635, [22]], [806, [26, -2]]], "n_easy": 40, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#2551", "type": "3in", "nested": [[1037, [8]], [1018, [8]], [648, [8, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#1969", "type": "3in", "nested": [[930, [12]], [950, [12]], [1028, [12, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1648", "type": "3in", "nested": [[877, [22]], [810, [22]], [1036, [22, -2]]], "n_easy": 3, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#1782", "type": "3in", "nested": [[904, [22]], [683, [22]], [764, [22, -2]]], "n_easy": 19, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3in#2608", "type": "3in", "nested": [[1045, [8]], [798, [8]], [721, [24, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2584", "type": "3in", "nested": [[1041, [8]], [820, [8]], [1149, [8, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3486", "type": "3in", "nested": [[1178, [22]], [967, [22]], [1055, [22, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2532", "type": "3in", "nested": [[1034, [8]], [949, [8]], [1093, [8, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#3667", "type": "3in", "nested": [[13863, [23]], [13301, [23]], [1048, [10, -2]]], "n_easy": 18, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#588", "type": "3in", "nested": [[708, [22]], [708, [8]], [922, [8, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#2496", "type": "3in", "nested": [[1026, [8]], [1159, [8]], [943, [8, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1970", "type": "3in", "nested": [[932, [10]], [932, [26]], [173, [28, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3159", "type": "3in", "nested": [[1134, [22]], [807, [22]], [1121, [22, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2215", "type": "3in", "nested": [[975, [8]], [942, [32]], [1110, [25, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#1799", "type": "3in", "nested": [[904, [22]], [1038, [22]], [641, [22, -2]]], "n_easy": 32, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-3in#1534", "type": "3in", "nested": [[852, [8]], [1037, [8]], [977, [8, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1896", "type": "3in", "nested": [[922, [8]], [1041, [26]], [733, [16, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#1951", "type": "3in", "nested": [[928, [22]], [777, [22]], [1041, [22, -2]]], "n_easy": 25, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#2732", "type": "3in", "nested": [[1058, [8]], [1028, [8]], [1150, [8, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#61", "type": "3in", "nested": [[630, [12]], [1057, [8]], [718, [12, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2951", "type": "3in", "nested": [[1095, [8]], [975, [8]], [1174, [16, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#314", "type": "3in", "nested": [[664, [12]], [785, [12]], [688, [12, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#2689", "type": "3in", "nested": [[1055, [22]], [1158, [22]], [1162, [22, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#246", "type": "3in", "nested": [[650, [22]], [1156, [22]], [681, [22, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#674", "type": "3in", "nested": [[724, [8]], [975, [8]], [805, [8, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1563", "type": "3in", "nested": [[861, [8]], [861, [32]], [963, [12, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1669", "type": "3in", "nested": [[884, [12]], [692, [12]], [761, [12, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1495", "type": "3in", "nested": [[846, [22]], [713, [22]], [1118, [22, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#664", "type": "3in", "nested": [[721, [26]], [1162, [26]], [893, [26, -2]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#1706", "type": "3in", "nested": [[892, [8]], [892, [12]], [666, [8, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2390", "type": "3in", "nested": [[1002, [22]], [1119, [22]], [1009, [30, -2]]], "n_easy": 5, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#801", "type": "3in", "nested": [[749, [22]], [1062, [22]], [1017, [10, -2]]], "n_easy": 4, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#1870", "type": "3in", "nested": [[919, [26]], [929, [26]], [919, [32, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2984", "type": "3in", "nested": [[1102, [22]], [811, [22]], [674, [22, -2]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#2387", "type": "3in", "nested": [[1002, [12]], [906, [12]], [1019, [12, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1487", "type": "3in", "nested": [[846, [8]], [1007, [6]], [653, [6, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3372", "type": "3in", "nested": [[1160, [22]], [950, [22]], [1148, [22, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#613", "type": "3in", "nested": [[711, [22]], [1123, [22]], [856, [22, -2]]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2004", "type": "3in", "nested": [[936, [22]], [1140, [22]], [1160, [22, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3384", "type": "3in", "nested": [[1160, [22]], [1140, [22]], [777, [22, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#110", "type": "3in", "nested": [[636, [22]], [799, [8]], [676, [8, -2]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#156", "type": "3in", "nested": [[641, [8]], [639, [8]], [872, [26, -2]]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#2916", "type": "3in", "nested": [[1087, [12]], [639, [12]], [1052, [12, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2554", "type": "3in", "nested": [[1037, [22]], [982, [22]], [1118, [22, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1592", "type": "3in", "nested": [[869, [22]], [869, [8]], [824, [8, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1898", "type": "3in", "nested": [[922, [12]], [831, [12]], [925, [12, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#2470", "type": "3in", "nested": [[1020, [8]], [846, [8]], [755, [26, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2521", "type": "3in", "nested": [[1030, [2]], [1030, [26]], [978, [26, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2131", "type": "3in", "nested": [[960, [22]], [764, [22]], [1028, [22, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3290", "type": "3in", "nested": [[1151, [22]], [632, [22]], [12609, [13, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#972", "type": "3in", "nested": [[777, [22]], [843, [22]], [1036, [22, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1226", "type": "3in", "nested": [[810, [22]], [1062, [22]], [991, [22, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#3110", "type": "3in", "nested": [[1123, [22]], [810, [22]], [946, [22, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3099", "type": "3in", "nested": [[1122, [12]], [884, [12]], [724, [12, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1040", "type": "3in", "nested": [[784, [22]], [1047, [22]], [947, [22, -2]]], "n_easy": 19, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#2982", "type": "3in", "nested": [[1102, [22]], [667, [22]], [848, [22, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#2593", "type": "3in", "nested": [[1042, [22]], [747, [22]], [991, [22, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#875", "type": "3in", "nested": [[764, [22]], [779, [22]], [966, [22, -2]]], "n_easy": 7, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-3in#2572", "type": "3in", "nested": [[1039, [22]], [1061, [22]], [764, [22, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1749", "type": "3in", "nested": [[899, [22]], [714, [22]], [994, [22, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3244", "type": "3in", "nested": [[1145, [26]], [968, [8]], [965, [26, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2251", "type": "3in", "nested": [[978, [8]], [698, [8]], [846, [8, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2826", "type": "3in", "nested": [[1077, [22]], [1174, [22]], [695, [22, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#109", "type": "3in", "nested": [[636, [22]], [690, [22]], [636, [32, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#138", "type": "3in", "nested": [[639, [24]], [639, [8]], [927, [32, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3276", "type": "3in", "nested": [[1149, [22]], [1031, [22]], [953, [22, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#375", "type": "3in", "nested": [[675, [22]], [988, [22]], [667, [12, -2]]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#814", "type": "3in", "nested": [[751, [22]], [1061, [22]], [689, [22, -2]]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3087", "type": "3in", "nested": [[1119, [22]], [902, [22]], [870, [22, -2]]], "n_easy": 1, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#247", "type": "3in", "nested": [[650, [22]], [1156, [22]], [1124, [22, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3164", "type": "3in", "nested": [[1134, [22]], [900, [22]], [762, [22, -2]]], "n_easy": 20, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#3498", "type": "3in", "nested": [[1180, [22]], [997, [22]], [1063, [22, -2]]], "n_easy": 4, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#1690", "type": "3in", "nested": [[888, [12]], [904, [12]], [897, [12, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2844", "type": "3in", "nested": [[1081, [26]], [1041, [8]], [924, [16, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1235", "type": "3in", "nested": [[811, [22]], [674, [22]], [706, [22, -2]]], "n_easy": 41, "n_hard": 6, "tier1_empty": false}
+{"qid": "d77-3in#2396", "type": "3in", "nested": [[1003, [26]], [695, [22]], [1154, [22, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1923", "type": "3in", "nested": [[924, [30]], [1052, [30]], [799, [29, -2]]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1214", "type": "3in", "nested": [[810, [22]], [666, [22]], [1124, [22, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2222", "type": "3in", "nested": [[975, [22]], [904, [22]], [975, [8, -2]]], "n_easy": 31, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#1599", "type": "3in", "nested": [[870, [22]], [1057, [22]], [832, [22, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#3002", "type": "3in", "nested": [[1104, [22]], [1111, [22]], [1058, [8, -2]]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#461", "type": "3in", "nested": [[686, [22]], [1108, [22]], [678, [30, -2]]], "n_easy": 44, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#95", "type": "3in", "nested": [[634, [8]], [1124, [8]], [986, [8, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1902", "type": "3in", "nested": [[923, [22]], [729, [22]], [1002, [22, -2]]], "n_easy": 11, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#2450", "type": "3in", "nested": [[1015, [22]], [1171, [22]], [1143, [22, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-3in#1429", "type": "3in", "nested": [[833, [22]], [736, [22]], [777, [22, -2]]], "n_easy": 14, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#3117", "type": "3in", "nested": [[1124, [8]], [634, [8]], [648, [8, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#930", "type": "3in", "nested": [[770, [8]], [950, [8]], [666, [26, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1867", "type": "3in", "nested": [[919, [12]], [727, [12]], [1093, [12, -2]]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#784", "type": "3in", "nested": [[746, [12]], [912, [12]], [1109, [12, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#888", "type": "3in", "nested": [[765, [8]], [963, [8]], [1010, [8, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#847", "type": "3in", "nested": [[761, [22]], [781, [22]], [1009, [22, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#7", "type": "3in", "nested": [[171, [31]], [447, [31]], [682, [10, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2090", "type": "3in", "nested": [[950, [8]], [1048, [32]], [764, [26, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2636", "type": "3in", "nested": [[1047, [22]], [953, [22]], [777, [22, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#968", "type": "3in", "nested": [[777, [22]], [784, [22]], [1160, [22, -2]]], "n_easy": 13, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-3in#1466", "type": "3in", "nested": [[843, [22]], [757, [22]], [730, [22, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#2465", "type": "3in", "nested": [[1019, [22]], [745, [22]], [1013, [22, -2]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-3in#1208", "type": "3in", "nested": [[808, [26]], [764, [26]], [1174, [26, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-3in#102", "type": "3in", "nested": [[636, [8]], [691, [8]], [691, [26, -2]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#205", "type": "inp", "nested": [[[1129, [22]], [1129, [26, -2]]], [33]], "n_easy": 7, "n_hard": 19, "tier1_empty": false}
+{"qid": "d77-inp#314", "type": "inp", "nested": [[[13461, [23]], [12633, [23, -2]]], [32]], "n_easy": 39, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#61", "type": "inp", "nested": [[[655, [22]], [977, [22, -2]]], [11]], "n_easy": 20, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#337", "type": "inp", "nested": [[[13899, [23]], [12868, [23, -2]]], [32]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#17", "type": "inp", "nested": [[[272, [31]], [12769, [23, -2]]], [8]], "n_easy": 28, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-inp#40", "type": "inp", "nested": [[[562, [9]], [13254, [23, -2]]], [22]], "n_easy": 24, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#48", "type": "inp", "nested": [[[629, [33]], [1155, [8, -2]]], [32]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#160", "type": "inp", "nested": [[[981, [6]], [693, [6, -2]]], [7]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#288", "type": "inp", "nested": [[[12973, [23]], [12494, [23, -2]]], [16]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#182", "type": "inp", "nested": [[[1076, [32]], [1076, [10, -2]]], [22]], "n_easy": 0, "n_hard": 19, "tier1_empty": true}
+{"qid": "d77-inp#42", "type": "inp", "nested": [[[594, [31]], [14250, [23, -2]]], [12]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#291", "type": "inp", "nested": [[[13032, [23]], [12704, [23, -2]]], [30]], "n_easy": 19, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#115", "type": "inp", "nested": [[[843, [8]], [1171, [8, -2]]], [9]], "n_easy": 12, "n_hard": 13, "tier1_empty": false}
+{"qid": "d77-inp#117", "type": "inp", "nested": [[[849, [24]], [13058, [23, -2]]], [32]], "n_easy": 17, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#7", "type": "inp", "nested": [[[185, [9]], [14291, [23, -2]]], [10]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#130", "type": "inp", "nested": [[[893, [4]], [1027, [16, -2]]], [27]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#107", "type": "inp", "nested": [[[825, [8]], [796, [7, -2]]], [24]], "n_easy": 22, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#2", "type": "inp", "nested": [[[137, [28]], [33, [31, -2]]], [10]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#64", "type": "inp", "nested": [[[658, [7]], [12845, [23, -2]]], [26]], "n_easy": 30, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#137", "type": "inp", "nested": [[[923, [24]], [1057, [24, -2]]], [25]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#327", "type": "inp", "nested": [[[13695, [23]], [13584, [23, -2]]], [26]], "n_easy": 32, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#30", "type": "inp", "nested": [[[423, [31]], [13938, [9, -2]]], [26]], "n_easy": 13, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#19", "type": "inp", "nested": [[[282, [9]], [12625, [23, -2]]], [10]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#77", "type": "inp", "nested": [[[698, [29]], [1155, [30, -2]]], [28]], "n_easy": 37, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#150", "type": "inp", "nested": [[[957, [26]], [710, [8, -2]]], [27]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#120", "type": "inp", "nested": [[[863, [22]], [725, [30, -2]]], [31]], "n_easy": 44, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#129", "type": "inp", "nested": [[[892, [10]], [12691, [23, -2]]], [22]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#276", "type": "inp", "nested": [[[12835, [23]], [13938, [23, -2]]], [26]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#72", "type": "inp", "nested": [[[679, [12]], [697, [12, -2]]], [4]], "n_easy": 7, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#316", "type": "inp", "nested": [[[13504, [9]], [190, [31, -2]]], [12]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#324", "type": "inp", "nested": [[[13657, [23]], [12072, [23, -2]]], [10]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#322", "type": "inp", "nested": [[[13623, [23]], [12031, [23, -2]]], [30]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#227", "type": "inp", "nested": [[[11937, [17]], [12836, [9, -2]]], [18]], "n_easy": 4, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-inp#261", "type": "inp", "nested": [[[12662, [23]], [12033, [23, -2]]], [12]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#309", "type": "inp", "nested": [[[13384, [23]], [14312, [23, -2]]], [6]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#52", "type": "inp", "nested": [[[632, [10]], [373, [28, -2]]], [29]], "n_easy": 26, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-inp#49", "type": "inp", "nested": [[[630, [6]], [825, [6, -2]]], [22]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#146", "type": "inp", "nested": [[[947, [24]], [689, [30, -2]]], [28]], "n_easy": 7, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#238", "type": "inp", "nested": [[[12157, [23]], [14013, [23, -2]]], [12]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#37", "type": "inp", "nested": [[[549, [33]], [13725, [33, -2]]], [26]], "n_easy": 41, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#350", "type": "inp", "nested": [[[14327, [9]], [13346, [23, -2]]], [2]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#60", "type": "inp", "nested": [[[655, [18]], [655, [26, -2]]], [6]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#13", "type": "inp", "nested": [[[224, [31]], [373, [28, -2]]], [29]], "n_easy": 14, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-inp#267", "type": "inp", "nested": [[[12723, [23]], [13449, [23, -2]]], [8]], "n_easy": 28, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#352", "type": "inp", "nested": [[[14392, [23]], [778, [25, -2]]], [8]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#22", "type": "inp", "nested": [[[314, [28]], [10, [25, -2]]], [24]], "n_easy": 37, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#250", "type": "inp", "nested": [[[12418, [31]], [14250, [17, -2]]], [12]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#292", "type": "inp", "nested": [[[13039, [23]], [13362, [23, -2]]], [22]], "n_easy": 40, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#299", "type": "inp", "nested": [[[13163, [23]], [12550, [23, -2]]], [24]], "n_easy": 17, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#5", "type": "inp", "nested": [[[176, [25]], [734, [8, -2]]], [2]], "n_easy": 2, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#62", "type": "inp", "nested": [[[656, [26]], [729, [8, -2]]], [11]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#354", "type": "inp", "nested": [[[14450, [9]], [13115, [23, -2]]], [8]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#249", "type": "inp", "nested": [[[12371, [31]], [13045, [23, -2]]], [2]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#341", "type": "inp", "nested": [[[13978, [23]], [746, [9, -2]]], [2]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#0", "type": "inp", "nested": [[[72, [31]], [208, [21, -2]]], [24]], "n_easy": 44, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#56", "type": "inp", "nested": [[[647, [8]], [618, [28, -2]]], [29]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#186", "type": "inp", "nested": [[[1087, [24]], [1077, [24, -2]]], [11]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#199", "type": "inp", "nested": [[[1120, [26]], [779, [26, -2]]], [27]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#196", "type": "inp", "nested": [[[1108, [26]], [1067, [26, -2]]], [9]], "n_easy": 34, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-inp#28", "type": "inp", "nested": [[[377, [28]], [417, [28, -2]]], [25]], "n_easy": 3, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#342", "type": "inp", "nested": [[[13989, [23]], [13582, [23, -2]]], [22]], "n_easy": 22, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-inp#277", "type": "inp", "nested": [[[12846, [23]], [715, [25, -2]]], [6]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#294", "type": "inp", "nested": [[[13055, [23]], [11777, [23, -2]]], [20]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#268", "type": "inp", "nested": [[[12733, [23]], [14358, [23, -2]]], [8]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#211", "type": "inp", "nested": [[[1141, [24]], [740, [6, -2]]], [32]], "n_easy": 3, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#225", "type": "inp", "nested": [[[11915, [21]], [12116, [23, -2]]], [6]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#131", "type": "inp", "nested": [[[897, [16]], [1053, [8, -2]]], [25]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#237", "type": "inp", "nested": [[[12092, [23]], [12704, [9, -2]]], [12]], "n_easy": 21, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#296", "type": "inp", "nested": [[[13109, [23]], [13059, [23, -2]]], [26]], "n_easy": 3, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-inp#6", "type": "inp", "nested": [[[183, [28]], [639, [8, -2]]], [29]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#82", "type": "inp", "nested": [[[712, [8]], [14311, [23, -2]]], [24]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#156", "type": "inp", "nested": [[[975, [8]], [12170, [10, -2]]], [11]], "n_easy": 32, "n_hard": 10, "tier1_empty": false}
+{"qid": "d77-inp#12", "type": "inp", "nested": [[[218, [31]], [12633, [23, -2]]], [12]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#142", "type": "inp", "nested": [[[929, [32]], [929, [0, -2]]], [9]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#36", "type": "inp", "nested": [[[522, [31]], [475, [9, -2]]], [18]], "n_easy": 24, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#20", "type": "inp", "nested": [[[298, [28]], [329, [28, -2]]], [27]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-inp#94", "type": "inp", "nested": [[[785, [8]], [1111, [26, -2]]], [33]], "n_easy": 22, "n_hard": 8, "tier1_empty": false}
+{"qid": "d77-inp#86", "type": "inp", "nested": [[[739, [8]], [1025, [24, -2]]], [26]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#183", "type": "inp", "nested": [[[1083, [22]], [778, [22, -2]]], [8]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#308", "type": "inp", "nested": [[[13378, [23]], [13938, [23, -2]]], [10]], "n_easy": 1, "n_hard": 21, "tier1_empty": false}
+{"qid": "d77-inp#114", "type": "inp", "nested": [[[836, [19]], [14347, [23, -2]]], [22]], "n_easy": 38, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#259", "type": "inp", "nested": [[[12605, [23]], [13938, [23, -2]]], [8]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#134", "type": "inp", "nested": [[[919, [32]], [972, [32, -2]]], [25]], "n_easy": 24, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#348", "type": "inp", "nested": [[[14202, [23]], [272, [25, -2]]], [10]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#151", "type": "inp", "nested": [[[965, [8]], [1149, [26, -2]]], [33]], "n_easy": 31, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#246", "type": "inp", "nested": [[[12361, [23]], [12421, [23, -2]]], [22]], "n_easy": 47, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#153", "type": "inp", "nested": [[[966, [24]], [971, [8, -2]]], [9]], "n_easy": 8, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#102", "type": "inp", "nested": [[[814, [8]], [814, [29, -2]]], [28]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#242", "type": "inp", "nested": [[[12293, [17]], [13659, [23, -2]]], [26]], "n_easy": 27, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-inp#253", "type": "inp", "nested": [[[12483, [31]], [13085, [23, -2]]], [10]], "n_easy": 42, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-inp#323", "type": "inp", "nested": [[[13643, [23]], [12416, [23, -2]]], [22]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#133", "type": "inp", "nested": [[[915, [7]], [13254, [23, -2]]], [26]], "n_easy": 27, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-inp#353", "type": "inp", "nested": [[[14406, [17]], [413, [28, -2]]], [32]], "n_easy": 15, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#206", "type": "inp", "nested": [[[1132, [24]], [1132, [10, -2]]], [10]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#165", "type": "inp", "nested": [[[1007, [9]], [682, [25, -2]]], [12]], "n_easy": 16, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-inp#336", "type": "inp", "nested": [[[13891, [23]], [12872, [23, -2]]], [32]], "n_easy": 26, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#285", "type": "inp", "nested": [[[12924, [23]], [12117, [23, -2]]], [10]], "n_easy": 10, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-inp#80", "type": "inp", "nested": [[[711, [8]], [831, [8, -2]]], [27]], "n_easy": 14, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-inp#75", "type": "inp", "nested": [[[688, [7]], [12185, [23, -2]]], [6]], "n_easy": 19, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-inp#195", "type": "inp", "nested": [[[1107, [30]], [1103, [20, -2]]], [21]], "n_easy": 18, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#89", "type": "pin", "nested": [[523, [28, 26]], [1003, [10, -2]]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#251", "type": "pin", "nested": [[958, [7, 12]], [803, [12, -2]]], "n_easy": 17, "n_hard": 11, "tier1_empty": false}
+{"qid": "d77-pin#14", "type": "pin", "nested": [[73, [28, 29]], [670, [29, -2]]], "n_easy": 27, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-pin#175", "type": "pin", "nested": [[780, [9, 8]], [738, [22, -2]]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#209", "type": "pin", "nested": [[866, [25, 0]], [877, [10, -2]]], "n_easy": 16, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#238", "type": "pin", "nested": [[938, [26, 27]], [710, [0, -2]]], "n_easy": 39, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#146", "type": "pin", "nested": [[716, [25, 12]], [728, [26, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#300", "type": "pin", "nested": [[1069, [7, 12]], [1040, [12, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#186", "type": "pin", "nested": [[825, [26, 33]], [658, [13, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#96", "type": "pin", "nested": [[553, [9, 24]], [1128, [30, -2]]], "n_easy": 16, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#428", "type": "pin", "nested": [[12430, [23, 12]], [1111, [12, -2]]], "n_easy": 30, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#176", "type": "pin", "nested": [[786, [10, 26]], [786, [8, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#383", "type": "pin", "nested": [[12001, [23, 12]], [702, [12, -2]]], "n_easy": 39, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#621", "type": "pin", "nested": [[14295, [23, 12]], [135, [29, -2]]], "n_easy": 22, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#110", "type": "pin", "nested": [[621, [9, 26]], [1028, [26, -2]]], "n_easy": 26, "n_hard": 12, "tier1_empty": false}
+{"qid": "d77-pin#150", "type": "pin", "nested": [[724, [26, 8]], [820, [26, -2]]], "n_easy": 8, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#246", "type": "pin", "nested": [[950, [26, 9]], [12371, [23, -2]]], "n_easy": 23, "n_hard": 10, "tier1_empty": false}
+{"qid": "d77-pin#147", "type": "pin", "nested": [[722, [11, 2]], [807, [2, -2]]], "n_easy": 12, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#557", "type": "pin", "nested": [[13599, [13, 2]], [868, [2, -2]]], "n_easy": 27, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#165", "type": "pin", "nested": [[764, [16, 26]], [647, [26, -2]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#111", "type": "pin", "nested": [[628, [8, 26]], [746, [26, -2]]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#213", "type": "pin", "nested": [[878, [7, 30]], [633, [2, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#389", "type": "pin", "nested": [[12094, [11, 30]], [1110, [22, -2]]], "n_easy": 29, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#473", "type": "pin", "nested": [[12845, [17, 30]], [1159, [8, -2]]], "n_easy": 26, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#326", "type": "pin", "nested": [[1141, [7, 12]], [740, [12, -2]]], "n_easy": 42, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#224", "type": "pin", "nested": [[906, [11, 26]], [738, [26, -2]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#50", "type": "pin", "nested": [[263, [28, 30]], [834, [30, -2]]], "n_easy": 21, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#214", "type": "pin", "nested": [[879, [7, 2]], [786, [2, -2]]], "n_easy": 13, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#327", "type": "pin", "nested": [[1141, [31, 26]], [650, [26, -2]]], "n_easy": 15, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#124", "type": "pin", "nested": [[647, [24, 8]], [827, [8, -2]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#173", "type": "pin", "nested": [[779, [22, 26]], [253, [26, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#59", "type": "pin", "nested": [[351, [9, 30]], [975, [30, -2]]], "n_easy": 16, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#34", "type": "pin", "nested": [[198, [9, 6]], [899, [6, -2]]], "n_easy": 39, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#641", "type": "pin", "nested": [[14484, [9, 6]], [1008, [26, -2]]], "n_easy": 5, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#141", "type": "pin", "nested": [[698, [24, 17]], [629, [9, -2]]], "n_easy": 4, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#543", "type": "pin", "nested": [[13473, [23, 12]], [712, [14, -2]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#448", "type": "pin", "nested": [[12609, [31, 14]], [767, [6, -2]]], "n_easy": 29, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#493", "type": "pin", "nested": [[13035, [23, 10]], [721, [10, -2]]], "n_easy": 12, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#23", "type": "pin", "nested": [[122, [31, 8]], [1013, [8, -2]]], "n_easy": 29, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#579", "type": "pin", "nested": [[13818, [23, 8]], [1117, [8, -2]]], "n_easy": 23, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-pin#30", "type": "pin", "nested": [[185, [28, 30]], [799, [30, -2]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#53", "type": "pin", "nested": [[294, [28, 26]], [721, [26, -2]]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#547", "type": "pin", "nested": [[13547, [23, 10]], [1101, [10, -2]]], "n_easy": 23, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#344", "type": "pin", "nested": [[1163, [10, 22]], [1163, [22, -2]]], "n_easy": 34, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#12", "type": "pin", "nested": [[65, [31, 12]], [1010, [26, -2]]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#83", "type": "pin", "nested": [[506, [28, 16]], [194, [31, -2]]], "n_easy": 40, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#171", "type": "pin", "nested": [[774, [6, 32]], [952, [32, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#194", "type": "pin", "nested": [[842, [25, 16]], [779, [8, -2]]], "n_easy": 18, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#402", "type": "pin", "nested": [[12181, [23, 6]], [908, [32, -2]]], "n_easy": 2, "n_hard": 23, "tier1_empty": false}
+{"qid": "d77-pin#339", "type": "pin", "nested": [[1155, [30, 28]], [763, [24, -2]]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#470", "type": "pin", "nested": [[12834, [23, 16]], [747, [26, -2]]], "n_easy": 15, "n_hard": 7, "tier1_empty": false}
+{"qid": "d77-pin#298", "type": "pin", "nested": [[1064, [22, 13]], [14427, [13, -2]]], "n_easy": 43, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#533", "type": "pin", "nested": [[13371, [23, 8]], [721, [8, -2]]], "n_easy": 39, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#21", "type": "pin", "nested": [[115, [31, 2]], [666, [8, -2]]], "n_easy": 9, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#115", "type": "pin", "nested": [[634, [24, 10]], [1113, [26, -2]]], "n_easy": 3, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#170", "type": "pin", "nested": [[771, [8, 16]], [13736, [26, -2]]], "n_easy": 6, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#347", "type": "pin", "nested": [[1169, [6, 26]], [637, [26, -2]]], "n_easy": 37, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#377", "type": "pin", "nested": [[11965, [11, 22]], [846, [22, -2]]], "n_easy": 25, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#66", "type": "pin", "nested": [[383, [28, 10]], [713, [10, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#614", "type": "pin", "nested": [[14220, [23, 16]], [863, [16, -2]]], "n_easy": 41, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#216", "type": "pin", "nested": [[880, [6, 8]], [1044, [8, -2]]], "n_easy": 20, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#434", "type": "pin", "nested": [[12494, [23, 18]], [828, [18, -2]]], "n_easy": 22, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#414", "type": "pin", "nested": [[12289, [23, 16]], [730, [22, -2]]], "n_easy": 34, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#189", "type": "pin", "nested": [[834, [24, 28]], [550, [28, -2]]], "n_easy": 14, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#544", "type": "pin", "nested": [[13484, [23, 10]], [1159, [10, -2]]], "n_easy": 9, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#54", "type": "pin", "nested": [[302, [31, 32]], [962, [26, -2]]], "n_easy": 11, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#62", "type": "pin", "nested": [[372, [23, 2]], [848, [26, -2]]], "n_easy": 1, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#587", "type": "pin", "nested": [[13938, [14, 8]], [878, [8, -2]]], "n_easy": 27, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#335", "type": "pin", "nested": [[1151, [24, 8]], [1028, [8, -2]]], "n_easy": 42, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#280", "type": "pin", "nested": [[1020, [8, 6]], [861, [6, -2]]], "n_easy": 0, "n_hard": 4, "tier1_empty": true}
+{"qid": "d77-pin#424", "type": "pin", "nested": [[12405, [23, 11]], [14195, [17, -2]]], "n_easy": 21, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#200", "type": "pin", "nested": [[849, [12, 5]], [818, [12, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pin#264", "type": "pin", "nested": [[975, [26, 27]], [13938, [23, -2]]], "n_easy": 29, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#484", "type": "pin", "nested": [[12949, [23, 10]], [721, [10, -2]]], "n_easy": 19, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#268", "type": "pin", "nested": [[979, [9, 8]], [1123, [8, -2]]], "n_easy": 25, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#207", "type": "pin", "nested": [[861, [25, 8]], [755, [8, -2]]], "n_easy": 32, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#245", "type": "pin", "nested": [[948, [2, 3]], [1113, [30, -2]]], "n_easy": 4, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#549", "type": "pin", "nested": [[13553, [23, 24]], [880, [8, -2]]], "n_easy": 23, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#611", "type": "pin", "nested": [[14183, [9, 14]], [730, [26, -2]]], "n_easy": 1, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#472", "type": "pin", "nested": [[12843, [13, 26]], [724, [26, -2]]], "n_easy": 21, "n_hard": 14, "tier1_empty": false}
+{"qid": "d77-pin#390", "type": "pin", "nested": [[12099, [23, 8]], [781, [26, -2]]], "n_easy": 47, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#292", "type": "pin", "nested": [[1055, [8, 2]], [812, [12, -2]]], "n_easy": 3, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#259", "type": "pin", "nested": [[973, [6, 10]], [12633, [23, -2]]], "n_easy": 12, "n_hard": 5, "tier1_empty": false}
+{"qid": "d77-pin#466", "type": "pin", "nested": [[12794, [23, 30]], [820, [30, -2]]], "n_easy": 14, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#6", "type": "pin", "nested": [[41, [31, 30]], [734, [10, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#346", "type": "pin", "nested": [[1164, [25, 14]], [958, [14, -2]]], "n_easy": 10, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#324", "type": "pin", "nested": [[1138, [24, 12]], [735, [12, -2]]], "n_easy": 13, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#536", "type": "pin", "nested": [[13419, [9, 8]], [1115, [22, -2]]], "n_easy": 46, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#407", "type": "pin", "nested": [[12250, [23, 16]], [13937, [23, -2]]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#477", "type": "pin", "nested": [[12867, [23, 6]], [954, [24, -2]]], "n_easy": 33, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#307", "type": "pin", "nested": [[1087, [24, 12]], [1143, [12, -2]]], "n_easy": 39, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#220", "type": "pin", "nested": [[895, [29, 28]], [173, [28, -2]]], "n_easy": 18, "n_hard": 3, "tier1_empty": false}
+{"qid": "d77-pin#374", "type": "pin", "nested": [[11925, [31, 26]], [1171, [6, -2]]], "n_easy": 14, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#273", "type": "pin", "nested": [[990, [8, 33]], [836, [0, -2]]], "n_easy": 24, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#22", "type": "pin", "nested": [[115, [31, 26]], [667, [32, -2]]], "n_easy": 42, "n_hard": 4, "tier1_empty": false}
+{"qid": "d77-pin#283", "type": "pin", "nested": [[1025, [24, 24]], [820, [30, -2]]], "n_easy": 11, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#436", "type": "pin", "nested": [[12506, [23, 2]], [929, [2, -2]]], "n_easy": 29, "n_hard": 1, "tier1_empty": false}
+{"qid": "d77-pin#311", "type": "pin", "nested": [[1097, [8, 32]], [952, [32, -2]]], "n_easy": 6, "n_hard": 2, "tier1_empty": false}
+{"qid": "d77-pin#555", "type": "pin", "nested": [[13594, [23, 20]], [831, [20, -2]]], "n_easy": 0, "n_hard": 1, "tier1_empty": true}
+{"qid": "d77-pin#306", "type": "pin", "nested": [[1084, [7, 24]], [967, [24, -2]]], "n_easy": 31, "n_hard": 2, "tier1_empty": false}

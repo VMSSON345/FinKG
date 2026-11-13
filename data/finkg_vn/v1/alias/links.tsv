@@ -1,0 +1,138 @@
+parent_ticker	layer	kind	name	key	page	linked_ticker	link_source	self
+AAA	core	subsidiary	"Công ty Cổ phần An Tiến Industries (""HII"" hoặc ""Công ty An Tiến"")"	antienindustries	17	HII	S1	0
+AAA	core	subsidiary	Công ty Cổ phần Nhựa Hà Nội	nhuahanoi	18	NHH	S1	0
+AAA	core	associate	Công ty Nhựa Bao bì Vinh	nhuabaobivinh	47	VBC	S1	0
+APH	ext	subsidiary	Công ty Cổ phần An Tiến Industries (“Công ty An Tiến”)	antienindustries	17	HII	S1	0
+APH	ext	subsidiary	Công ty Cổ phần Nhựa An Phát Xanh	nhuaanphatxanh	17	AAA	S1	0
+APH	ext	subsidiary	"Công ty Cổ phần Nhựa Hà Nội (""Công ty Nhựa Hà Nội"")"	nhuahanoi	18	NHH	S1	0
+APH	ext	associate	Công ty Nhựa Bao bì Vinh	nhuabaobivinh	43	VBC	S1	0
+ASM	core	subsidiary	Công ty CP Đầu tư Du lịch và Phát triển Thuỷ sản	dautudulichvaphattrienthuysan	20	DAT	S1	0
+ASM	core	subsidiary	Công ty CP Đầu tư và Phát triển Đa Quốc Gia I.D.I	dautuvaphattriendaquocgiaidi	20	IDI	S1	0
+BCM	core	subsidiary	Công ty Cổ phần Kinh doanh và Phát triển Bình Dương	kinhdoanhvaphattrienbinhduong	16	TDC	S1	0
+BCM	core	subsidiary	Công ty Cổ phần Xây dựng và Giao thông Bình Dương	xaydungvagiaothongbinhduong	16	BCE	S1	0
+BCM	core	associate	Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật	phattrienhatangkythuat	18	IJC	S1	0
+BHN	ext	subsidiary	Công ty CP Bia Hà Nội - Hải Dương	biahanoihaiduong	16	HAD	S1	0
+BHN	ext	subsidiary	Công ty CP Thương mại Bia Hà Nội	thuongmaibiahanoi	16	HAT	S1	0
+BHN	ext	subsidiary	Công ty Cổ phần Bia Hà Nội - Thanh Hóa	biahanoithanhhoa	16	THB	S1	0
+BID	core	subsidiary	Công ty Cổ phần Chứng khoán BIDV	chungkhoanbidv	16	BSI	S1	0
+BVH	core	subsidiary	Công ty Cổ phần Chứng khoán Bảo Việt	chungkhoanbaoviet	18	BVS	S1	0
+C32	ext	associate	Công ty Cổ phần Miền Đông	miendong	29	MDG	S1	0
+CII	core	subsidiary	Công ty Cổ phần Đầu tưCầu đường CII	dautucauduongcii	15	LGC	S1	0
+CII	core	subsidiary	Công ty Cổ phần Đầu tưNăm Bảy Bảy	dautunambaybay	15	NBB	S1	0
+DCM	core	subsidiary	Công ty Cổ phần Bao bì Dầu khí Việt Nam	baobidaukhivietnam	16	PBP	S1	0
+DIG	core	subsidiary	Công ty CP Đầu tư Phát triển-Xây dựng (DIC) Số 2	dautuphattrienxaydungso2	16	DC2	S1	0
+DIG	core	associate	Công ty CP Xây dựng DIC Holdings	xaydungdicholdings	17	DC4	S3	0
+DNP	ext	subsidiary	Công ty Cổ phần Tân Phú Việt Nam	tanphuvietnam	15	TPP	S1	0
+DPM	core	subsidiary	Công ty Cổ phần Phân bón và Hóa chất Dầu khí Miền Bắc	phanbonvahoachatdaukhimienbac	17	PMB	S1	0
+DPM	core	subsidiary	Công ty Cổ phần Phân bón và Hóa chất Đầu khí Miền Trung	phanbonvahoachatdaukhimientrung	17	PCE	S1	0
+DPM	core	subsidiary	Công ty Cổ phần Phân bón và Hóa chất Đầu khí Tây Nam Bộ	phanbonvahoachatdaukhitaynambo	17	PSW	S1	0
+DPM	core	subsidiary	Công ty Cổ phần Phân bón và Hóa chất Đầu khí Đông Nam Bộ	phanbonvahoachatdaukhidongnambo	17	PSE	S1	0
+DXG	core	subsidiary	Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh	dichvubatdongsandatxanh	64	DXS	S1	0
+FIT	ext	subsidiary	Công ty Cổ phần Dược phẩm Cửu Long	duocphamcuulong	14	DCL	S1	0
+FIT	ext	subsidiary	Công ty Cổ phần Vật tư Kỹ thuật Nông nghiệp Cần Thơ	vattukythuatnongnghiepcantho	14	TSC	S1	0
+FPT	core	associate	Công ty Cổ phần Bán lẻ Kỹ thuật số FPT	banlekythuatsofpt	18	FRT	S1	0
+GAS	core	subsidiary	Công ty Cổ phần Bọc ống Dầu khí Việt Nam	bocongdaukhivietnam	15	PVB	S1	0
+GAS	core	subsidiary	Công ty Cổ phần CNG Việt Nam	cngvietnam	15	CNG	S1	0
+GAS	core	associate	Công ty Cổ phần Kinh doanh Khí Miền Nam	kinhdoanhkhimiennam	15	PGS	S1	0
+GAS	core	subsidiary	Công ty Cổ phần Kinh doanh LPG Việt Nam	kinhdoanhlpgvietnam	15	PVG	S1	0
+GAS	core	subsidiary	Công ty Cổ phần Phân phối Khí thấp áp Dầu khí Việt Nam	phanphoikhithapapdaukhivietnam	15	PGD	S1	0
+GEX	core	subsidiary	Công ty Cổ phần Điện lực GELEX	dienlucgelex	20	GEE	S3	0
+GEX	core	subsidiary	Tổng Công ty Viglacera - CTCP	tongviglacera	21	VGC	S1	0
+GEX	core	subsidiary	Công ty Cổ phần Viglacera Hạ Long	viglacerahalong	22	VHL	S1	0
+GEX	core	subsidiary	Công ty Cổ phần Viglacera Tiên Sơn	viglaceratienson	22	VIT	S1	0
+GEX	core	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	23	DTC	S3	0
+GMD	core	associate	Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn	dichvuhanghoasaigon	16	SCS	S1	0
+GVR	core	subsidiary	Công ty Cổ phần Cao su Phước Hòa	caosuphuochoa	22	PHR	S1	0
+GVR	core	subsidiary	Công ty Cổ phần Cao su Hòa Bình	caosuhoabinh	23	HRC	S1	0
+GVR	core	subsidiary	Công ty Cổ phần Cao su Đồng Phú	caosudongphu	23	DPR	S1	0
+GVR	core	subsidiary	Công ty Cổ phần Chế biến Gỗ Thuận An	chebiengothuanan	23	GTA	S1	0
+GVR	core	subsidiary	Công ty Cổ phần Cao su Tây Ninh	caosutayninh	24	TRC	S1	0
+GVR	core	associate	Công ty Cổ phần Thống Nhất	thongnhat	29	BAX	S1	0
+GVR	core	associate	Công ty Cổ phần Cao su Bến Thành	caosubenthanh	30	BRC	S1	0
+HDC	core	associate	Công ty CP Xây lắp Thừa Thiên Huế	xaylapthuathienhue	15	HUB	S1	0
+HUT	core	subsidiary	Công ty cổ phần Dịch vụ Tổng hợp Sài Gòn	dichvutonghopsaigon	15	SVC	S1	0
+HVN	ext	subsidiary	Công ty Cổ phần Dịch vụ Hàng hoá Nội Bài	dichvuhanghoanoibai	17	NCT	S1	0
+HVN	ext	associate	Công ty Cổ phần Dịch vụ Hàng không Sân bay Đà Nẵng	dichvuhangkhongsanbaydanang	18	MAS	S1	0
+HVN	ext	associate	Công ty Cổ phần Xuất nhập khẩu Hàng không	xuatnhapkhauhangkhong	18	ARM	S1	0
+IDC	core	subsidiary	Công ty Cổ phần Đầu tư Phát triển Hạ tầng IDICO	dautuphattrienhatangidico	17	HTI	S1	0
+IDC	core	subsidiary	Công ty Cổ phần Đầu tư Phát triển nhà và Đô thị IDICO	dautuphattriennhavadothiidico	17	UIC	S1	0
+IDC	core	subsidiary	Công ty Cổ phần Tư vấn Đầu tư IDICO	tuvandautuidico	18	INC	S1	0
+IPA	ext	associate	Công ty CP Chứng khoán VNDIRECT	chungkhoanvndirect	31	VND	S1	0
+KBC	core	associate	Công ty Cổ phần Công nghệ Viễn thông Sài Gòn	congnghevienthongsaigon	42	SGT	S1	0
+LHC	core	subsidiary	Công ty Cổ phần Khoáng Sản và VậtLiệu Xây Dựng Lâm Đồng	khoangsanvavatlieuxaydunglamdong	13	LBM	S1	0
+LHC	core	subsidiary	Công ty Cổ phần Đầu Tư Và Xây Dựng 40	dautuvaxaydung40	13	L40	S1	0
+MBB	core	subsidiary	Công ty Cổ phần Chứng khoán MB	chungkhoanmb	17	MBS	S1	0
+MBB	core	subsidiary	Tổng Công ty Cổ phần Bảo hiểm Quân đội	tongbaohiemquandoi	17	MIG	S1	0
+MSH	ext	subsidiary	Công ty Cổ phần Chứng khoán FPT	chungkhoanfpt	30	FTS	S1	0
+MSN	core	subsidiary	Công ty Cổ phần VinaCafé Biên Hòa	vinacafebienhoa	16	VCF	S1	0
+MSN	core	subsidiary	Công ty Cổ phần Bột giặt NET	botgiatnet	17	NET	S1	0
+MSN	core	associate	Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam	nganhangthuongmaikythuongvietnam	21	TCB	S1	0
+MST	ext	associate	Công ty Cổ phần Đầu tư và Xây dựng Vina2	dautuvaxaydungvina2	14	VC2	S1	0
+MVB	ext	subsidiary	Công ty CP Xi măng La Hiền - VVMI	ximanglahienvvmi	14	CLH	S1	0
+NSC	ext	subsidiary	Công ty Cổ phần Giống cây trồng Miền Nam	giongcaytrongmiennam	14	SSC	S1	0
+OGC	ext	subsidiary	Công ty Cổ phần One Capital Hospitality	onecapitalhospitality	13	OCH	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Thực phẩm Sao Ta	thucphamsaota	15	FMC	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Xuất nhập khẩu Thủy sản Bến Tre	xuatnhapkhauthuysanbentre	15	ABT	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Chế biến Hàng xuất khẩu Long An	chebienhangxuatkhaulongan	16	LAF	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Giống cây trồng Miền Nam	giongcaytrongmiennam	17	SSC	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Khử trùng Việt Nam	khutrungvietnam	17	VFG	S1	0
+PAN	core	subsidiary	Công ty Cổ phần Tập đoàn Giống cây trồng Việt Nam	tapdoangiongcaytrongvietnam	17	NSC	S1	0
+PET	ext	subsidiary	Công ty Cổ phần Dịch vụ Phân phối Tổng hợp Dầu khí	dichvuphanphoitonghopdaukhi	14	PSD	S1	0
+PLX	core	associate	Công ty Cổ phần Cơ khi Xăng dấu	cokhixangdau	36	PMS	S1	0
+PLX	core	associate	Tổng Công ty Cổ phần Bao hiểm Petrolimex	tongbaohiempetrolimex	36	PGI	S1	0
+PLX	core	subsidiary	Tổng Công ty Gas Petrolimex - CTCP	tonggaspetrolimex	64	PGC	S1	0
+PLX	core	subsidiary	Tổng Công ty Hóa dầu Petrolimex - CTCP	tonghoadaupetrolimex	64	PLC	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Thương mại và Vận tải Petrolimex Hà Nội	thuongmaivavantaipetrolimexhanoi	68	PJC	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải Xăng dầu VIPCO	vantaixangdauvipco	68	VIP	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải Xăng dầu VITACO	vantaixangdauvitaco	68	VTO	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải Xăng dầu Đường thủy Petrolimex	vantaixangdauduongthuypetrolimex	68	PJT	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Hải Phòng	vantaivadichvupetrolimexhaiphong	68	PTS	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Nghệ Tĩnh	vantaivadichvupetrolimexnghetinh	68	PTX	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Sài Gòn	vantaivadichvupetrolimexsaigon	68	PSC	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Tin học Viễn thông Petrolimex	tinhocvienthongpetrolimex	69	PIA	S1	0
+PLX	core	subsidiary	Công ty Cổ phần Xuất nhập khẩu Petrolimex	xuatnhapkhaupetrolimex	69	PIT	S1	0
+PLX	core	associate	Công ty Cổ phần Xây lắp III - Petrolimex	xaylapiiipetrolimex	71	PEN	S1	0
+POW	core	subsidiary	Công ty Cổ phần Dịch vụ Kỹ thuật Điện lực Dầu khí Việt Nam	dichvukythuatdienlucdaukhivietnam	15	PPS	S1	0
+POW	core	subsidiary	Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2	dienlucdaukhinhontrach2	15	NT2	S1	0
+PVI	ext	subsidiary	Tổng Công ty Cổ phần Tái Bảo hiểm Hà Nội	tongtaibaohiemhanoi	24	PRE	S1	0
+PVT	core	subsidiary	Công ty Cổ phần Vận tải Dầu khí Thái Bình Dương	vantaidaukhithaibinhduong	16	PVP	S1	0
+PVT	core	subsidiary	Công ty Cổ phần Vận tải Sản phẩm khí Quốc tế	vantaisanphamkhiquocte	16	GSP	S1	0
+REE	core	subsidiary	Công ty Cổ phần Thủy điện Thác Bà	thuydienthacba	16	TBC	S1	0
+REE	core	subsidiary	Công ty Cổ phần Thủy điện Vĩnh Sơn – Sông Hinh	thuydienvinhsonsonghinh	16	VSH	S1	0
+REE	core	associate	Công ty Cổ phần Cấp nước Gia Định	capnuocgiadinh	39	GDW	S1	0
+REE	core	associate	Công ty Cổ phần Cấp nước Nhà Bè	capnuocnhabe	39	NBW	S1	0
+REE	core	associate	Công ty Cổ phần Cấp nước Thủ Đức	capnuocthuduc	39	TDW	S1	0
+REE	core	associate	"Công ty Cổ phần Nhiệt điện Ninh Bình (""NBP"")"	nhietdienninhbinh	39	NBP	S1	0
+REE	core	associate	Công ty Cổ phần Nhiệt điện Phả Lại	nhietdienphalai	39	PPC	S1	0
+REE	core	associate	Công ty Cổ phần Thủy điện Miền Trung	thuydienmientrung	39	CHP	S1	0
+REE	core	associate	Công ty Cổ phần Thủy điện Thắc Mơ	thuydienthacmo	39	TMP	S1	0
+S99	ext	subsidiary	Công ty Cổ phần SCIE&C	sciec	16	SCI	S1	0
+SAB	core	associate	Công ty Cổ phần Bia Sài Gòn - Miền Trung	biasaigonmientrung	19	SMB	S1	0
+SAB	core	associate	Công ty Cổ phần Kinh doanh	kinhdoanh	19	TMB	S3	0
+SD9	ext	subsidiary	Công ty Cổ phần Thủy điện Nậm Mu	thuydiennammu	13	HJS	S1	0
+SGN	ext	subsidiary	Công ty Cổ phần Phục vụ Mặt đất Sài Gòn	phucvumatdatsaigon	10	SGN	S1	1
+SHI	ext	subsidiary	Công ty Cổ phần Phát triển Năng Lượng Sơn Hà	phattriennangluongsonha	15	SHE	S1	0
+SSI	core	associate	Công ty Cổ phần Tập đoàn PAN	tapdoanpan	28	PAN	S1	0
+STG	ext	associate	Công ty Cổ phần Cảng Đồng Nai	cangdongnai	16	PDN	S1	0
+TDM	ext	associate	Công ty CP - Tổng Công ty Nước - Môi trường Bình Dương	tongnuocmoitruongbinhduong	25	BWE	S1	0
+TMS	ext	subsidiary	Công ty Cổ phần Transimex Logistics	transimexlogistics	16	TOT	S1	0
+TMS	ext	subsidiary	"Công ty Cổ phần Vinafreight (""VNF"")"	vinafreight	16	VNF	S1	0
+TMS	ext	subsidiary	"Công ty Cổ phần Dịch vụ Vận tải và Thương mại (""TJC"")"	dichvuvantaivathuongmai	17	TJC	S1	0
+TMS	ext	associate	"Công ty Cổ phần Giao nhận Vận tải Ngoại thương (""VNT"")"	giaonhanvantaingoaithuong	40	VNT	S1	0
+TTT	ext	subsidiary	Công ty Cổ phần Cáp treo Núi BàTây Ninh	captreonuibatayninh	13	TCT	S1	0
+VCG	core	subsidiary	Công ty Cổ phần Vinaconex 25	vinaconex25	17	VCC	S1	0
+VCG	core	subsidiary	Công ty Cổ phần Xây dựng số 1	xaydungso1	17	VC1	S1	0
+VCG	core	associate	Công ty Cổ phần Xây dựng số 12 (“Công ty Vinaconex 12”)	xaydungso12	45	V12	S1	0
+VGC	core	subsidiary	Công ty Cổ phần Viglacera Hạ Long	viglacerahalong	17	VHL	S1	0
+VGC	core	subsidiary	Công ty Cổ phần Viglacera Tiên Sơn	viglaceratienson	17	VIT	S1	0
+VGC	core	associate	Công ty Cổ phần Viglacera Đông Triều	viglaceradongtrieu	18	DTC	S3	0
+VHC	core	subsidiary	Công ty Cổ phần Xuất Nhập khẩu Sa Giang	xuatnhapkhausagiang	13	SGC	S1	0
+VHL	ext	associate	Công ty Cổ phần Viglacera Đông Triêu	viglaceradongtrieu	12	DTC	S3	0
+VIC	core	associate	Công ty Vincom Retail	vincomretail	57	VRE	S1	0
+VIC	core	subsidiary	Công ty Cổ phần Vinhomes	vinhomes	111	VHM	S1	0
+VID	ext	associate	Công ty Cổ phần Công nghệ Sài Gòn Viễn Đông	congnghesaigonviendong	16	SVT	S1	0
+VND	core	associate	Tổng Công ty Cổ phần Bảo hiểmBưu điện	tongbaohiembuudien	20	PTI	S1	0
+VNF	ext	associate	Công ty Cổ phần Giao nhận Vận tải Ngoại Thương	giaonhanvantaingoaithuong	23	VNT	S1	0
+VNM	core	subsidiary	Công ty Cổ phần Gióng Bò sữa Mộc Châu	giongbosuamocchau	20	MCM	S1	0
+VSC	ext	subsidiary	Công ty Cổ phần Container Miền Trung	containermientrung	16	VSM	S1	0
+VSC	ext	subsidiary	Công ty Cổ phần Đầu tư Dịch vụ và Phát triển Xanh	dautudichvuvaphattrienxanh	16	GIC	S3	0

@@ -1,0 +1,196 @@
+{
+  "alias": {
+    "ambiguous": 0,
+    "candidate_rows": 7,
+    "dropped_empty_key": 0,
+    "linked_S1": 129,
+    "linked_S3": 0,
+    "not_in_table": 3318,
+    "self": 1
+  },
+  "associates_both_pct_gt50": 3,
+  "co_nodes": 604,
+  "co_nodes_without_sector": 347,
+  "controls_depth": {
+    "1": 2715,
+    "2": 22
+  },
+  "dropped_empty_person": 0,
+  "edge_rows_total": 6635,
+  "edges_by_relation_layer": {
+    "associate_of/core": {
+      "rows": 353,
+      "triples": 353
+    },
+    "associate_of/ext": {
+      "rows": 387,
+      "triples": 387
+    },
+    "audited_by/core": {
+      "rows": 116,
+      "triples": 116
+    },
+    "audited_by/ext": {
+      "rows": 474,
+      "triples": 474
+    },
+    "ceo_of/core": {
+      "rows": 115,
+      "triples": 115
+    },
+    "ceo_of/ext": {
+      "rows": 441,
+      "triples": 441
+    },
+    "chairman_of/core": {
+      "rows": 117,
+      "triples": 117
+    },
+    "chairman_of/ext": {
+      "rows": 479,
+      "triples": 479
+    },
+    "headquartered_in/core": {
+      "rows": 113,
+      "triples": 113
+    },
+    "headquartered_in/ext": {
+      "rows": 464,
+      "triples": 464
+    },
+    "in_sector/core": {
+      "rows": 90,
+      "triples": 90
+    },
+    "in_sector/ext": {
+      "rows": 167,
+      "triples": 167
+    },
+    "listed_on/core": {
+      "rows": 116,
+      "triples": 116
+    },
+    "listed_on/ext": {
+      "rows": 488,
+      "triples": 488
+    },
+    "subsidiary_of/core": {
+      "rows": 1682,
+      "triples": 1682
+    },
+    "subsidiary_of/ext": {
+      "rows": 1033,
+      "triples": 1033
+    }
+  },
+  "extractor_edge_rows_kept": 5774,
+  "flag_counts": {
+    "acting": 9,
+    "alias:S1": 129,
+    "alias_self": 1,
+    "auditor_not_in_brand_list": 68,
+    "below_recall_threshold": 441,
+    "count_mismatch": 509,
+    "deputy_in_charge": 4,
+    "director_as_head": 87,
+    "fy_not_dec31": 70,
+    "jv": 31,
+    "multi_ceo": 33,
+    "multi_chairman": 30,
+    "name_suspect": 25,
+    "title_glued": 100
+  },
+  "inferred_by_rule": {
+    "controls_base": 2715,
+    "controls_transitive": 22,
+    "in_group_2": 280
+  },
+  "inferred_support_flagged": 485,
+  "listed_on_core_exchange_mismatch": {
+    "core_compared": 116,
+    "mismatch": 0,
+    "tickers": []
+  },
+  "merge_sources": [
+    "S1"
+  ],
+  "nodes_by_type": {
+    "auditor": 31,
+    "co": 610,
+    "exchange": 2,
+    "org": 2977,
+    "person": 1144,
+    "province": 52,
+    "sector": 10
+  },
+  "notes": [
+    "headquartered_in has no page in the extractor output: page 0 is stored and rule R3 is not applied to it (D93 (eu) (2))"
+  ],
+  "org_nodes_in_ge2_reports": 329,
+  "pass_rate": {
+    "by_layer": {
+      "core": {
+        "pass": 2119,
+        "rate": 0.8489583333333334,
+        "rows": 2496
+      },
+      "ext": {
+        "pass": 3063,
+        "rate": 0.934411226357535,
+        "rows": 3278
+      }
+    },
+    "by_relation": {
+      "associate_of": {
+        "pass": 665,
+        "rate": 0.8986486486486487,
+        "rows": 740
+      },
+      "audited_by": {
+        "pass": 590,
+        "rate": 1.0,
+        "rows": 590
+      },
+      "ceo_of": {
+        "pass": 523,
+        "rate": 0.9406474820143885,
+        "rows": 556
+      },
+      "chairman_of": {
+        "pass": 566,
+        "rate": 0.9496644295302014,
+        "rows": 596
+      },
+      "headquartered_in": {
+        "pass": 577,
+        "rate": 1.0,
+        "rows": 577
+      },
+      "subsidiary_of": {
+        "pass": 2261,
+        "rate": 0.8327808471454881,
+        "rows": 2715
+      }
+    },
+    "overall": {
+      "pass": 5182,
+      "rate": 0.8974714236231383,
+      "rows": 5774
+    }
+  },
+  "removed_by_rule": {},
+  "removed_total": 0,
+  "repeated_rows_dropped": 1,
+  "reports_with_facts": 601,
+  "reports_without_count_statement": {
+    "ass": 497,
+    "sub": 387
+  },
+  "structure_subgraph": {
+    "edges_distinct": 3455,
+    "nodes": 3397,
+    "note": "computed on extracted subsidiary_of and associate_of edges only, undirected, distinct pairs",
+    "share_degree_1": 0.8136591109802768,
+    "share_in_largest_component": 0.048866647041507214
+  }
+}

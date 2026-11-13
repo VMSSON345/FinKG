@@ -1,0 +1,28 @@
+{
+ "decision": "D63",
+ "seed": 20261105,
+ "commit": "3fec432-dirty",
+ "filtered": {
+  "1p": 3039,
+  "2p": 1072,
+  "3p": 1851,
+  "2i": 4201,
+  "3i": 3934,
+  "ip": 654,
+  "pi": 1924,
+  "2u": 2408,
+  "up": 516
+ },
+ "fewshot_pool": {
+  "1p": 13879,
+  "2p": 10257,
+  "3p": 16219,
+  "2i": 30741,
+  "3i": 27694,
+  "ip": "grounded on train graph",
+  "pi": "grounded on train graph",
+  "2u": "grounded on train graph",
+  "up": "grounded on train graph"
+ },
+ "n_questions": 270
+}

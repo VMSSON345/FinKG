@@ -1,0 +1,558 @@
+# source: en.wikipedia List_of_S&P_500_companies rev 1383776342 (2026-11-04T20:16:43Z); Historical_components_of_the_S&P_500 rev 1383679373 (2026-11-04T03:24:54Z)
+ticker	entity	name	source
+A	co:a	Agilent Technologies	constituents
+AAL	co:aal	American Airlines Group	changes
+AAPL	co:aapl	Apple Inc.	constituents
+ABBV	co:abbv	AbbVie	constituents
+ABC	co:abc	AmerisourceBergen	manual
+ABNB	co:abnb	Airbnb	constituents
+ABT	co:abt	Abbott Laboratories	constituents
+ACGL	co:acgl	Arch Capital Group	constituents
+ACN	co:acn	Accenture	constituents
+ADBE	co:adbe	Adobe Inc.	constituents
+ADI	co:adi	Analog Devices	constituents
+ADM	co:adm	Archer Daniels Midland	constituents
+ADP	co:adp	Automatic Data Processing	constituents
+ADSK	co:adsk	Autodesk	constituents
+AEE	co:aee	Ameren	constituents
+AEP	co:aep	American Electric Power	constituents
+AES	co:aes	AES Corporation	constituents
+AFL	co:afl	Aflac	constituents
+AIG	co:aig	American International Group	constituents
+AIZ	co:aiz	Assurant	constituents
+AJG	co:ajg	Arthur J. Gallagher & Co.	constituents
+AKAM	co:akam	Akamai Technologies	constituents
+ALB	co:alb	Albemarle Corporation	constituents
+ALGN	co:algn	Align Technology	constituents
+ALL	co:all	Allstate	constituents
+ALLE	co:alle	Allegion	constituents
+AMAT	co:amat	Applied Materials	constituents
+AMCR	co:amcr	Amcor	constituents
+AMD	co:amd	Advanced Micro Devices	constituents
+AME	co:ame	Ametek	constituents
+AMGN	co:amgn	Amgen	constituents
+AMP	co:amp	Ameriprise Financial	constituents
+AMT	co:amt	American Tower	constituents
+AMZN	co:amzn	Amazon	constituents
+ANET	co:anet	Arista Networks	constituents
+ANSS	co:anss	Ansys	changes
+ANTM	co:antm	Anthem	manual
+AON	co:aon	Aon plc	constituents
+AOS	co:aos	A. O. Smith	constituents
+APA	co:apa	APA Corporation	constituents
+APC	co:apc	Anadarko Petroleum	changes
+APD	co:apd	Air Products	constituents
+APH	co:aph	Amphenol	constituents
+APO	co:apo	Apollo Global Management	constituents
+APTV	co:aptv	Aptiv	constituents
+ARE	co:are	Alexandria Real Estate Equities	constituents
+ARNC	co:arnc	Arconic	changes
+ATO	co:ato	Atmos Energy	constituents
+ATVI	co:atvi	Activision Blizzard	changes
+AVB	co:avb	AvalonBay Communities	changes
+AVGO	co:avgo	Broadcom	constituents
+AVY	co:avy	Avery Dennison	constituents
+AWK	co:awk	American Water Works	constituents
+AXON	co:axon	Axon Enterprise	constituents
+AXP	co:axp	American Express	constituents
+AZO	co:azo	AutoZone	constituents
+BA	co:ba	Boeing	constituents
+BAC	co:bac	Bank of America	constituents
+BALL	co:ball	Ball Corporation	constituents
+BAX	co:bax	Baxter International	constituents
+BBBY	co:bbby	Bed Bath & Beyond	changes
+BBY	co:bby	Best Buy	constituents
+BCR	co:bcr	CR Bard	changes
+BDX	co:bdx	Becton Dickinson	constituents
+BEN	co:ben	Franklin Resources	constituents
+BF-B	co:bf-b	Brown–Forman	constituents
+BG	co:bg	Bunge Global	constituents
+BIIB	co:biib	Biogen	constituents
+BK	co:bk	Bank of New York Mellon	manual
+BKNG	co:bkng	Booking Holdings	constituents
+BKR	co:bkr	Baker Hughes	constituents
+BLDR	co:bldr	Builders FirstSource	changes
+BLK	co:blk	BlackRock	constituents
+BMY	co:bmy	Bristol Myers Squibb	constituents
+BR	co:br	Broadridge Financial Solutions	constituents
+BRCM	co:brcm	Broadcom Corporation	changes
+BRK-B	co:brk-b	Berkshire Hathaway	constituents
+BRO	co:bro	Brown & Brown	constituents
+BSX	co:bsx	Boston Scientific	constituents
+BWA	co:bwa	BorgWarner	changes
+BX	co:bx	Blackstone Inc.	constituents
+BXP	co:bxp	BXP, Inc.	constituents
+C	co:c	Citigroup	constituents
+CAG	co:cag	Conagra Brands	changes
+CAH	co:cah	Cardinal Health	constituents
+CARR	co:carr	Carrier Global	constituents
+CAT	co:cat	Caterpillar Inc.	constituents
+CB	co:cb	Chubb Limited	constituents
+CBOE	co:cboe	Cboe Holdings	changes
+CBRE	co:cbre	CBRE Group	constituents
+CBS	co:cbs	CBS Corporation	manual
+CCI	co:cci	Crown Castle	constituents
+CCL	co:ccl	Carnival Corporation	constituents
+CDNS	co:cdns	Cadence Design Systems	constituents
+CDW	co:cdw	CDW Corporation	constituents
+CE	co:ce	Celanese	changes
+CEG	co:ceg	Constellation Energy	constituents
+CELG	co:celg	Celgene	changes
+CERN	co:cern	Cerner	changes
+CF	co:cf	CF Industries	constituents
+CFG	co:cfg	Citizens Financial Group	constituents
+CHD	co:chd	Church & Dwight	constituents
+CHRW	co:chrw	C.H. Robinson	constituents
+CHTR	co:chtr	Charter Communications	constituents
+CI	co:ci	Cigna	constituents
+CINF	co:cinf	Cincinnati Financial	constituents
+CL	co:cl	Colgate-Palmolive	constituents
+CLX	co:clx	Clorox	constituents
+CMCSA	co:cmcsa	Comcast	constituents
+CME	co:cme	CME Group	constituents
+CMG	co:cmg	Chipotle Mexican Grill	constituents
+CMI	co:cmi	Cummins	constituents
+CMS	co:cms	CMS Energy	constituents
+CNC	co:cnc	Centene Corporation	constituents
+CNP	co:cnp	CenterPoint Energy	constituents
+COF	co:cof	Capital One	constituents
+COH	co:coh	Coach, Inc.	manual
+COIN	co:coin	Coinbase	constituents
+COL	co:col	Rockwell Collins	changes
+COO	co:coo	Cooper Companies (The)	constituents
+COP	co:cop	ConocoPhillips	constituents
+COR	co:cor	Cencora	constituents
+COST	co:cost	Costco	constituents
+CPAY	co:cpay	Corpay	constituents
+CPB	co:cpb	Campbell's	changes
+CPRT	co:cprt	Copart	constituents
+CPT	co:cpt	Camden Property Trust	constituents
+CRL	co:crl	Charles River Laboratories	constituents
+CRM	co:crm	Salesforce	constituents
+CRWD	co:crwd	CrowdStrike	constituents
+CSCO	co:csco	Cisco	constituents
+CSGP	co:csgp	CoStar Group	constituents
+CSX	co:csx	CSX Corporation	constituents
+CTAS	co:ctas	Cintas	constituents
+CTLT	co:ctlt	Catalent	changes
+CTRA	co:ctra	Coterra Energy	changes
+CTSH	co:ctsh	Cognizant	constituents
+CTVA	co:ctva	Corteva	changes
+CVS	co:cvs	CVS Health	constituents
+CVX	co:cvx	Chevron Corporation	constituents
+CZR	co:czr	Caesars Entertainment	changes
+D	co:d	Dominion Energy	constituents
+DAL	co:dal	Delta Air Lines	constituents
+DASH	co:dash	DoorDash	constituents
+DAY	co:day	Dayforce	changes
+DD	co:dd	DuPont	constituents
+DE	co:de	Deere & Company	constituents
+DECK	co:deck	Deckers Brands	constituents
+DELL	co:dell	Dell Technologies	constituents
+DFS	co:dfs	Discover Financial	changes
+DG	co:dg	Dollar General	constituents
+DGX	co:dgx	Quest Diagnostics	constituents
+DHI	co:dhi	D. R. Horton	constituents
+DHR	co:dhr	Danaher Corporation	constituents
+DIS	co:dis	Walt Disney Company (The)	constituents
+DISH	co:dish	Dish Network	changes
+DLR	co:dlr	Digital Realty	constituents
+DLTR	co:dltr	Dollar Tree	constituents
+DNB	co:dnb	Dun & Bradstreet	changes
+DOC	co:doc	Healthpeak Properties	constituents
+DOV	co:dov	Dover Corporation	constituents
+DOW	co:dow	Dow Inc.	constituents
+DPZ	co:dpz	Domino's	constituents
+DRI	co:dri	Darden Restaurants	constituents
+DTE	co:dte	DTE Energy	constituents
+DUK	co:duk	Duke Energy	constituents
+DVA	co:dva	DaVita	constituents
+DVN	co:dvn	Devon Energy	constituents
+DXC	co:dxc	DXC Technology	changes
+DXCM	co:dxcm	Dexcom	constituents
+EA	co:ea	Electronic Arts	changes
+EBAY	co:ebay	eBay Inc.	constituents
+ECL	co:ecl	Ecolab	constituents
+ED	co:ed	Consolidated Edison	constituents
+EFX	co:efx	Equifax	constituents
+EG	co:eg	Everest Group	constituents
+EIX	co:eix	Edison International	constituents
+EL	co:el	Estée Lauder Companies (The)	constituents
+ELV	co:elv	Elevance Health	constituents
+EMC	co:emc	EMC Corporation	changes
+EMN	co:emn	Eastman Chemical Co.	changes
+EMR	co:emr	Emerson Electric	constituents
+ENPH	co:enph	Enphase Energy	changes
+EOG	co:eog	EOG Resources	constituents
+EPAM	co:epam	EPAM Systems	changes
+EQIX	co:eqix	Equinix	constituents
+EQR	co:eqr	Equity Residential	manual
+EQT	co:eqt	EQT Corporation	constituents
+ERIE	co:erie	Erie Indemnity	constituents
+ES	co:es	Eversource Energy	constituents
+ESRX	co:esrx	Express Scripts	changes
+ESS	co:ess	Essex Property Trust	constituents
+ETN	co:etn	Eaton Corporation	constituents
+ETR	co:etr	Entergy	constituents
+ETSY	co:etsy	Etsy	changes
+EVRG	co:evrg	Evergy	constituents
+EW	co:ew	Edwards Lifesciences	constituents
+EXC	co:exc	Exelon	constituents
+EXE	co:exe	Expand Energy	constituents
+EXPD	co:expd	Expeditors International	constituents
+EXPE	co:expe	Expedia Group	constituents
+EXR	co:exr	Extra Space Storage	constituents
+F	co:f	Ford Motor Company	constituents
+FANG	co:fang	Diamondback Energy	constituents
+FAST	co:fast	Fastenal	constituents
+FB	co:fb	Facebook	changes
+FCX	co:fcx	Freeport-McMoRan	constituents
+FDS	co:fds	FactSet	constituents
+FDX	co:fdx	FedEx	constituents
+FE	co:fe	FirstEnergy	constituents
+FFIV	co:ffiv	F5, Inc.	constituents
+FI	co:fi	Fiserv	manual
+FICO	co:fico	Fair Isaac	constituents
+FIS	co:fis	Fidelity National Information Services	constituents
+FITB	co:fitb	Fifth Third Bancorp	constituents
+FLS	co:fls	Flowserve	changes
+FMC	co:fmc	FMC Corporation	changes
+FOXA	co:foxa	Fox Corporation (Class A)	constituents
+FRT	co:frt	Federal Realty Investment Trust	constituents
+FSLR	co:fslr	First Solar	constituents
+FTI	co:fti	TechnipFMC	changes
+FTNT	co:ftnt	Fortinet	constituents
+FTV	co:ftv	Fortive	constituents
+GD	co:gd	General Dynamics	constituents
+GDDY	co:gddy	GoDaddy	constituents
+GE	co:ge	GE Aerospace	constituents
+GEHC	co:gehc	GE HealthCare	constituents
+GEN	co:gen	Gen Digital	constituents
+GEV	co:gev	GE Vernova	constituents
+GILD	co:gild	Gilead Sciences	constituents
+GIS	co:gis	General Mills	constituents
+GL	co:gl	Globe Life	constituents
+GLW	co:glw	Corning Inc.	constituents
+GM	co:gm	General Motors	constituents
+GME	co:gme	GameStop	changes
+GNRC	co:gnrc	Generac	constituents
+GOOG	co:goog	Alphabet Inc. (Class C)	constituents
+GPC	co:gpc	Genuine Parts Company	constituents
+GPN	co:gpn	Global Payments	constituents
+GPS	co:gps	Gap	changes
+GRMN	co:grmn	Garmin	constituents
+GS	co:gs	Goldman Sachs	constituents
+GWW	co:gww	W. W. Grainger	constituents
+HAL	co:hal	Halliburton	constituents
+HAS	co:has	Hasbro	constituents
+HBAN	co:hban	Huntington Bancshares	constituents
+HCA	co:hca	HCA Healthcare	constituents
+HD	co:hd	Home Depot (The)	constituents
+HES	co:hes	Hess Corporation	changes
+HIG	co:hig	Hartford (The)	constituents
+HII	co:hii	Huntington Ingalls Industries	constituents
+HLT	co:hlt	Hilton Worldwide	constituents
+HOLX	co:holx	Hologic	changes
+HON	co:hon	Honeywell Technologies	constituents
+HPE	co:hpe	Hewlett Packard Enterprise	constituents
+HPQ	co:hpq	HP Inc.	constituents
+HRB	co:hrb	H&R Block	changes
+HRL	co:hrl	Hormel Foods	constituents
+HSIC	co:hsic	Henry Schein	constituents
+HST	co:hst	Host Hotels & Resorts	constituents
+HSY	co:hsy	Hershey Company (The)	constituents
+HUBB	co:hubb	Hubbell Incorporated	constituents
+HUM	co:hum	Humana	constituents
+HWM	co:hwm	Howmet Aerospace	constituents
+IBM	co:ibm	IBM	constituents
+ICE	co:ice	Intercontinental Exchange	constituents
+IDXX	co:idxx	Idexx Laboratories	constituents
+IEX	co:iex	IDEX Corporation	constituents
+IFF	co:iff	International Flavors & Fragrances	constituents
+ILMN	co:ilmn	Illumina, Inc.	constituents
+INCY	co:incy	Incyte	constituents
+INFO	co:info	IHS Markit	changes
+INTC	co:intc	Intel	constituents
+INTU	co:intu	Intuit	constituents
+INVH	co:invh	Invitation Homes	constituents
+IP	co:ip	International Paper	constituents
+IPG	co:ipg	Interpublic Group	changes
+IQV	co:iqv	IQVIA	constituents
+IR	co:ir	Ingersoll Rand	constituents
+IRM	co:irm	Iron Mountain	constituents
+ISRG	co:isrg	Intuitive Surgical	constituents
+IT	co:it	Gartner	constituents
+ITW	co:itw	Illinois Tool Works	constituents
+IVZ	co:ivz	Invesco	constituents
+J	co:j	Jacobs Solutions	constituents
+JBHT	co:jbht	J.B. Hunt	constituents
+JBL	co:jbl	Jabil	constituents
+JCI	co:jci	Johnson Controls	constituents
+JKHY	co:jkhy	Jack Henry & Associates	constituents
+JNJ	co:jnj	Johnson & Johnson	constituents
+JNPR	co:jnpr	Juniper Networks	changes
+JPM	co:jpm	JPMorgan Chase	constituents
+JWN	co:jwn	Nordstrom	changes
+K	co:k	Kellanova	changes
+KDP	co:kdp	Keurig Dr Pepper	constituents
+KEY	co:key	KeyCorp	constituents
+KEYS	co:keys	Keysight Technologies	constituents
+KHC	co:khc	Kraft Heinz	constituents
+KIM	co:kim	Kimco Realty	constituents
+KKR	co:kkr	KKR & Co.	constituents
+KLAC	co:klac	KLA Corporation	constituents
+KMB	co:kmb	Kimberly-Clark	constituents
+KMI	co:kmi	Kinder Morgan	constituents
+KMX	co:kmx	CarMax	changes
+KO	co:ko	Coca-Cola Company (The)	constituents
+KR	co:kr	Kroger	constituents
+KSS	co:kss	Kohl's	changes
+KVUE	co:kvue	Kenvue	changes
+L	co:l	Loews Corporation	constituents
+LDOS	co:ldos	Leidos	constituents
+LEN	co:len	Lennar	constituents
+LH	co:lh	Labcorp	constituents
+LHX	co:lhx	L3Harris	constituents
+LII	co:lii	Lennox International	constituents
+LIN	co:lin	Linde plc	constituents
+LKQ	co:lkq	LKQ Corporation	changes
+LLY	co:lly	Lilly (Eli)	constituents
+LMT	co:lmt	Lockheed Martin	constituents
+LNT	co:lnt	Alliant Energy	constituents
+LOW	co:low	Lowe's	constituents
+LRCX	co:lrcx	Lam Research	constituents
+LULU	co:lulu	Lululemon Athletica	constituents
+LUV	co:luv	Southwest Airlines	constituents
+LVS	co:lvs	Las Vegas Sands	constituents
+LW	co:lw	Lamb Weston	changes
+LYB	co:lyb	LyondellBasell	constituents
+LYV	co:lyv	Live Nation Entertainment	constituents
+MA	co:ma	Mastercard	constituents
+MAA	co:maa	Mid-America Apartment Communities	constituents
+MAR	co:mar	Marriott International	constituents
+MAS	co:mas	Masco	constituents
+MCD	co:mcd	McDonald's	constituents
+MCHP	co:mchp	Microchip Technology	constituents
+MCK	co:mck	McKesson	constituents
+MCO	co:mco	Moody's Corporation	constituents
+MDLZ	co:mdlz	Mondelez International	constituents
+MDT	co:mdt	Medtronic	constituents
+MET	co:met	MetLife	constituents
+META	co:meta	Meta Platforms	constituents
+MGM	co:mgm	MGM Resorts	constituents
+MHK	co:mhk	Mohawk Industries	changes
+MKC	co:mkc	McCormick & Company	constituents
+MKTX	co:mktx	MarketAxess	changes
+MLM	co:mlm	Martin Marietta Materials	constituents
+MMC	co:mmc	Marsh McLennan	manual
+MMM	co:mmm	3M	constituents
+MNST	co:mnst	Monster Beverage	constituents
+MO	co:mo	Altria	constituents
+MOH	co:moh	Molina Healthcare	changes
+MON	co:mon	Monsanto	changes
+MOS	co:mos	Mosaic Company (The)	constituents
+MPC	co:mpc	Marathon Petroleum	constituents
+MPWR	co:mpwr	Monolithic Power Systems	constituents
+MRK	co:mrk	Merck & Co.	constituents
+MRNA	co:mrna	Moderna	constituents
+MRO	co:mro	Marathon Oil	changes
+MS	co:ms	Morgan Stanley	constituents
+MSCI	co:msci	MSCI	constituents
+MSFT	co:msft	Microsoft	constituents
+MSI	co:msi	Motorola Solutions	constituents
+MTB	co:mtb	M&T Bank	constituents
+MTCH	co:mtch	Match Group	changes
+MTD	co:mtd	Mettler Toledo	constituents
+MU	co:mu	Micron Technology	constituents
+MYL	co:myl	Mylan	manual
+NCLH	co:nclh	Norwegian Cruise Line Holdings	constituents
+NDAQ	co:ndaq	Nasdaq, Inc.	constituents
+NDSN	co:ndsn	Nordson Corporation	constituents
+NEE	co:nee	NextEra Energy	constituents
+NEM	co:nem	Newmont	constituents
+NFLX	co:nflx	Netflix	constituents
+NI	co:ni	NiSource	constituents
+NKE	co:nke	Nike, Inc.	constituents
+NLOK	co:nlok	NortonLifeLock	manual
+NLSN	co:nlsn	Nielsen Holdings	changes
+NOC	co:noc	Northrop Grumman	constituents
+NOW	co:now	ServiceNow	constituents
+NRG	co:nrg	NRG Energy	constituents
+NSC	co:nsc	Norfolk Southern	constituents
+NTAP	co:ntap	NetApp	constituents
+NTRS	co:ntrs	Northern Trust	constituents
+NUE	co:nue	Nucor	constituents
+NVDA	co:nvda	Nvidia	constituents
+NVR	co:nvr	NVR, Inc.	constituents
+NWSA	co:nwsa	News Corp (Class A)	constituents
+NXPI	co:nxpi	NXP Semiconductors	constituents
+O	co:o	Realty Income	constituents
+ODFL	co:odfl	Old Dominion	constituents
+OKE	co:oke	Oneok	constituents
+OMC	co:omc	Omnicom Group	constituents
+ON	co:on	ON Semiconductor	constituents
+ORCL	co:orcl	Oracle Corporation	constituents
+ORLY	co:orly	O'Reilly Automotive	constituents
+OTIS	co:otis	Otis Worldwide	constituents
+OXY	co:oxy	Occidental Petroleum	constituents
+PANW	co:panw	Palo Alto Networks	constituents
+PARA	co:para	Paramount Global	manual
+PAYC	co:payc	Paycom	changes
+PAYX	co:payx	Paychex	constituents
+PCAR	co:pcar	Paccar	constituents
+PCG	co:pcg	PG&E Corporation	constituents
+PEG	co:peg	Public Service Enterprise Group	constituents
+PEP	co:pep	PepsiCo	constituents
+PFE	co:pfe	Pfizer	constituents
+PFG	co:pfg	Principal Financial Group	constituents
+PG	co:pg	Procter & Gamble	constituents
+PGR	co:pgr	Progressive Corporation	constituents
+PH	co:ph	Parker Hannifin	constituents
+PHM	co:phm	PulteGroup	constituents
+PKG	co:pkg	Packaging Corporation of America	constituents
+PKI	co:pki	PerkinElmer	manual
+PLD	co:pld	Prologis	constituents
+PLTR	co:pltr	Palantir Technologies	constituents
+PM	co:pm	Philip Morris International	constituents
+PNC	co:pnc	PNC Financial Services	constituents
+PNR	co:pnr	Pentair	constituents
+PNW	co:pnw	Pinnacle West Capital	constituents
+PODD	co:podd	Insulet Corporation	constituents
+POOL	co:pool	Pool Corporation	changes
+PPG	co:ppg	PPG Industries	constituents
+PPL	co:ppl	PPL Corporation	constituents
+PRU	co:pru	Prudential Financial	constituents
+PSA	co:psa	Public Storage	constituents
+PSX	co:psx	Phillips 66	constituents
+PTC	co:ptc	PTC Inc.	constituents
+PWR	co:pwr	Quanta Services	constituents
+PXD	co:pxd	Pioneer Natural Resources	changes
+PYPL	co:pypl	PayPal	constituents
+QCOM	co:qcom	Qualcomm	constituents
+QRVO	co:qrvo	Qorvo	changes
+RCL	co:rcl	Royal Caribbean Group	constituents
+RE	co:re	Everest Re	changes
+REG	co:reg	Regency Centers	constituents
+REGN	co:regn	Regeneron Pharmaceuticals	constituents
+RF	co:rf	Regions Financial Corporation	constituents
+RHT	co:rht	Red Hat	changes
+RJF	co:rjf	Raymond James Financial	constituents
+RL	co:rl	Ralph Lauren Corporation	constituents
+RMD	co:rmd	ResMed	constituents
+ROK	co:rok	Rockwell Automation	constituents
+ROL	co:rol	Rollins, Inc.	constituents
+ROP	co:rop	Roper Technologies	constituents
+ROST	co:rost	Ross Stores	constituents
+RSG	co:rsg	Republic Services	constituents
+RTN	co:rtn	Raytheon Company	changes
+RTX	co:rtx	RTX Corporation	constituents
+RVTY	co:rvty	Revvity	constituents
+SBAC	co:sbac	SBA Communications	constituents
+SBUX	co:sbux	Starbucks	constituents
+SCHW	co:schw	Charles Schwab Corporation	constituents
+SHW	co:shw	Sherwin-Williams	constituents
+SJM	co:sjm	J.M. Smucker Company (The)	constituents
+SLB	co:slb	Schlumberger	constituents
+SMCI	co:smci	Supermicro	constituents
+SNA	co:sna	Snap-on	constituents
+SNPS	co:snps	Synopsys	constituents
+SO	co:so	Southern Company	constituents
+SOLV	co:solv	Solventum	constituents
+SPG	co:spg	Simon Property Group	constituents
+SPGI	co:spgi	S&P Global	constituents
+SPLS	co:spls	Staples	changes
+SRCL	co:srcl	Stericycle	changes
+SRE	co:sre	Sempra	constituents
+STE	co:ste	Steris	constituents
+STI	co:sti	SunTrust Banks	changes
+STLD	co:stld	Steel Dynamics	constituents
+STT	co:stt	State Street Corporation	constituents
+STX	co:stx	Seagate Technology	constituents
+STZ	co:stz	Constellation Brands	constituents
+SW	co:sw	Smurfit Westrock	constituents
+SWK	co:swk	Stanley Black & Decker	constituents
+SWKS	co:swks	Skyworks Solutions	constituents
+SYF	co:syf	Synchrony Financial	constituents
+SYK	co:syk	Stryker Corporation	constituents
+SYY	co:syy	Sysco	constituents
+T	co:t	AT&T	constituents
+TAP	co:tap	Molson Coors	changes
+TDG	co:tdg	TransDigm Group	constituents
+TDY	co:tdy	Teledyne Technologies	constituents
+TECH	co:tech	Bio-Techne	constituents
+TEL	co:tel	TE Connectivity	constituents
+TER	co:ter	Teradyne	constituents
+TFC	co:tfc	Truist Financial	constituents
+TGT	co:tgt	Target Corporation	constituents
+TJX	co:tjx	TJX Companies	constituents
+TKO	co:tko	TKO Group Holdings	constituents
+TMO	co:tmo	Thermo Fisher Scientific	constituents
+TMUS	co:tmus	T-Mobile US	constituents
+TPL	co:tpl	Texas Pacific Land Corporation	constituents
+TPR	co:tpr	Tapestry, Inc.	constituents
+TRGP	co:trgp	Targa Resources	constituents
+TRIP	co:trip	TripAdvisor	changes
+TRMB	co:trmb	Trimble Inc.	constituents
+TROW	co:trow	T. Rowe Price	constituents
+TRV	co:trv	Travelers Companies (The)	constituents
+TSCO	co:tsco	Tractor Supply	constituents
+TSLA	co:tsla	Tesla, Inc.	constituents
+TSN	co:tsn	Tyson Foods	constituents
+TT	co:tt	Trane Technologies	constituents
+TTWO	co:ttwo	Take-Two Interactive	constituents
+TWTR	co:twtr	Twitter	changes
+TWX	co:twx	Time Warner	changes
+TXN	co:txn	Texas Instruments	constituents
+TXT	co:txt	Textron	constituents
+TYL	co:tyl	Tyler Technologies	constituents
+UA	co:ua	Under Armour (Class C)	changes
+UAL	co:ual	United Airlines Holdings	constituents
+UBER	co:uber	Uber	constituents
+UDR	co:udr	UDR, Inc.	constituents
+UHS	co:uhs	Universal Health Services	constituents
+ULTA	co:ulta	Ulta Beauty	constituents
+UNH	co:unh	UnitedHealth Group	constituents
+UNP	co:unp	Union Pacific Corporation	constituents
+UPS	co:ups	United Parcel Service	constituents
+URI	co:uri	United Rentals	constituents
+USB	co:usb	U.S. Bancorp	constituents
+V	co:v	Visa Inc.	constituents
+VICI	co:vici	Vici Properties	constituents
+VLO	co:vlo	Valero Energy	constituents
+VLTO	co:vlto	Veralto	constituents
+VMC	co:vmc	Vulcan Materials Company	constituents
+VRSK	co:vrsk	Verisk Analytics	constituents
+VRSN	co:vrsn	Verisign	constituents
+VRTX	co:vrtx	Vertex Pharmaceuticals	constituents
+VST	co:vst	Vistra Corp.	constituents
+VTR	co:vtr	Ventas	constituents
+VTRS	co:vtrs	Viatris	constituents
+VZ	co:vz	Verizon	constituents
+WAB	co:wab	Wabtec	constituents
+WAT	co:wat	Waters Corporation	constituents
+WBA	co:wba	Walgreens Boots Alliance	changes
+WBD	co:wbd	Warner Bros. Discovery	changes
+WDAY	co:wday	Workday, Inc.	constituents
+WDC	co:wdc	Western Digital	constituents
+WEC	co:wec	WEC Energy Group	constituents
+WELL	co:well	Welltower	constituents
+WFC	co:wfc	Wells Fargo	constituents
+WM	co:wm	Waste Management	constituents
+WMB	co:wmb	Williams Companies	constituents
+WMT	co:wmt	Walmart	constituents
+WRB	co:wrb	W. R. Berkley Corporation	constituents
+WRK	co:wrk	WestRock	manual
+WSM	co:wsm	Williams-Sonoma, Inc.	constituents
+WST	co:wst	West Pharmaceutical Services	constituents
+WTW	co:wtw	Willis Towers Watson	constituents
+WY	co:wy	Weyerhaeuser	constituents
+WYNN	co:wynn	Wynn Resorts	constituents
+XEC	co:xec	Cimarex Energy	changes
+XEL	co:xel	Xcel Energy	constituents
+XOM	co:xom	ExxonMobil	constituents
+XRAY	co:xray	Dentsply Sirona	changes
+XYL	co:xyl	Xylem Inc.	constituents
+YUM	co:yum	Yum! Brands	constituents
+ZBH	co:zbh	Zimmer Biomet	constituents
+ZBRA	co:zbra	Zebra Technologies	constituents
+ZTS	co:zts	Zoetis	constituents

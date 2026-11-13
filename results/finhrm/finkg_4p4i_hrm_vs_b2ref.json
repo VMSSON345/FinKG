@@ -1,0 +1,49 @@
+{
+ "diff": -0.003651006981905324,
+ "ci": [
+  -0.0064617674308662994,
+  -0.0008777087193596024
+ ],
+ "per_type": {
+  "4p": {
+   "diff": -0.0012572548926992869,
+   "ci": [
+    -0.0034782604688362528,
+    0.0009746123093105906
+   ]
+  },
+  "4i": {
+   "diff": -0.006044759071111361,
+   "ci": [
+    -0.01114434788245165,
+    -0.0010716693026496696
+   ]
+  }
+ },
+ "mrr_a": {
+  "4p": 0.04412325763568851,
+  "4i": 0.7706900132964897,
+  "macro": 0.4074066354660891
+ },
+ "mrr_b": {
+  "4p": 0.0453805125283878,
+  "4i": 0.776734772367601,
+  "macro": 0.4110576424479944
+ },
+ "n_queries": {
+  "4p": 4700,
+  "4i": 4700
+ },
+ "pass_effect": false,
+ "pass_ci": false,
+ "gain": false,
+ "extra_seeds_vs_unseeded_reference": false,
+ "rule": "D52: gain = macro diff >= 0.01 and lower end of the two-sided 97.5% paired bootstrap CI (within-type resampling, 10,000 draws, seed 20261103) > 0; extra seeds when 0 < diff < 0.01",
+ "file": "per_query_valid_gate.tsv.gz",
+ "types_filter": [
+  "4p",
+  "4i"
+ ],
+ "a": "outputs\\finhrm_finkg_worker01_20261110-155640\\results_finhrm_finkg_worker01_20261110-155640\\runs\\hrm",
+ "b": "outputs\\finhrm_finkg_worker01_20261110-155640\\results_finhrm_finkg_worker01_20261110-155640\\runs\\b2ref"
+}

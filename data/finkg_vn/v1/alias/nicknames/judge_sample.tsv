@@ -1,0 +1,61 @@
+row	ticker	exchange	official_name	nickname	verdict	evidence
+1	AAA	HOSE	Công ty Cổ phần Nhựa An Phát Xanh	An Phát Bioplastics		
+2	AGR	HOSE	Công ty Cổ phần Chứng khoán Agribank	Agriseco		
+3	ANV	HOSE	Công ty Cổ phần Nam Việt	Navico		
+4	AST	HOSE	Công ty Cổ phần Dịch vụ Hàng không Taseco	Taseco Airs		
+5	BAB	HNX	Ngân hàng Thương mại cổ phần Bắc Á	BacABank		
+6	BCM	HOSE	Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP	Becamex IDC		
+7	BHN	HOSE	Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Hà Nội	Habeco		
+8	BIC	HOSE	Tổng Công ty Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam	Bảo hiểm BIDV		
+9	BID	HOSE	Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam	BIDV		
+10	BVS	HNX	Công ty cổ phần Chứng khoán Bảo Việt	BVSC		
+11	CSM	HOSE	Công ty Cổ phần Công nghiệp Cao su Miền Nam	Casumina		
+12	CTD	HOSE	Công ty Cổ phần Xây dựng COTECCONS	Coteccons		
+13	DBC	HOSE	Công ty Cổ phần Tập đoàn DABACO Việt Nam	Dabaco		
+14	DCM	HOSE	Công ty Cổ phần - Tổng Công ty Phân bón Dầu khí Cà Mau	Đạm Cà Mau		
+15	DHG	HOSE	Công ty Cổ phần Dược Hậu Giang	DHG Pharma		
+16	DIG	HOSE	Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng	DIC Corp		
+17	DPM	HOSE	Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần	Đạm Phú Mỹ		
+18	DXS	HOSE	Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh	Đất Xanh Services		
+19	EVF	HOSE	Công ty Tài chính Tổng hợp Cổ phần Điện lực	EVNFinance		
+20	FRT	HOSE	Công ty Cổ phần Bán lẻ Kỹ thuật số FPT	FPT Retail		
+21	FTS	HOSE	Công ty Cổ phần Chứng khoán FPT	FPT Securities		
+22	GEX	HOSE	Công ty Cổ phần Tập đoàn GELEX	Gelex Group		
+23	GVR	HOSE	Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần	Vietnam Rubber Group		
+24	HAX	HOSE	Công ty Cổ phần Dịch vụ Ô tô Hàng Xanh	Haxaco		
+25	HCM	HOSE	Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh	HSC		
+26	HDB	HOSE	Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh	HDBank		
+27	HSG	HOSE	Công ty Cổ phần Tập đoàn Hoa Sen	Hoa Sen Group		
+28	HVN	HOSE	Tổng Công ty Hàng không Việt Nam - CTCP	Vietnam Airlines		
+29	KBC	HOSE	Tổng Công ty Phát triển Đô Thị Kinh Bắc – Công ty Cổ phần	Kinh Bắc City		
+30	MBB	HOSE	Ngân hàng Thương mại Cổ phần Quân Đội	MB Bank		
+31	MBS	HNX	Công ty Cổ phần Chứng khoán MB	MB Securities		
+32	MIG	HOSE	Tổng Công ty Cổ phần Bảo hiểm Quân đội	MIC		
+33	MSB	HOSE	Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam	Maritime Bank		
+34	MSN	HOSE	Công ty Cổ phần Tập đoàn MaSan	Masan Group		
+35	MWG	HOSE	Công ty Cổ phần Đầu tư Thế Giới Di Động	Thế Giới Di Động		
+36	NSC	HOSE	Công ty Cổ phần Tập đoàn Giống cây trồng Việt Nam	Vinaseed		
+37	NVB	HNX	Ngân hàng TMCP Quốc Dân	NCB		
+38	PET	HOSE	Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí	Petrosetco		
+39	PGI	HOSE	Tổng Công ty Cổ phần Bảo hiểm Petrolimex	PJICO		
+40	PGV	HOSE	Tổng Công ty Phát điện 3 - Công ty Cổ phần	Genco 3		
+41	PLX	HOSE	Tập đoàn Xăng dầu Việt Nam	Petrolimex		
+42	PNJ	HOSE	Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận	Phu Nhuan Jewelry		
+43	POW	HOSE	Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP	PV Power		
+44	PVD	HOSE	Tổng Công ty Cổ phần Khoan và Dịch vụ Khoan Dầu khí	PV Drilling		
+45	PVS	HNX	Tổng CTCP Dịch Vụ Kỹ Thuật Dầu Khí Việt Nam	PTSC		
+46	SAB	HOSE	Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Sài Gòn	Sabeco		
+47	SCS	HOSE	Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn	Saigon Cargo Service		
+48	SGN	HOSE	Công ty Cổ phần Phục vụ Mặt đất Sài Gòn	SAGS		
+49	STB	HOSE	Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc	Sacombank		
+50	STG	HOSE	Công ty Cổ phần Kho vận Miền Nam	Sotrans		
+51	SVC	HOSE	Công ty Cổ phần Dịch vụ Tổng hợp Sài Gòn	Savico		
+52	TCB	HOSE	Ngân hàng Thương mại Cổ phần Kỹ Thương Việt Nam	Techcombank		
+53	TPB	HOSE	Ngân hàng Thương mại Cổ phần Tiên Phong	TPBank		
+54	VJC	HOSE	Công ty Cổ phần Hàng không VietJet	Vietjet Air		
+55	VNM	HOSE	Công ty Cổ phần Sữa Việt Nam	Vinamilk		
+56	VNR	HNX	Tổng CTCP Tái Bảo hiểm Quốc gia Việt Nam	Vinare		
+57	VNS	HOSE	Công ty Cổ phần Ánh Dương Việt Nam	Vinasun		
+58	VOS	HOSE	Công ty Cổ phần Vận tải Biển Việt Nam	Vosco		
+59	VPB	HOSE	Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng	VPBank		
+60	VSC	HOSE	Công ty Cổ phần Container Việt Nam	Viconship		

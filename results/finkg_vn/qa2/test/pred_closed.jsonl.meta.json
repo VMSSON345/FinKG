@@ -1,0 +1,38 @@
+{
+ "decision": "D93 (ix) r9 (jn)",
+ "config": "closed",
+ "n": 132,
+ "linker": "v2",
+ "questions": "results/finkg_vn/qa2/test/questions.jsonl",
+ "questions_sha256": "15c98eac36b6fd4f41c1118ad78c367b5bbcb993de25bbed8be55e8117cf2d4c",
+ "nickname_files": [
+  {
+   "path": "D:/FinHRM_KG/data/finkg_vn/v1/alias/nicknames/checked.tsv",
+   "sha256": "2a14c8ef05734693bff14b37614f3e69451e6aa962d6f8f1aecf384f9dd2529d"
+  }
+ ],
+ "demo_cid": null,
+ "demo_skipped": [],
+ "demos": null,
+ "params": {
+  "WIDTH": 3,
+  "DEPTH": 3,
+  "MAX_CALLS": 40,
+  "MAX_ANSWERS": 10,
+  "RETAIN_IF_MANY": 5,
+  "MANY": 20,
+  "line_chars": 120,
+  "max_tokens": 768
+ },
+ "llm_baselines_sha256": "fde35c643ab2203754bb9359a45dc486d0497fd312cfd2d5fddf4ea5f6220a02",
+ "prompts_vi_sha256": "6b8407bf58cca7a36957f06f9120e36ce1fa8be3ce0684a68774c4fe24a6cade",
+ "model_file": "data/models/Qwen3-8B-GGUF/Qwen3-8B-Q4_K_M.gguf",
+ "server_build": "b12121-e56f006ed",
+ "commit": "6a48aca-dirty",
+ "limit": null,
+ "n_calls_total": 132,
+ "already_done": 0,
+ "calls_this_run": 132,
+ "cache_hits_this_run": 0,
+ "seconds_this_run": 737.6858248710632
+}

@@ -1,0 +1,331 @@
+{
+ "params": {
+  "edges": "data/finreflectkg_sub/build/edges.tsv",
+  "h": "hn",
+  "r": "rel",
+  "t": "tn",
+  "nodes": "data/finreflectkg_sub/build/nodes.tsv",
+  "split_col": null,
+  "out": "data/finreflectkg_sub/v1",
+  "seed": 0,
+  "max_answers": 100,
+  "n_eval": 5000,
+  "train_cap": 150000,
+  "depth_types": [
+   "4p",
+   "4i"
+  ],
+  "max_attempts_factor": 200
+ },
+ "entities": 14526,
+ "relations": 17,
+ "relation_ids": 34,
+ "edges": {
+  "train": 76608,
+  "test": 4172,
+  "valid": 4159
+ },
+ "queries": {
+  "train": {
+   "1p": {
+    "n": 38410,
+    "company_only": 11555,
+    "mean_answers": 3.6958604530070294,
+    "mean_hard": null,
+    "attempts": 0
+   },
+   "2p": {
+    "n": 38410,
+    "company_only": 4862,
+    "mean_answers": 33.2052330122364,
+    "mean_hard": null,
+    "attempts": 78165
+   },
+   "3p": {
+    "n": 38410,
+    "company_only": 4407,
+    "mean_answers": 36.93913043478261,
+    "mean_hard": null,
+    "attempts": 175654
+   },
+   "2i": {
+    "n": 38410,
+    "company_only": 8540,
+    "mean_answers": 3.193048685238219,
+    "mean_hard": null,
+    "attempts": 85370
+   },
+   "3i": {
+    "n": 38410,
+    "company_only": 7321,
+    "mean_answers": 1.861364228065608,
+    "mean_hard": null,
+    "attempts": 146177
+   },
+   "2in": {
+    "n": 3841,
+    "company_only": 905,
+    "mean_answers": 21.500911221036187,
+    "mean_hard": null,
+    "attempts": 7209
+   },
+   "3in": {
+    "n": 3841,
+    "company_only": 619,
+    "mean_answers": 4.735485550637855,
+    "mean_hard": null,
+    "attempts": 35719
+   },
+   "inp": {
+    "n": 3841,
+    "company_only": 184,
+    "mean_answers": 33.712054152564434,
+    "mean_hard": null,
+    "attempts": 10615
+   },
+   "pin": {
+    "n": 3841,
+    "company_only": 368,
+    "mean_answers": 32.43035667794845,
+    "mean_hard": null,
+    "attempts": 7591
+   },
+   "pni": {
+    "n": 3841,
+    "company_only": 291,
+    "mean_answers": 19.53970320229107,
+    "mean_hard": null,
+    "attempts": 7375
+   }
+  },
+  "valid": {
+   "1p": {
+    "n": 5476,
+    "company_only": 1068,
+    "mean_answers": 12.79200146092038,
+    "mean_hard": 1.398100803506209,
+    "attempts": 0
+   },
+   "2p": {
+    "n": 5000,
+    "company_only": 623,
+    "mean_answers": 40.7358,
+    "mean_hard": 4.6864,
+    "attempts": 17956
+   },
+   "3p": {
+    "n": 5000,
+    "company_only": 553,
+    "mean_answers": 45.0906,
+    "mean_hard": 6.3242,
+    "attempts": 34035
+   },
+   "2i": {
+    "n": 5000,
+    "company_only": 735,
+    "mean_answers": 6.5532,
+    "mean_hard": 1.4044,
+    "attempts": 58760
+   },
+   "3i": {
+    "n": 5000,
+    "company_only": 657,
+    "mean_answers": 3.838,
+    "mean_hard": 1.3014,
+    "attempts": 86801
+   },
+   "ip": {
+    "n": 5000,
+    "company_only": 177,
+    "mean_answers": 36.721,
+    "mean_hard": 6.336,
+    "attempts": 9470
+   },
+   "pi": {
+    "n": 5000,
+    "company_only": 290,
+    "mean_answers": 23.532,
+    "mean_hard": 2.8212,
+    "attempts": 11593
+   },
+   "2in": {
+    "n": 5000,
+    "company_only": 1014,
+    "mean_answers": 32.1248,
+    "mean_hard": 2.0586,
+    "attempts": 18326
+   },
+   "3in": {
+    "n": 5000,
+    "company_only": 509,
+    "mean_answers": 10.4792,
+    "mean_hard": 1.665,
+    "attempts": 155319
+   },
+   "inp": {
+    "n": 5000,
+    "company_only": 203,
+    "mean_answers": 45.1158,
+    "mean_hard": 4.3958,
+    "attempts": 20409
+   },
+   "pin": {
+    "n": 5000,
+    "company_only": 453,
+    "mean_answers": 43.101,
+    "mean_hard": 4.5132,
+    "attempts": 14609
+   },
+   "pni": {
+    "n": 5000,
+    "company_only": 341,
+    "mean_answers": 30.8696,
+    "mean_hard": 1.9934,
+    "attempts": 17556
+   },
+   "2u": {
+    "n": 5000,
+    "company_only": 1151,
+    "mean_answers": 47.3884,
+    "mean_hard": 2.5844,
+    "attempts": 13009
+   },
+   "up": {
+    "n": 5000,
+    "company_only": 342,
+    "mean_answers": 49.611,
+    "mean_hard": 4.103,
+    "attempts": 19838
+   },
+   "4p": {
+    "n": 5000,
+    "company_only": 343,
+    "mean_answers": 48.6468,
+    "mean_hard": 7.7124,
+    "attempts": 52014
+   },
+   "4i": {
+    "n": 5000,
+    "company_only": 556,
+    "mean_answers": 2.4632,
+    "mean_hard": 1.1868,
+    "attempts": 141080
+   }
+  },
+  "test": {
+   "1p": {
+    "n": 5547,
+    "company_only": 973,
+    "mean_answers": 13.282134487110149,
+    "mean_hard": 1.3884982873625382,
+    "attempts": 0
+   },
+   "2p": {
+    "n": 5000,
+    "company_only": 615,
+    "mean_answers": 41.0888,
+    "mean_hard": 4.6682,
+    "attempts": 18551
+   },
+   "3p": {
+    "n": 5000,
+    "company_only": 549,
+    "mean_answers": 45.9372,
+    "mean_hard": 5.9584,
+    "attempts": 37592
+   },
+   "2i": {
+    "n": 5000,
+    "company_only": 700,
+    "mean_answers": 6.6474,
+    "mean_hard": 1.3638,
+    "attempts": 60180
+   },
+   "3i": {
+    "n": 5000,
+    "company_only": 626,
+    "mean_answers": 4.0992,
+    "mean_hard": 1.3036,
+    "attempts": 83671
+   },
+   "ip": {
+    "n": 5000,
+    "company_only": 141,
+    "mean_answers": 38.5726,
+    "mean_hard": 6.3416,
+    "attempts": 9416
+   },
+   "pi": {
+    "n": 5000,
+    "company_only": 272,
+    "mean_answers": 24.2468,
+    "mean_hard": 2.8922,
+    "attempts": 11629
+   },
+   "2in": {
+    "n": 5000,
+    "company_only": 1036,
+    "mean_answers": 32.9044,
+    "mean_hard": 2.0942,
+    "attempts": 19390
+   },
+   "3in": {
+    "n": 5000,
+    "company_only": 485,
+    "mean_answers": 10.665,
+    "mean_hard": 1.6608,
+    "attempts": 155141
+   },
+   "inp": {
+    "n": 5000,
+    "company_only": 158,
+    "mean_answers": 46.8246,
+    "mean_hard": 4.8868,
+    "attempts": 20625
+   },
+   "pin": {
+    "n": 5000,
+    "company_only": 440,
+    "mean_answers": 43.6582,
+    "mean_hard": 4.42,
+    "attempts": 14679
+   },
+   "pni": {
+    "n": 5000,
+    "company_only": 309,
+    "mean_answers": 31.8666,
+    "mean_hard": 2.0086,
+    "attempts": 17007
+   },
+   "2u": {
+    "n": 5000,
+    "company_only": 1206,
+    "mean_answers": 47.6768,
+    "mean_hard": 2.5784,
+    "attempts": 14055
+   },
+   "up": {
+    "n": 5000,
+    "company_only": 318,
+    "mean_answers": 50.5878,
+    "mean_hard": 4.1136,
+    "attempts": 21328
+   },
+   "4p": {
+    "n": 5000,
+    "company_only": 349,
+    "mean_answers": 49.2504,
+    "mean_hard": 7.0766,
+    "attempts": 56106
+   },
+   "4i": {
+    "n": 5000,
+    "company_only": 508,
+    "mean_answers": 2.7034,
+    "mean_hard": 1.2002,
+    "attempts": 131514
+   }
+  }
+ },
+ "seconds": 855
+}
