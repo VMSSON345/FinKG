@@ -1,6 +1,6 @@
 # FinKG — Hỏi đáp và suy luận logic trên đồ thị tri thức tài chính
 
-FinKG là kho mã nguồn, dữ liệu và kết quả của một khóa luận về hỏi đáp kết hợp suy luận ký hiệu và dự đoán bằng mạng nơ-ron trên đồ thị tri thức tài chính. Nghiên cứu khảo sát ba vấn đề: xây dựng đồ thị có thể truy xuất nguồn, chuyển câu hỏi tự nhiên thành truy vấn logic và đánh giá liệu cơ chế suy luận phân cấp có cải thiện việc tìm đáp án khi đồ thị thiếu cạnh.
+FinKG cung cấp mã nguồn, dữ liệu và kết quả thực nghiệm về hỏi đáp trên đồ thị tri thức tài chính bằng cách kết hợp suy luận ký hiệu với dự đoán bằng mạng nơ-ron. Nghiên cứu khảo sát cách xây dựng đồ thị có thể truy xuất nguồn, chuyển câu hỏi tự nhiên thành truy vấn logic và đánh giá tác động của cơ chế suy luận phân cấp khi đồ thị thiếu cạnh.
 
 *English summary.* This repository contains two financial knowledge graphs derived from U.S. 10-K filings and Vietnamese audited financial statements, the FinLogicQA question sets, and FinKG-QA, a system that maps natural-language questions to executable logical queries. The evaluation covers query accuracy, answer quality against the graphs and their source documents, and the effect of hierarchical reasoning on logical query answering.
 
