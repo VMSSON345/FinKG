@@ -1,0 +1,270 @@
+{
+ "candidate_rows": 504895,
+ "grounded_rows": 309479,
+ "ticker_merges": {
+  "nws": "nwsa",
+  "luk": "jef",
+  "hcn": "well",
+  "wltw": "wtw",
+  "lb": "bbwi",
+  "bhi": "bkr",
+  "googl": "goog",
+  "peak": "doc",
+  "bf.b": "bf-b",
+  "fisv": "fi",
+  "fox": "foxa",
+  "uaa": "ua",
+  "chk": "exe",
+  "brk.b": "brk-b"
+ },
+ "rows_tail_is_own_ticker": 4415,
+ "authority_names_with_legal_form_to_company": 79,
+ "family_fold": {
+  "names_folded": 3491,
+  "keys_without_dominant_family": 1815
+ },
+ "acronym_pairs_with_evidence": 1615,
+ "filer_alias": {
+  "tickers_with_alias": 605,
+  "alias_keys": 660,
+  "ambiguous_keys_dropped": 7
+ },
+ "rows_dropped_relation": {
+  "introduces": 21041
+ },
+ "rows_dropped_relation_grounded": 13335,
+ "regulates_direction": {
+  "rows_kept": 2583,
+  "rows_flipped": 907,
+  "rows_dropped_no_authority": 755
+ },
+ "rows_dropped_generic_or_category": 31145,
+ "rows_dropped_self_loop": 3242,
+ "pre_kcore": {
+  "nodes": 76298,
+  "edges": 155569
+ },
+ "params": {
+  "work": "data/finreflectkg_sub/work",
+  "out": "data/finreflectkg_sub/build",
+  "k": 2,
+  "event_categories": "keep",
+  "no_fuzzy": false,
+  "drop_relations": [
+   "introduces"
+  ],
+  "regulates_direction": "authority"
+ },
+ "rules": {
+  "synonym": 92,
+  "acronym": 275,
+  "filer_name": 417,
+  "fuzzy": 201
+ },
+ "raw_names": 96075,
+ "nodes_before_generic": 83729,
+ "nodes_flagged": {
+  "generic": 1772,
+  "event_category": 204
+ },
+ "final": {
+  "nodes": 14526,
+  "edges": 84939,
+  "relations": 17,
+  "relations_ge300": 16,
+  "filers": 556,
+  "edges_filer_filer": 2097,
+  "edges_company_company": 17822,
+  "edges_with_filer": 0.9372844041017672,
+  "deg_median": 3.0,
+  "deg_max": 758,
+  "rel_counts": {
+   "operates_in": 22597,
+   "depends_on": 16998,
+   "impacted_by": 8524,
+   "produces": 7630,
+   "partners_with": 5248,
+   "subject_to": 4725,
+   "has_stake_in": 4000,
+   "supplies": 3766,
+   "competes_with": 2612,
+   "invests_in": 2365,
+   "regulates": 1750,
+   "announces": 1294,
+   "member_of": 1138,
+   "involved_in": 1021,
+   "impacts": 577,
+   "acquires": 541,
+   "causes_shortage_of": 153
+  },
+  "node_types": {
+   "COMP": 3939,
+   "PRODUCT": 3355,
+   "GPE": 2109,
+   "EVENT": 1165,
+   "LOGISTICS": 1101,
+   "ORG": 795,
+   "RAW_MATERIAL": 714,
+   "ORG_REG": 507,
+   "SECTOR": 437,
+   "FIN_MARKET": 277,
+   "ORG_GOV": 127
+  },
+  "node_families": {
+   "goods": 5186,
+   "company": 4735,
+   "place": 2105,
+   "event": 1162,
+   "authority": 625,
+   "sector": 437,
+   "market": 276
+  },
+  "company_company_by_rel": {
+   "partners_with": 4609,
+   "depends_on": 3918,
+   "has_stake_in": 2764,
+   "competes_with": 2359,
+   "supplies": 1319,
+   "invests_in": 790,
+   "involved_in": 535,
+   "acquires": 415,
+   "subject_to": 398,
+   "operates_in": 190,
+   "impacted_by": 155,
+   "produces": 131,
+   "member_of": 111,
+   "announces": 97,
+   "impacts": 31
+  }
+ },
+ "top_degree": [
+  [
+   "place:united states",
+   758
+  ],
+  [
+   "co:well",
+   626
+  ],
+  [
+   "event:covid-19",
+   553
+  ],
+  [
+   "event:natural disaster",
+   472
+  ],
+  [
+   "market:new york stock exchange",
+   468
+  ],
+  [
+   "place:canada",
+   449
+  ],
+  [
+   "co:aep",
+   447
+  ],
+  [
+   "place:china",
+   446
+  ],
+  [
+   "event:pandemic",
+   420
+  ],
+  [
+   "place:europe",
+   417
+  ],
+  [
+   "place:united kingdom",
+   416
+  ],
+  [
+   "co:ceg",
+   415
+  ],
+  [
+   "co:spg",
+   385
+  ],
+  [
+   "co:psx",
+   384
+  ],
+  [
+   "co:aes",
+   364
+  ],
+  [
+   "co:kkr",
+   355
+  ],
+  [
+   "authority:sec",
+   343
+  ],
+  [
+   "co:vst",
+   341
+  ],
+  [
+   "co:sre",
+   340
+  ],
+  [
+   "co:wec",
+   337
+  ],
+  [
+   "co:dow",
+   331
+  ],
+  [
+   "co:mos",
+   326
+  ],
+  [
+   "co:aig",
+   326
+  ],
+  [
+   "place:north america",
+   324
+  ],
+  [
+   "co:mpc",
+   320
+  ]
+ ],
+ "largest_groups": {
+  "event:russia-ukraine war": 19,
+  "market:nasdaq": 19,
+  "event:covid-19": 14,
+  "market:s&p 500 index": 12,
+  "company:customer": 12,
+  "market:new york stock exchange": 12,
+  "company:jpmorgan chase bank, n.a.": 12,
+  "goods:data center": 12,
+  "place:district of columbia": 12,
+  "company:u.s. bank trust company": 11,
+  "authority:s & p": 11,
+  "company:discovery": 11,
+  "co:kkr": 10,
+  "company:distributor": 10,
+  "co:jpm": 10,
+  "co:bac": 10,
+  "company:healthcare provider": 10,
+  "place:united states": 10,
+  "authority:epa": 10,
+  "company:the bank of new york mellon trust company, n.a.": 9,
+  "authority:nyiso": 9,
+  "company:citibank, n.a.": 9,
+  "company:broker-dealer": 9,
+  "company:deloitte & touche": 9,
+  "authority:u.s. government": 9
+ },
+ "seconds": 86
+}

@@ -1,0 +1,10 @@
+type,role,n,mrr_one_pass,mrr_cross,cross_minus_one_pass,ci_lo,ci_hi,picked_learn0,picked_learn1
+2p,gate,5000,9.972,10.391,0.419,0.057,0.782,K=1;alpha=1;eps=0.001,K=1;alpha=1;eps=0.001
+3p,gate,5000,8.198,8.699,0.501,0.099,0.900,K=1;alpha=1;eps=0.001,K=1;alpha=1;eps=0.1
+ip,gate,5000,15.876,15.876,0.000,0.000,0.000,K=0,K=0
+pi,gate,5000,25.907,26.037,0.130,-0.095,0.356,K=1;alpha=0.25;eps=0.001,K=1;alpha=0.25;eps=0.001
+up-DNF,gate,5000,9.043,9.317,0.275,0.063,0.486,K=3;alpha=0.25;eps=0.1,K=3;alpha=0.25;eps=0.1
+inp,diagnostic,5000,8.127,8.127,0.000,0.000,0.000,K=0,K=0
+pin,diagnostic,5000,7.034,7.714,0.680,0.447,0.919,K=2;alpha=1;eps=0.1,K=1;alpha=1;eps=0.001
+pni,diagnostic,5000,6.549,6.845,0.296,0.138,0.455,K=3;alpha=1;eps=0.1,K=3;alpha=1;eps=0.1
+macro_gate,gate,25000,13.799,14.064,0.265,0.141,0.390,,

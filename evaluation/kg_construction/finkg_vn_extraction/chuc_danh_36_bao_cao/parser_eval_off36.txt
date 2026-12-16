@@ -1,0 +1,10 @@
+relation              gold  pred   tp       P          95% CI       R          95% CI
+holding                  0   111    0   0.000 [0.00, 0.03]     nan [nan, nan]
+subsidiary_of            0    79    0   0.000 [0.00, 0.05]     nan [nan, nan]
+associate_of             0    32    0   0.000 [0.00, 0.11]     nan [nan, nan]
+board_member            36   193   35   0.181 [0.13, 0.24]   0.972 [0.86, 1.00]
+chairman                36    35   35   1.000 [0.90, 1.00]   0.972 [0.86, 1.00]
+ceo                     34    29   27   0.931 [0.78, 0.98]   0.794 [0.63, 0.90]
+auditor              accuracy 0/0
+exchange             accuracy 0/0
+Saved results\finkg_vn\test_eval_off36\parser_eval_off36.json

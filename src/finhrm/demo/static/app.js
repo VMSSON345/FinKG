@@ -1,5 +1,5 @@
 "use strict";
-// FinHRM-KG demo page (D64; UI rewritten 2026-11-08). Plain JS, no external libraries: the page runs offline.
+// FinKG-QA demo page (D64; UI rewritten 2026-11-08). Plain JS, no external libraries: the page runs offline.
 // Strings, relation readings and demo questions are in i18n.js. Talks to the JSON/NDJSON API of server.py.
 
 const $ = (id) => document.getElementById(id);
@@ -54,9 +54,16 @@ const S = {
   ui: "vi", theme: "auto", mode: "think", qlang: "auto", status: null, examples: { en: [], vi: [] },
   run: null, res: null, tab: "answers", node: null, t1Filter: "", t1Limit: 12, stepsOpen: false,
   exLang: "en", exType: "", exQuery: "", historyId: null, evText: "",
+  kg: "finkg", examplesBy: {}, srcs: [],
 };
 
+// Session 76: graph selector. FinKG-VN is offered when the server reports it in /api/status (graphs.finkg_vn).
+const hasVN = () => !!(S.status && S.status.graphs && S.status.graphs.finkg_vn);
+const isVN = () => S.kg === "finkg_vn" && hasVN();
+const kgInfo = () => (isVN() ? S.status.graphs.finkg_vn : (S.status && S.status.kg) || {});
+
 function t(key, vars) {
+  if (isVN() && ((STR[S.ui] && STR[S.ui][key + "_vn"]) ?? STR.vi[key + "_vn"]) != null) key += "_vn";
   let s = (STR[S.ui] && STR[S.ui][key]) ?? STR.vi[key] ?? key;
   if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (vars[k] ?? m));
   return s;
@@ -91,7 +98,8 @@ function ago(ts) {
 }
 
 // DSL syntax highlighting
-const REL_SET = new Set(RELATIONS);
+const REL_SET = new Set([...RELATIONS, ...RELATIONS_VN]);
+const relList = () => (isVN() ? RELATIONS_VN : RELATIONS);
 function hlDsl(src) {
   let out = "";
   for (const m of String(src ?? "").matchAll(/"(?:[^"\\]|\\.)*"|\?[A-Za-z]\w*|[A-Za-z_]\w*|⁻¹|[∃∧∨¬]|\s+|./gu)) {
@@ -119,15 +127,36 @@ async function postJSON(path, body) {
 }
 
 async function loadStatus() {
+  const wasVN = isVN();
   try { S.status = await getJSON("/api/status"); } catch { S.status = null; }
   S.statusLoaded = true;
-  renderStatus();
+  $("kg-pill").classList.toggle("hidden", !hasVN());
+  if (isVN() !== wasVN) applyI18n();            // first status with FinKG-VN selected: graph-specific strings
+  else renderStatus();
 }
 async function loadExamples() {
-  try {
-    const ex = await getJSON("/api/examples");
-    S.examples = Array.isArray(ex) ? { en: ex, vi: [] } : ex;
-  } catch { /* the page still works without examples */ }
+  const norm = (ex) => (Array.isArray(ex) ? { en: ex, vi: [] } : ex);
+  try { S.examplesBy.finkg = norm(await getJSON("/api/examples")); } catch { /* the page still works without examples */ }
+  if (hasVN()) {
+    try { S.examplesBy.finkg_vn = norm(await getJSON("/api/examples?kg=finkg_vn")); } catch { /* idem */ }
+  }
+  S.examples = S.examplesBy[isVN() ? "finkg_vn" : "finkg"] || { en: [], vi: [] };
+}
+// switch the graph; a result on screen belongs to the other graph, so the page goes back home
+function setKg(kg, opts = {}) {
+  if (kg !== "finkg_vn" || !hasVN()) kg = "finkg";
+  const changed = kg !== S.kg;
+  S.kg = kg;
+  store.set("finhrm.demo.kg", kg);
+  $("kg").value = kg;
+  $("qlang-pill").classList.toggle("hidden", isVN());
+  $("dsl-input").placeholder = isVN() ? t("dsl_ph") : '?Y . ∃X : competes_with("Apple", X) ∧ produces(X, Y)';
+  S.examples = S.examplesBy[kg] || { en: [], vi: [] };
+  renderExCount();
+  if (changed) {
+    applyI18n();
+    if (S.run && !opts.keepRun) showHome();
+  }
 }
 
 // ---------------------------------------------------------------- shell rendering
@@ -153,6 +182,7 @@ function applyI18n() {
   if (S.res && S.res.nodes) renderResult();
   else if (S.res && S.res.error) renderError(S.res);
   if (!$("m-examples").classList.contains("hidden")) renderExamples();
+  renderExCount();
   updateTopTitle();
 }
 
@@ -172,22 +202,24 @@ function renderStatus() {
     $("st-kg").textContent = "";
     return;
   }
-  const kg = s.kg || {};
+  const kg = kgInfo();
+  const t2on = s.tier2 && !isVN();
   $("dot-llm").className = "dot " + (s.llm ? "ok" : "bad");
   $("st-llm").textContent = t(s.llm ? "st_llm_ok" : "st_llm_bad");
   $("st-llm").title = kg.llm_model || "";
-  $("dot-t2").className = "dot " + (s.tier2 ? "ok" : "");
-  $("st-t2").textContent = t(s.tier2 ? "st_t2_ok" : "st_t2_off");
-  $("st-t2").title = kg.tier2 || "";
+  $("dot-t2").className = "dot " + (t2on ? "ok" : "");
+  $("st-t2").textContent = t(t2on ? "st_t2_ok" : "st_t2_off");
+  $("st-t2").title = t2on ? t("te_tier2_val") : "";
   $("st-kg").textContent = kg.entities ? t("st_kg", { e: nint(kg.entities), r: kg.relations }) : "";
 }
 
+const suggestions = () => (isVN() ? SUGGEST_VN : SUGGEST[S.ui]);
 function renderSuggest() {
-  $("suggest").innerHTML = SUGGEST[S.ui].map((q, i) => `<button class="sugg" data-sugg="${i}">${icon("spark")}<span>${esc(q)}</span></button>`).join("");
+  $("suggest").innerHTML = suggestions().map((q, i) => `<button class="sugg" data-sugg="${i}">${icon("spark")}<span>${esc(q)}</span></button>`).join("");
 }
 
 function renderRelRef() {
-  $("rel-ref").innerHTML = RELATIONS.map((r) => `<div><span>${r}</span> · a ${esc(relPhrase(r))} b</div>`).join("");
+  $("rel-ref").innerHTML = relList().map((r) => `<div><span>${r}</span> · a ${esc(relPhrase(r))} b</div>`).join("");
 }
 
 function graphVal(kg) {   // D91 status: train / mirror / rule edge counts and the two rule names
@@ -195,12 +227,22 @@ function graphVal(kg) {   // D91 status: train / mirror / rule edge counts and t
 }
 
 function renderAbout() {
-  const kg = (S.status && S.status.kg) || {};
+  const kg = kgInfo();
+  if (isVN()) {
+    const kvv = [[t("te_model"), kg.llm_model || "Qwen3-8B"], [t("te_tier2_model"), t("te_no_tier2")],
+      [t("te_checker"), t("te_on")], [t("te_kg"), kg.entities ? t("te_kg_val", { e: nint(kg.entities), r: kg.relations, d: nint(kg.derived_edges ?? 0) }) : "FinKG-VN"]];
+    $("ab-h").textContent = t("ab_title");
+    $("about-body").innerHTML = `<p>${esc(t("ab_intro"))}</p>
+      <h3>${esc(t("ab_how"))}</h3><ol class="pipeline">${["ab_s1", "ab_s2", "ab_s3", "ab_s4"].map((k) => `<li><span>${esc(t(k))}</span></li>`).join("")}</ol>
+      <h3>${esc(t("ab_limits"))}</h3><ul class="limits">${["ab_l1", "ab_l2", "ab_l3", "ab_l4"].map((k) => `<li>${esc(t(k))}</li>`).join("")}</ul>
+      <h3>${esc(t("ab_system"))}</h3><dl class="kv">${kvv.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>`;
+    return;
+  }
   const kv = [
     [t("te_model"), kg.llm_model || "Qwen3-8B"],
-    [t("te_tier2_model"), kg.tier2 || t("te_off")],
+    [t("te_tier2_model"), kg.tier2 ? t("te_tier2_val") : t("te_off")],
     [t("te_checker"), kg.checker === false ? t("te_off") : t("te_on")],
-    [t("te_kg"), kg.entities ? t("te_kg_val", { e: nint(kg.entities), r: kg.relations, d: nint(kg.derived_edges ?? 0) }) : "FinReflectKG-sub v1"],
+    [t("te_kg"), kg.entities ? t("te_kg_val", { e: nint(kg.entities), r: kg.relations, d: nint(kg.derived_edges ?? 0) }) : "FinKG"],
   ];
   if (isD91()) kv.push([t("te_graph"), graphVal(kg)]);
   const d91 = isD91();
@@ -236,7 +278,8 @@ function addHistory(res) {
   const item = { id: Date.now().toString(36), kind: R.kind, q: R.kind === "ask" ? R.question : (R.question || null),
     dsl: R.kind === "dsl" ? R.dsl : null, qlang: R.qlang || "auto", think: !!R.think, ts: Date.now(),
     n1: res.tier1 ? res.tier1.n : 0 };
-  let h = loadHistory().filter((x) => !(x.kind === item.kind && x.q === item.q && x.dsl === item.dsl && x.think === item.think));
+  if (R.kg === "finkg_vn") item.kg = "finkg_vn";
+  let h = loadHistory().filter((x) => !(x.kind === item.kind && x.q === item.q && x.dsl === item.dsl && x.think === item.think && (x.kg || "finkg") === (item.kg || "finkg")));
   h.unshift(item);
   h = h.slice(0, 40);
   store.set(HKEY, h);
@@ -249,7 +292,7 @@ function renderHistory() {
   $("btn-clear").classList.toggle("hidden", h.length === 0);
   $("history").innerHTML = h.map((x) => `<li><button data-hid="${esc(x.id)}" class="${x.id === S.historyId ? "active" : ""}" title="${esc(x.q || x.dsl)}">
     <span class="h-q">${esc(x.q || x.dsl)}</span>
-    <span class="h-meta"><span class="pip ${x.n1 ? "" : "zero"}"></span>${esc(x.kind === "dsl" ? t("history_dsl") : t(x.think ? "meta_think" : "meta_fast"))} · ${esc(ago(x.ts))}</span></button></li>`).join("");
+    <span class="h-meta"><span class="pip ${x.n1 ? "" : "zero"}"></span>${x.kg === "finkg_vn" ? "FinKG-VN · " : ""}${esc(x.kind === "dsl" ? t("history_dsl") : t(x.think ? "meta_think" : "meta_fast"))} · ${esc(ago(x.ts))}</span></button></li>`).join("");
 }
 
 // ---------------------------------------------------------------- views and composer
@@ -275,7 +318,7 @@ function showHome() {
   placeComposer("home");
   $("q").value = "";
   autoGrow();
-  window.history.replaceState(null, "", location.pathname + (S.ui === "en" ? "?ui=en" : ""));
+  window.history.replaceState(null, "", location.pathname + homeQuery());
   renderHistory();
   updateTopTitle();
   closeNav();
@@ -295,9 +338,19 @@ let timerId = null;
 
 function abortRun() { if (S.run && S.run.ctrl) { try { S.run.ctrl.abort(); } catch { /* already done */ } } }
 
+function homeQuery() {
+  const p = new URLSearchParams();
+  if (S.ui === "en") p.set("ui", "en");
+  if (isVN()) p.set("kg", "finkg_vn");
+  const s = p.toString();
+  return s ? "?" + s : "";
+}
+
 function startRun(r) {
   abortRun();
-  const ids = r.kind === "ask" ? ["lang", "llm", "link", "tier1", "tier2"] : ["link", "tier1", "tier2"];
+  if (isVN()) r.kg = "finkg_vn";
+  let ids = r.kind === "ask" ? ["lang", "llm", "link", "tier1", "tier2"] : ["link", "tier1", "tier2"];
+  if (r.kg === "finkg_vn") ids = ids.filter((x) => x !== "tier2");      // FinKG-VN has no prediction tier
   const now = performance.now();
   S.run = { ...r, seq: ++runSeq, ctrl: new AbortController(), t0: now, t1: null, state: "running", notes: [], memo: false,
     steps: ids.map((id, i) => ({ id, state: i === 0 ? "active" : "pending", t0: i === 0 ? now : null, t1: null, detail: null, sub: [] })) };
@@ -324,6 +377,7 @@ function stopTimer() { if (timerId) clearInterval(timerId); timerId = null; }
 function setUrl(r) {
   const p = new URLSearchParams();
   if (S.ui === "en") p.set("ui", "en");
+  if (r.kg === "finkg_vn") p.set("kg", "finkg_vn");
   if (r.kind === "ask") {
     p.set("q", r.question);
     if (r.qlang && r.qlang !== "auto") p.set("lang", r.qlang);
@@ -343,13 +397,17 @@ function submitAsk(question, opts = {}) {
   startRun({ kind: "ask", question: q, think, qlang });
   $("q").value = "";
   autoGrow();
-  stream("/api/ask_stream", { question: q, lang: qlang, think });
+  const body = { question: q, lang: qlang, think };
+  if (isVN()) body.kg = "finkg_vn";                    // FinKG requests are sent exactly as before
+  stream("/api/ask_stream", body);
 }
 function submitDsl(dsl, question = null) {
   const d = String(dsl || "").trim();
   if (!d) return;
   startRun({ kind: "dsl", dsl: d, question });
-  stream("/api/dsl_stream", { dsl: d, question });
+  const body = { dsl: d, question };
+  if (isVN()) body.kg = "finkg_vn";
+  stream("/api/dsl_stream", body);
 }
 
 async function stream(path, body) {
@@ -562,6 +620,7 @@ function renderResult() {
   if (!res || !res.nodes) return;
   $("run-error").classList.add("hidden");
   $("result").classList.remove("hidden");
+  S.srcs = [];
   renderStats();
   renderTabs();
   renderAnswers();
@@ -577,7 +636,7 @@ function renderStats() {
   const total = R && R.t1 ? (R.t1 - R.t0) / 1000 : null;
   const tiles = [
     ["s-ok", nint(n1), t("stat_t1")],
-    ["s-warn", n2 == null ? "—" : nint(n2), t("stat_t2")],
+    [res.no_tier2 ? "" : "s-warn", n2 == null ? "—" : nint(n2), t("stat_t2")],
     ["", total == null ? "—" : dur(total), t("stat_time")],
     ["", nint((res.links || []).length), t("stat_links")],
   ];
@@ -599,7 +658,19 @@ function renderTabs() {
   for (const id of ["answers", "query", "trace", "tech"]) $("tab-" + id).classList.toggle("hidden", id !== S.tab);
 }
 
+// FinKG-VN edges carry their source (report file and page, or a structured table) instead of a 10-K passage
+function srcBtn(e) {
+  const s = e.source;
+  if (!s) return `<span class="ev-none">${esc(t("ev_none"))}</span>`;
+  const i = S.srcs.push({ ...s, h: e.h, r: e.r, t: e.t }) - 1;
+  const label = s.kind === "structured" ? t("src_struct") : `${t("ev_btn")}${s.report_ticker ? " · " + s.report_ticker : ""}${s.page ? " · tr. " + s.page : ""}`;
+  return `<button class="ev-btn" data-src="${i}" title="${esc(t("ev_btn_tip"))}">${icon("file")}${esc(label)}</button>`;
+}
+function flagTags(e) {
+  return e.below_recall ? `<span class="rule-tag flag-tag" title="${esc(t("flag_below_recall_tip"))}">${esc(t("flag_below_recall"))}</span>` : "";
+}
 function evBtn(e) {
+  if (e.source !== undefined) return flagTags(e) + srcBtn(e);
   if (!e.has_evidence) return `<span class="ev-none">${esc(t("ev_none"))}</span>`;
   return `<button class="ev-btn" data-h="${esc(e.h.entity)}" data-r="${esc(e.r)}" data-t="${esc(e.t.entity)}" data-hn="${esc(e.h.name)}" data-tn="${esc(e.t.name)}" title="${esc(t("ev_btn_tip"))}">${icon("file")}${esc(t("ev_btn"))}</button>`;
 }
@@ -607,7 +678,7 @@ function edgeCore(e) {
   return `<span class="ent" title="${esc(e.h.entity)}">${esc(e.h.name)}</span><span class="rel-arrow" title="${esc(relReading(e.r, false))}"><span class="rel">${esc(relPhrase(e.r))}</span></span><span class="ent" title="${esc(e.t.entity)}">${esc(e.t.name)}</span>`;
 }
 // D91: version of the server's graph ("d91": merged graph with mirror edges; anything else = legacy, nothing extra drawn)
-const isD91 = () => !!(S.status && S.status.kg && S.status.kg.version === "d91");
+const isD91 = () => !isVN() && !!(S.status && S.status.kg && S.status.kg.version === "d91");
 function mirrorTag(e) {
   const m = e.axiom === "symmetric" ? t("mirror_sym") : t("mirror_inv", { r: e.axiom_pair ? e.axiom_pair[0] : e.source.r });
   return `<span class="rule-tag mirror-tag" title="${esc(t("mirror_tip"))}">${esc(m)}</span>`;
@@ -622,7 +693,8 @@ function edgeHtml(e) {
     const body = (e.body || []).map((b) => b.kind === "mirror"
       ? `<div class="edge">${edgeCore(b)}${mirrorTag(b)}</div>${mirrorSource(b)}`
       : `<div class="edge">${edgeCore(b)}${evBtn(b)}</div>`).join("");
-    return `<div class="edge rule">${edgeCore(e)}<span class="rule-tag" title="${esc(e.rule_text || "")}">${esc(t("rule_by", { r: e.rule }))}</span></div><div class="rule-body"><span class="because">${esc(t("rule_because"))}</span>${body}</div>`;
+    const rt = (S.ui === "en" && e.rule_text_en) || e.rule_text || "";
+    return `<div class="edge rule">${edgeCore(e)}<span class="rule-tag" title="${esc(rt)}">${esc(t("rule_by", { r: e.rule }))}</span></div><div class="rule-body"><span class="because">${esc(t("rule_because"))}</span>${body}</div>`;
   }
   return `<div class="edge">${edgeCore(e)}${evBtn(e)}</div>`;
 }
@@ -654,13 +726,13 @@ function renderAnswers() {
   let h = fixNote(res);
   h += low.length ? `<div class="warnmsg">${icon("alert")}${esc(t("ans_lowlink", { x: low.map((l) => `“${l.mention}” → ${l.name} (${nf(l.score, 0)})`).join("; ") }))}</div>` : "";
   h += `<section class="sect ok"><div class="sect-head"><span class="sect-ic">${icon("shield")}</span><h2>${esc(t("t1_title"))}</h2><span class="badge b-ok">${nint(t1.n)}</span></div>
-    <p class="sect-note">${esc(t(isD91() ? "t1_note_d91" : "t1_note"))}</p>`;
+    <p class="sect-note">${esc(t(isD91() ? "t1_note_d91" : "t1_note"))}</p>`;      // FinKG-VN: t1_note_vn
   if (!t1.n) h += `<div class="empty-card">${esc(t("t1_empty"))}</div>`;
   else {
     if (t1.shown.length > 6) h += `<div class="filter-row"><label class="search">${icon("search")}<input id="t1-filter" type="search" placeholder="${esc(t("t1_filter"))}" value="${esc(S.t1Filter)}"></label></div>`;
     h += `<div id="t1-body"></div>`;
   }
-  h += `</section><section class="sect pred"><div class="sect-head"><span class="sect-ic">${icon("spark")}</span><h2>${esc(t("t2_title"))}</h2><span class="badge b-warn">${esc(t("t2_badge"))}</span></div>`;
+  h += `</section><section class="sect pred"><div class="sect-head"><span class="sect-ic">${icon("spark")}</span><h2>${esc(t("t2_title"))}</h2>${res.no_tier2 ? "" : `<span class="badge b-warn">${esc(t("t2_badge"))}</span>`}</div>`;
   if (!t2) h += `<div class="empty-card">${esc(t("t2_off"))}</div>`;
   else {
     const max = Math.max(1e-9, ...t2.top.map((e) => e.score));
@@ -776,8 +848,13 @@ function drawGraph(nodes) {
       if (under) s += `<text class="nsub" x="${p.x + W / 2}" y="${p.y + H / 2 + 36}" text-anchor="middle">${under}</text>`;
     } else {
       s += `<rect x="${p.x}" y="${p.y}" width="${W}" height="${H}" rx="10"/>`;
-      const title = nodeName(n);
-      s += `<text class="ntitle" x="${p.x + 12}" y="${p.y + 22}">${esc(title.length > 24 ? title.slice(0, 23) + "…" : title)}</text>`;
+      const full = nodeName(n);
+      // a long company name loses its legal form first ("Công ty Cổ phần - Tổng Công ty Nước ..." -> "Nước ..."),
+      // so the box keeps the part that identifies the company; the full name stays in the tooltip
+      let title = full;
+      const legal = /^(công ty cổ phần|công ty tnhh( mtv| một thành viên)?|tổng công ty|ctcp)\s*[-–]?\s*/i;
+      while (title.length > 24 && legal.test(title)) title = title.replace(legal, "");
+      s += `<title>${esc(full)}</title><text class="ntitle" x="${p.x + 12}" y="${p.y + 22}">${esc(title.length > 24 ? title.slice(0, 23) + "…" : title)}</text>`;
       let sub;
       if (n.op === "anchor") sub = FAMILY[S.ui][n.anchor.family] || n.anchor.family;
       else {
@@ -810,6 +887,11 @@ function selectNode(j) {
   else {
     const t1 = (n.tier1_top || []).map((e) => `<li><span class="nm" title="${esc(e.entity)}">${esc(e.name)}</span>${famTag(e.family)}</li>`).join("") || `<li class="empty">${esc(t("tr_empty"))}</li>`;
     const more = n.tier1_size > 10 ? `<li class="more">${esc(t("tr_more", { n: nint(n.tier1_size - 10) }))}</li>` : "";
+    if (res.no_tier2) {          // FinKG-VN: one column (symbolic tier only)
+      h += `<div><h4>${esc(t("tr_t1", { n: nint(n.tier1_size) }))}</h4><ul class="mini">${t1}${more}</ul></div>`;
+      $("node-panel").innerHTML = h;
+      return;
+    }
     const top = n.tier2_top || [];
     const max = Math.max(1e-9, ...top.map((e) => e.score));
     const t2 = top.length ? top.map((e) => `<li><span class="nm" title="${esc(e.entity)}">${esc(e.name)}</span>${meter(e.score / max, e.score.toFixed(3), "brand")}</li>`).join("")
@@ -839,10 +921,10 @@ function renderTech() {
       ? `<ul class="fix-list">${df.flips.map((x) => `<li><span class="mono">${esc(x.rel)}</span>: ${esc(x.before)} → ${esc(x.after)} <span class="muted">· ${esc(JSON.stringify(x.position))}</span></li>`).join("")}</ul>`
       : `<p class="muted" style="margin:0">${esc(t("te_fix_none"))}</p>`);
   }
-  const kg = (S.status && S.status.kg) || {};
+  const kg = kgInfo();
   const kv = [
     [t("te_model"), kg.llm_model || "—"],
-    [t("te_tier2_model"), kg.tier2 || t("te_off")],
+    [t("te_tier2_model"), res.no_tier2 ? t("te_no_tier2") : (kg.tier2 ? t("te_tier2_val") : t("te_off"))],
     [t("te_checker"), kg.checker === false ? t("te_off") : t("te_on")],
     [t("te_kg"), kg.entities ? t("te_kg_val", { e: nint(kg.entities), r: kg.relations, d: nint(kg.derived_edges ?? 0) }) : "—"],
   ];
@@ -853,15 +935,41 @@ function renderTech() {
 }
 
 // ---------------------------------------------------------------- evidence drawer
+// a name that does not occur in the passage falls back to a shorter form: legal suffix dropped ("Apple Inc." ->
+// "Apple"), then the first or the last word ("Walt Disney Company (The)" -> "Disney")
+function nameInText(text, nm) {
+  const low = text.toLowerCase();
+  const has = (x) => x.length > 3 && low.includes(x.toLowerCase());
+  if (!nm || low.includes(nm.toLowerCase())) return nm;
+  const short = nm.replace(/\s*\((the|class [a-c])\)/gi, "")
+    .replace(/[,.]?\s+(inc|incorporated|corp|corporation|company|co|ltd|plc|holdings|group)\.?$/i, "").trim();
+  if (short !== nm && has(short)) return short;
+  const words = short.split(/\s+/);
+  return [words[0], words[words.length - 1]].find(has) || nm;
+}
 function highlight(text, names) {
   let out = esc(text);
   [...new Set(names.filter((x) => x && x.length > 1))].sort((a, b) => b.length - a.length).forEach((nm, i) => {
-    const re = new RegExp(esc(nm).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+    const re = new RegExp("(?<![A-Za-z0-9])" + esc(nm).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![A-Za-z0-9])", "gi");
     out = out.replace(re, (m) => `<mark class="${i % 2 ? "t" : ""}">${m}</mark>`);
   });
   return out;
 }
+function openSource(s) {           // FinKG-VN: no passage, the edge's source fields only
+  $("ev-edge").innerHTML = `<span class="ent">${esc(s.h.name)}</span><span class="rel-arrow"><span class="rel">${esc(relPhrase(s.r))}</span></span><span class="ent">${esc(s.t.name)}</span>`;
+  $("ev-read").innerHTML = `<span class="mono">${esc(s.r)}</span> · ${esc(relReading(s.r, false))}`;
+  const meta = [["ev_doc", s.doc], ["ev_page", s.page], ["ev_report", s.report_ticker], ["ev_year", s.year],
+    ["ev_fy", s.fy_end], ["ev_raw_name", s.raw_name], ["ev_raw_title", s.raw_title], ["ev_pct", s.ownership_pct],
+    ["ev_vote", s.voting_pct], ["ev_tier", s.tier],
+    ["ev_flags", (s.flags || []).map((f) => (FLAG_LABEL[S.ui] && FLAG_LABEL[S.ui][f]) || f).join("; ")], ["ev_edge_id", s.edge_id]];
+  $("ev-meta").innerHTML = meta.filter(([, v]) => v != null && v !== "").map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`).join("");
+  $("ev-text").textContent = t(s.kind === "structured" ? "ev_vn_struct" : "ev_vn_note");
+  S.evText = s.doc ? `${s.doc}${s.page ? ` (trang ${s.page})` : ""}` : "";
+  openLayer("drawer");
+}
+
 async function openEvidence(d) {
+  if (d.src != null) return openSource(S.srcs[+d.src]);
   $("ev-edge").innerHTML = `<span class="ent">${esc(d.hn)}</span><span class="rel-arrow"><span class="rel">${esc(relPhrase(d.r))}</span></span><span class="ent">${esc(d.tn)}</span>`;
   $("ev-read").innerHTML = `<span class="mono">${esc(d.r)}</span> · ${esc(relReading(d.r, false))}`;
   $("ev-meta").innerHTML = "";
@@ -875,13 +983,21 @@ async function openEvidence(d) {
   $("ev-meta").innerHTML = meta.filter(([, v]) => v != null && v !== "").map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`).join("");
   const nm = (x) => x.split(":").slice(1).join(":");
   S.evText = ev.chunk_text || "";
-  $("ev-text").innerHTML = highlight(S.evText, [nm(d.h), nm(d.t), d.hn, d.tn]);
+  $("ev-text").innerHTML = highlight(S.evText, [nm(d.h), nm(d.t), d.hn, d.tn].map((x) => nameInText(S.evText, x)));
 }
 
 // ---------------------------------------------------------------- examples and DSL editor
+// On FinKG the English list is the measured test set, so it is the default tab whatever the interface language;
+// the Vietnamese list opens first only when it is the only one (FinKG-VN) or the question language is set to Vietnamese.
+const exCount = (lang) => (S.examples[lang] || []).reduce((a, g) => a + g.items.length, 0);
+const defaultExLang = () => (exCount("vi") > 0 && (!exCount("en") || S.qlang === "vi") ? "vi" : "en");
+function renderExCount() {
+  const el = document.querySelector('[data-i18n="browse_examples"]');
+  const n = exCount(defaultExLang());
+  if (el) el.textContent = n ? t("browse_examples", { n }) : t("examples");
+}
 function openExamples() {
-  const hasVi = (S.examples.vi || []).length > 0;
-  S.exLang = hasVi && (S.qlang === "vi" || (S.qlang === "auto" && S.ui === "vi")) ? "vi" : "en";
+  S.exLang = defaultExLang();
   S.exType = "";
   S.exQuery = "";
   $("ex-search").value = "";
@@ -891,12 +1007,13 @@ function openExamples() {
 }
 function renderExamples() {
   const hasVi = (S.examples.vi || []).length > 0;
-  $("ex-lang").classList.toggle("hidden", !hasVi);
+  $("ex-lang").classList.toggle("hidden", !hasVi || !(S.examples.en || []).length);
   setSeg("ex-lang", S.exLang);
   const groups = S.examples[S.exLang] || [];
   $("ex-types").innerHTML = [`<button data-type="" aria-pressed="${!S.exType}">${esc(t("ex_all"))}</button>`,
     ...groups.map((g) => `<button data-type="${esc(g.type)}" aria-pressed="${S.exType === g.type}">${esc(g.type)} · ${esc(QTYPE[S.ui][g.type] || "")}</button>`)].join("");
-  $("ex-note").textContent = t(S.exLang === "vi" ? "ex_note_vi" : "ex_note_en");
+  $("ex-note").textContent = t(S.exLang === "vi" ? "ex_note_vi" : (kgInfo().examples_en === "dev" ? "ex_note_en_dev" : "ex_note_en"));
+  $("ex-search").placeholder = t("ex_search", { n: exCount(S.exLang) });
   const q = S.exQuery.trim().toLowerCase();
   const items = groups.filter((g) => !S.exType || g.type === S.exType)
     .flatMap((g) => g.items.map((it) => ({ ...it, type: g.type })))
@@ -982,7 +1099,12 @@ function wire() {
     store.set("finhrm.demo.ui", S.ui);
     applyI18n();
     if (S.run) setUrl(S.run);
-    else window.history.replaceState(null, "", location.pathname + (S.ui === "en" ? "?ui=en" : ""));
+    else window.history.replaceState(null, "", location.pathname + homeQuery());
+  });
+  $("kg").addEventListener("change", () => {
+    setKg($("kg").value);
+    if (!S.run) window.history.replaceState(null, "", location.pathname + homeQuery());
+    loadExamples();
   });
   $("btn-theme").addEventListener("click", () => {
     S.theme = { auto: "light", light: "dark", dark: "auto" }[S.theme];
@@ -1002,12 +1124,13 @@ function wire() {
     if (!b) return;
     const x = loadHistory().find((y) => y.id === b.dataset.hid);
     if (!x) return;
+    setKg(x.kg || "finkg", { keepRun: true });
     if (x.kind === "ask") submitAsk(x.q, { think: x.think, lang: x.qlang });
     else submitDsl(x.dsl, x.q);
   });
   $("suggest").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-sugg]");
-    if (b) submitAsk(SUGGEST[S.ui][+b.dataset.sugg]);
+    if (b) submitAsk(suggestions()[+b.dataset.sugg]);
   });
   $("tabs").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-tab]");
@@ -1091,6 +1214,8 @@ async function init() {
   const u = new URLSearchParams(location.search);
   if (["vi", "en"].includes(u.get("ui"))) S.ui = u.get("ui");
   if (["vi", "en", "auto"].includes(u.get("lang"))) S.qlang = u.get("lang");
+  const wantKg = ["finkg", "finkg_vn"].includes(u.get("kg")) ? u.get("kg")
+    : (u.get("q") || u.get("dsl") || u.get("qid") ? "finkg" : store.get("finhrm.demo.kg", "finkg"));
   if (u.get("think") === "0") S.mode = "fast";
   if (u.get("think") === "1") S.mode = "think";
   if (!["vi", "en"].includes(S.ui)) S.ui = "vi";
@@ -1103,7 +1228,9 @@ async function init() {
   placeComposer("home");
   wire();
   applyI18n();
-  await Promise.all([loadStatus(), loadExamples()]);
+  await loadStatus();
+  await loadExamples();                    // after the status: it says whether FinKG-VN exists
+  setKg(wantKg, { keepRun: true });
   renderAbout();
   // deep links: ?q=<question>, ?qid=<FinLogicQA id>[&mode=gold], ?dsl=<DSL>[&qtext=], with ?lang=, ?think=0, ?ui=en
   const lang = S.qlang === "en" ? "en" : S.qlang === "vi" ? "vi" : (S.ui === "en" || !(S.examples.vi || []).length ? "en" : "vi");

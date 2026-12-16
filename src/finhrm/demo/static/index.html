@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>FinHRM-KG · Hỏi đáp tài chính có dẫn chứng</title>
+<title>FinKG-QA · Hỏi đáp tài chính có dẫn chứng</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5bea'/%3E%3Cpath d='M9 22l7-12 7 12' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='10' r='2.6' fill='white'/%3E%3Ccircle cx='9' cy='22' r='2.6' fill='white'/%3E%3Ccircle cx='23' cy='22' r='2.6' fill='white'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/static/style.css">
 </head>
@@ -14,7 +14,7 @@
     <div class="sb-brand">
       <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M9 22l7-12 7 12"/><circle cx="16" cy="10" r="2.6"/><circle cx="9" cy="22" r="2.6"/><circle cx="23" cy="22" r="2.6"/></svg></span>
       <div>
-        <div class="brand-name">FinHRM-KG</div>
+        <div class="brand-name">FinKG-QA</div>
         <div class="brand-tag" data-i18n="brand_tag"></div>
       </div>
     </div>
@@ -103,7 +103,10 @@
         <button data-v="think" role="radio"><i data-icon="spark"></i><span data-i18n="mode_think"></span></button>
         <button data-v="fast" role="radio"><i data-icon="bolt"></i><span data-i18n="mode_fast"></span></button>
       </div>
-      <label class="select-pill" data-i18n-title="qlang_tip"><i data-icon="globe"></i>
+      <label class="select-pill hidden" id="kg-pill" data-i18n-title="kg_tip"><i data-icon="nodes"></i>
+        <select id="kg" data-i18n-aria="kg_label"><option value="finkg" data-i18n="kg_finkg"></option><option value="finkg_vn" data-i18n="kg_finkg_vn"></option></select>
+      </label>
+      <label class="select-pill" id="qlang-pill" data-i18n-title="qlang_tip"><i data-icon="globe"></i>
         <select id="qlang"><option value="auto" data-i18n="qlang_auto"></option><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
       </label>
     </div>

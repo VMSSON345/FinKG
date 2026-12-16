@@ -1,0 +1,80 @@
+{
+ "new_edges": 237,
+ "new_nodes": [
+  "sector:HNX:Công nghiệp",
+  "sector:HNX:DỊCH VỤ TIÊU DÙNG",
+  "sector:HNX:Hoạt động chuyên môn, khoa học và công nghệ;hành chính và dịch vụ hỗ trợ",
+  "sector:HNX:Hoạt động kinh doanh bất động sản",
+  "sector:HNX:Khai khoáng và Dầu khí",
+  "sector:HNX:Nông nghiệp, Lâm nghiệp và Thủy sản",
+  "sector:HNX:Thông tin, truyền thông và các hoạt động khác",
+  "sector:HNX:Thương mại và dịch vụ lưu trú, ăn uống",
+  "sector:HNX:Tài chính",
+  "sector:HNX:VIỄN THÔNG",
+  "sector:HNX:Vận tải kho bãi",
+  "sector:HNX:Xây dựng",
+  "sector:HNX:Y tế"
+ ],
+ "skipped": {
+  "not_hnx_in_listing_2024": 94,
+  "hnx_no_value": 16
+ },
+ "hnx_rows_in_source": 299,
+ "population": 604,
+ "tickers_with_sector_before": 257,
+ "by_sector": {
+  "sector:HNX:Công nghiệp": 83,
+  "sector:HNX:Xây dựng": 37,
+  "sector:HNX:Thương mại và dịch vụ lưu trú, ăn uống": 29,
+  "sector:HNX:Vận tải kho bãi": 19,
+  "sector:HNX:Khai khoáng và Dầu khí": 18,
+  "sector:HNX:Thông tin, truyền thông và các hoạt động khác": 15,
+  "sector:HNX:Tài chính": 13,
+  "sector:HNX:Hoạt động chuyên môn, khoa học và công nghệ;hành chính và dịch vụ hỗ trợ": 8,
+  "sector:HNX:Hoạt động kinh doanh bất động sản": 7,
+  "sector:HNX:Y tế": 5,
+  "sector:HNX:DỊCH VỤ TIÊU DÙNG": 1,
+  "sector:HNX:VIỄN THÔNG": 1,
+  "sector:HNX:Nông nghiệp, Lâm nghiệp và Thủy sản": 1
+ },
+ "by_layer": {
+  "ext": 213,
+  "core": 24
+ },
+ "source": "data/external/vn_listing/raw/hnx_ListSearch_Datas_20261110.json",
+ "flags": "label_after_snapshot;sector_scheme:hnx",
+ "files": [
+  {
+   "file": "data/finkg_vn/v1/graph/edges.tsv",
+   "sha256_before": "2fe8465106b12649861f0e25e12c49c6d829f8d0aed40aff0a4c0b706d4bc06b",
+   "bytes_before": 1781799,
+   "sha256_after": "e69a125370697b17e27b22acacff1c80f531b8f52ad82b383a0be3a35bc4427f",
+   "bytes_after": 1838193,
+   "rows_after": 6872
+  },
+  {
+   "file": "data/finkg_vn/v1/graph/nodes.tsv",
+   "sha256_before": "60a8f23e3f64ec0034529d35e9df1da493f9613eef276b2f0e53304102411193",
+   "bytes_before": 361120,
+   "sha256_after": "9e1ede028e381843df649b563053a4daf509bbc8343252dac5834a8def4c6c5f",
+   "bytes_after": 362274,
+   "rows_after": 4839
+  },
+  {
+   "file": "data/finkg_vn/v1/graph_3y/edges.tsv",
+   "sha256_before": "df5e48e867f7b2dda5fd7ab17627c016d7b3914fa02825f0079d16bcb2afb471",
+   "bytes_before": 4843356,
+   "sha256_after": "a032a6ebc04815cb0bb283caea0bb8225a99358cae04228269c422071dd39331",
+   "bytes_after": 4900722,
+   "rows_after": 17326
+  },
+  {
+   "file": "data/finkg_vn/v1/graph_3y/nodes.tsv",
+   "sha256_before": "2441e46d2a3ea2853105e004b35a5b69fb01304438fdb25ff296ae3562a33990",
+   "bytes_before": 509222,
+   "sha256_after": "00be45320f3b5f8706c7b0ed1a3e8be250ce13ab625d58e8a3e8ecec21411896",
+   "bytes_after": 510441,
+   "rows_after": 5888
+  }
+ ]
+}

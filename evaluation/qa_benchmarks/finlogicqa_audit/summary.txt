@@ -1,0 +1,19 @@
+FinKG: n=39 lech=2 mo_ho=1 ti_le_lech=0.051 [0.014; 0.169]  lech+mo_ho=0.077 [0.027; 0.203]
+FinKG-VN: n=33 lech=0 mo_ho=0 ti_le_lech=0.000 [0.000; 0.104]  lech+mo_ho=0.000 [0.000; 0.104]
+gop: n=72 lech=2 mo_ho=1 ti_le_lech=0.028 [0.008; 0.096]  lech+mo_ho=0.042 [0.014; 0.115]
+lech qids ['d78-1p#426', 'd78-3i#415'] mo_ho ['d78-3p#379']
+== du 156
+  em_merged: new 0.846 kbb 0.731 diff +0.115 [+0.045; +0.186] n=156
+  em_strict: new 0.705 kbb 0.679 diff +0.026 [-0.058; +0.115] n=156
+  exec: new 0.872 kbb 0.731 diff +0.141 [+0.071; +0.212] n=156
+  f1_tier1: new 0.743 kbb 0.670 diff +0.073 [+0.024; +0.125] n=156
+== bo lech
+  em_merged: new 0.845 kbb 0.735 diff +0.110 [+0.040; +0.181] n=154
+  em_strict: new 0.710 kbb 0.684 diff +0.026 [-0.057; +0.107] n=154
+  exec: new 0.871 kbb 0.735 diff +0.136 [+0.066; +0.203] n=154
+  f1_tier1: new 0.742 kbb 0.673 diff +0.069 [+0.020; +0.117] n=154
+== bo lech + mo ho
+  em_merged: new 0.844 kbb 0.737 diff +0.107 [+0.036; +0.179] n=153
+  em_strict: new 0.713 kbb 0.685 diff +0.028 [-0.055; +0.112] n=153
+  exec: new 0.870 kbb 0.737 diff +0.133 [+0.063; +0.205] n=153
+  f1_tier1: new 0.740 kbb 0.674 diff +0.066 [+0.016; +0.117] n=153

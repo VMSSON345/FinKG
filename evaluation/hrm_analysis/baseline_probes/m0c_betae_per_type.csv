@@ -1,0 +1,10 @@
+type,n,mrr_one_pass,mrr_cross,diff,ci_lo,ci_hi,sym_diff,neural_diff,point_fold0,point_fold1
+1p,5000,38.615,39.379,0.764,0.215,1.302,0.424,0.764,neural;K=3;beta=0.25,neural;K=3;beta=0.25
+2p,5000,9.972,10.141,0.169,-0.106,0.436,0.169,0.087,symbolic;K=1;beta=0.25,symbolic;K=3;beta=0.25
+3p,5000,8.198,9.124,0.926,0.446,1.388,1.119,0.942,symbolic;K=3;beta=1,neural;K=3;beta=1
+2i,5000,33.343,33.626,0.283,-0.084,0.667,0.443,0.294,symbolic;K=3;beta=0.25,neural;K=3;beta=0.25
+3i,5000,50.739,50.731,-0.008,-0.293,0.259,-0.008,-0.046,symbolic;K=3;beta=0.25,symbolic;K=1;beta=0.25
+ip,5000,15.876,15.987,0.110,-0.157,0.381,0.110,0.000,symbolic;K=3;beta=0.25,symbolic;K=1;beta=0.25
+pi,5000,25.907,26.201,0.294,-0.023,0.624,0.567,0.307,symbolic;K=3;beta=0.25,neural;K=1;beta=0.25
+2u-DNF,5000,9.852,10.589,0.737,0.401,1.084,0.651,0.737,neural;K=3;beta=0.25,neural;K=3;beta=0.5
+up-DNF,5000,9.043,9.339,0.297,0.077,0.519,0.297,0.110,symbolic;K=1;beta=0.25,symbolic;K=1;beta=0.25

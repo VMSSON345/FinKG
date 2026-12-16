@@ -15,6 +15,10 @@
 
 Engine calls are serialised with a lock (one GPU model). Results of /api/ask(_stream) are cached in memory per
 question.
+
+Session 76: optional extra graphs (`graphs={"finkg_vn": {"engine", "examples", "info"}}`). A request picks one with
+`"kg"` in the POST body or `?kg=` on GET /api/examples and /api/evidence; no `kg` (or an unknown one) is the default
+FinKG engine, so every FinKG request and response is unchanged. /api/status adds `graphs: {name: info}`.
 """
 
 from __future__ import annotations
@@ -30,9 +34,16 @@ from urllib.parse import parse_qs, urlparse
 STATIC = Path(__file__).resolve().parent / "static"
 
 
-def make_handler(engine, examples: list[dict], kg_info: dict):
+def make_handler(engine, examples: list[dict], kg_info: dict, graphs: dict | None = None):
     lock = threading.Lock()
     memo: dict[str, dict] = {}
+    graphs = graphs or {}
+    default_engine = engine
+
+    def pick(name) -> tuple[object, str]:
+        """(engine, memo-key prefix) of the graph `name`; the default FinKG engine keeps the old (empty) prefix."""
+        g = graphs.get(str(name or ""))
+        return (g["engine"], f"{name}\t") if g else (default_engine, "")
 
     class Handler(BaseHTTPRequestHandler):
         server_version = "FinHRM-demo/0.1"
@@ -61,11 +72,17 @@ def make_handler(engine, examples: list[dict], kg_info: dict):
                     return self._json({"error": "not found"}, 404)
                 return self._file(f)
             if u.path == "/api/status":
-                return self._json({"llm": engine.llm_status(), "tier2": engine.tier2 is not None, "kg": kg_info})
+                st = {"llm": engine.llm_status(), "tier2": engine.tier2 is not None, "kg": kg_info}
+                if graphs:
+                    st["graphs"] = {n: g["info"] for n, g in graphs.items()}
+                return self._json(st)
+            q = parse_qs(u.query)
+            g = graphs.get(q.get("kg", [""])[0])
             if u.path == "/api/examples":
-                return self._json(examples)
+                return self._json(g["examples"] if g else examples)
             if u.path == "/api/evidence":
-                q = parse_qs(u.query)
+                if g:                    # FinKG-VN keeps no passage: the source (file, page) is in each edge
+                    return self._json({"error": "no passage for this graph"}, 404)
                 ev = engine.kg.evidence(q.get("h", [""])[0], q.get("r", [""])[0], q.get("t", [""])[0])
                 return self._json(ev if ev else {"error": "no evidence for this edge"}, 200 if ev else 404)
             return self._json({"error": "not found"}, 404)
@@ -79,6 +96,7 @@ def make_handler(engine, examples: list[dict], kg_info: dict):
                 return self._json({"error": "bad request"}, 400)
             if u.path in ("/api/ask_stream", "/api/dsl_stream"):
                 return self._stream(u.path, body)
+            engine, prefix = pick(body.get("kg"))
             try:
                 if u.path == "/api/ask":
                     q = str(body.get("question", "")).strip()
@@ -86,7 +104,7 @@ def make_handler(engine, examples: list[dict], kg_info: dict):
                         return self._json({"error": "empty question"}, 400)
                     lang = engine.resolve_lang(q, str(body.get("lang", "auto")))
                     think = bool(body.get("think", True))
-                    key = f"{lang}\t{int(think)}\t{q}"
+                    key = f"{prefix}{lang}\t{int(think)}\t{q}"
                     if key not in memo:
                         with lock:
                             memo[key] = engine.ask(q, lang, think)
@@ -106,13 +124,14 @@ def make_handler(engine, examples: list[dict], kg_info: dict):
 
         def _stream(self, path: str, body: dict) -> None:
             ask = path == "/api/ask_stream"
+            engine, prefix = pick(body.get("kg"))
             if ask:
                 q = str(body.get("question", "")).strip()
                 if not q:
                     return self._json({"error": "empty question"}, 400)
                 lang = engine.resolve_lang(q, str(body.get("lang", "auto")))
                 think = bool(body.get("think", True))
-                key = f"{lang}\t{int(think)}\t{q}"
+                key = f"{prefix}{lang}\t{int(think)}\t{q}"
             else:
                 text = str(body.get("dsl", "")).strip()
                 if not text:
@@ -164,7 +183,8 @@ def make_handler(engine, examples: list[dict], kg_info: dict):
     return Handler
 
 
-def serve(engine, examples: list[dict], kg_info: dict, host: str = "0.0.0.0", port: int = 8000) -> None:
-    httpd = ThreadingHTTPServer((host, port), make_handler(engine, examples, kg_info))
+def serve(engine, examples: list[dict], kg_info: dict, host: str = "0.0.0.0", port: int = 8000,
+          graphs: dict | None = None) -> None:
+    httpd = ThreadingHTTPServer((host, port), make_handler(engine, examples, kg_info, graphs))
     print(f"FinHRM-KG demo on http://{host}:{port}", flush=True)
     httpd.serve_forever()

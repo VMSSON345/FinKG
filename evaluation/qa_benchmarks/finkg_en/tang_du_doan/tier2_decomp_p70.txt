@@ -1,0 +1,11 @@
+n 156
+n_hard per question: Counter({1: 67, 2: 44, 5: 20, 3: 18, 4: 7})
+median n_gold 22.0 median n_hard 2.0
+questions with >=1 hard hit in top10: 40
+total hard hits 60 of 607 | extras that are easy gold 22
+macro f1 tier1 0.743 two 0.596 keep-correct-extras 0.825
+hit>0 40 mean f1_t1 0.616 -> two 0.524
+hit=0 116 mean f1_t1 0.786 -> two 0.621
+questions where two-tier F1 > tier1 F1: 19 | lower: 130
+tier1 empty: 17 of which valid 16 with a hard hit 8
+total extras 1550 correct 82

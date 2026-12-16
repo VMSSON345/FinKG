@@ -1,0 +1,12 @@
+type,n,mrr_one_pass,mrr_cross,diff,ci_lo,ci_hi,sym_diff,neural_diff,point_fold0,point_fold1
+1p,5000,38.615,39.379,0.764,0.215,1.302,0.424,0.764,neural;K=3;beta=0.25,neural;K=3;beta=0.25
+2p,1416,4.159,4.167,0.007,-0.375,0.378,-0.044,0.002,symbolic;K=3;beta=0.25,neural;K=1;beta=0.25
+3p,2262,3.812,3.770,-0.042,-0.256,0.170,-0.018,-0.042,neural;K=3;beta=0.25,one-pass
+4p,3755,4.643,4.339,-0.305,-0.548,-0.074,-0.305,0.000,one-pass,symbolic;K=3;beta=0.5
+2i,5000,4.779,5.914,1.135,0.908,1.380,1.135,0.881,symbolic;K=3;beta=1,symbolic;K=3;beta=1
+3i,5000,9.043,10.058,1.015,0.763,1.284,1.015,0.707,symbolic;K=3;beta=1,symbolic;K=3;beta=1
+4i,5000,18.387,19.809,1.422,1.123,1.743,1.422,0.551,symbolic;K=3;beta=1,symbolic;K=3;beta=1
+ip,776,11.659,11.466,-0.192,-0.724,0.354,-0.074,-0.119,symbolic;K=3;beta=0.25,neural;K=3;beta=0.25
+pi,2113,6.062,6.357,0.295,0.017,0.583,0.323,0.295,neural;K=1;beta=1,neural;K=3;beta=0.5
+2u-DNF,5000,24.145,24.145,0.000,0.000,0.000,0.000,0.000,one-pass,one-pass
+up-DNF,507,6.154,6.221,0.068,-0.597,0.837,0.428,0.270,neural;K=1;beta=0.5,symbolic;K=1;beta=1

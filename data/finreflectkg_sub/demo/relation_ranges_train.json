@@ -1,0 +1,427 @@
+{
+ "acquires": {
+  "n": 495,
+  "head_families": {
+   "company": 495
+  },
+  "tail_families": {
+   "company": 378,
+   "goods": 102,
+   "place": 10,
+   "authority": 3,
+   "event": 2
+  },
+  "tail_allowed": [
+   "company",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9696969696969697
+ },
+ "announces": {
+  "n": 1162,
+  "head_families": {
+   "company": 1046,
+   "authority": 96,
+   "place": 15,
+   "goods": 3,
+   "event": 1,
+   "market": 1
+  },
+  "tail_families": {
+   "event": 845,
+   "goods": 189,
+   "company": 90,
+   "market": 19,
+   "authority": 11,
+   "place": 6,
+   "sector": 2
+  },
+  "tail_allowed": [
+   "company",
+   "event",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9672977624784854
+ },
+ "causes_shortage_of": {
+  "n": 140,
+  "head_families": {
+   "company": 65,
+   "event": 58,
+   "goods": 8,
+   "authority": 5,
+   "place": 4
+  },
+  "tail_families": {
+   "goods": 134,
+   "event": 5,
+   "place": 1
+  },
+  "tail_allowed": [
+   "goods"
+  ],
+  "tail_allowed_share": 0.9571428571428572
+ },
+ "competes_with": {
+  "n": 2353,
+  "head_families": {
+   "company": 2323,
+   "goods": 30
+  },
+  "tail_families": {
+   "company": 2120,
+   "goods": 202,
+   "sector": 14,
+   "authority": 6,
+   "market": 6,
+   "place": 4,
+   "event": 1
+  },
+  "tail_allowed": [
+   "company",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9868253293667658
+ },
+ "depends_on": {
+  "n": 15322,
+  "head_families": {
+   "company": 15094,
+   "goods": 147,
+   "place": 72,
+   "authority": 5,
+   "sector": 3,
+   "market": 1
+  },
+  "tail_families": {
+   "goods": 8615,
+   "company": 3582,
+   "authority": 1036,
+   "place": 983,
+   "market": 402,
+   "sector": 389,
+   "event": 315
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 1.0
+ },
+ "has_stake_in": {
+  "n": 3598,
+  "head_families": {
+   "company": 3559,
+   "goods": 18,
+   "place": 18,
+   "authority": 3
+  },
+  "tail_families": {
+   "company": 2507,
+   "goods": 728,
+   "place": 182,
+   "sector": 92,
+   "authority": 55,
+   "market": 23,
+   "event": 11
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "goods",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 0.990550305725403
+ },
+ "impacted_by": {
+  "n": 7684,
+  "head_families": {
+   "company": 7618,
+   "goods": 32,
+   "place": 17,
+   "sector": 7,
+   "authority": 6,
+   "event": 2,
+   "market": 2
+  },
+  "tail_families": {
+   "event": 6604,
+   "goods": 488,
+   "place": 157,
+   "company": 142,
+   "market": 109,
+   "sector": 93,
+   "authority": 91
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 1.0
+ },
+ "impacts": {
+  "n": 525,
+  "head_families": {
+   "company": 377,
+   "authority": 82,
+   "event": 29,
+   "goods": 19,
+   "place": 16,
+   "market": 1,
+   "sector": 1
+  },
+  "tail_families": {
+   "event": 178,
+   "goods": 127,
+   "company": 72,
+   "sector": 63,
+   "place": 44,
+   "market": 30,
+   "authority": 11
+  },
+  "tail_allowed": [
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 0.979047619047619
+ },
+ "invests_in": {
+  "n": 2144,
+  "head_families": {
+   "company": 2133,
+   "place": 7,
+   "authority": 4
+  },
+  "tail_families": {
+   "goods": 989,
+   "company": 719,
+   "place": 216,
+   "sector": 142,
+   "event": 31,
+   "market": 29,
+   "authority": 18
+  },
+  "tail_allowed": [
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 0.9916044776119403
+ },
+ "involved_in": {
+  "n": 939,
+  "head_families": {
+   "company": 902,
+   "authority": 22,
+   "place": 13,
+   "goods": 2
+  },
+  "tail_families": {
+   "company": 491,
+   "event": 390,
+   "goods": 30,
+   "authority": 20,
+   "place": 7,
+   "sector": 1
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "event",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9914802981895634
+ },
+ "member_of": {
+  "n": 1032,
+  "head_families": {
+   "company": 1028,
+   "authority": 3,
+   "market": 1
+  },
+  "tail_families": {
+   "market": 838,
+   "company": 105,
+   "authority": 88,
+   "place": 1
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "market"
+  ],
+  "tail_allowed_share": 0.999031007751938
+ },
+ "operates_in": {
+  "n": 20343,
+  "head_families": {
+   "company": 20108,
+   "goods": 165,
+   "place": 56,
+   "authority": 11,
+   "event": 1,
+   "market": 1,
+   "sector": 1
+  },
+  "tail_families": {
+   "place": 17735,
+   "sector": 1229,
+   "goods": 966,
+   "company": 175,
+   "authority": 115,
+   "market": 114,
+   "event": 9
+  },
+  "tail_allowed": [
+   "goods",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 0.979698176276852
+ },
+ "partners_with": {
+  "n": 4742,
+  "head_families": {
+   "company": 4711,
+   "authority": 22,
+   "goods": 5,
+   "place": 4
+  },
+  "tail_families": {
+   "company": 4174,
+   "authority": 346,
+   "goods": 150,
+   "place": 41,
+   "market": 15,
+   "event": 10,
+   "sector": 6
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9848165331083931
+ },
+ "produces": {
+  "n": 6901,
+  "head_families": {
+   "company": 6772,
+   "place": 68,
+   "goods": 59,
+   "authority": 2
+  },
+  "tail_families": {
+   "goods": 6672,
+   "company": 121,
+   "sector": 59,
+   "place": 24,
+   "event": 16,
+   "authority": 8,
+   "market": 1
+  },
+  "tail_allowed": [
+   "company",
+   "goods"
+  ],
+  "tail_allowed_share": 0.9843500941892479
+ },
+ "regulates": {
+  "n": 1567,
+  "head_families": {
+   "authority": 1567
+  },
+  "tail_families": {
+   "company": 1158,
+   "goods": 257,
+   "authority": 45,
+   "market": 31,
+   "event": 30,
+   "sector": 24,
+   "place": 22
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place",
+   "sector"
+  ],
+  "tail_allowed_share": 1.0
+ },
+ "subject_to": {
+  "n": 4255,
+  "head_families": {
+   "company": 4215,
+   "authority": 20,
+   "place": 13,
+   "goods": 4,
+   "market": 3
+  },
+  "tail_families": {
+   "authority": 2991,
+   "company": 381,
+   "place": 321,
+   "event": 291,
+   "market": 198,
+   "goods": 62,
+   "sector": 11
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "event",
+   "goods",
+   "market",
+   "place"
+  ],
+  "tail_allowed_share": 0.9974148061104583
+ },
+ "supplies": {
+  "n": 3406,
+  "head_families": {
+   "company": 3315,
+   "goods": 53,
+   "place": 30,
+   "authority": 6,
+   "market": 1,
+   "sector": 1
+  },
+  "tail_families": {
+   "goods": 1992,
+   "company": 1211,
+   "authority": 98,
+   "place": 61,
+   "sector": 29,
+   "market": 8,
+   "event": 7
+  },
+  "tail_allowed": [
+   "authority",
+   "company",
+   "goods",
+   "place"
+  ],
+  "tail_allowed_share": 0.987081620669407
+ }
+}

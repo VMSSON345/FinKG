@@ -1,0 +1,8 @@
+type,n,mrr_one_pass,mrr_cross,cross_minus_one_pass,ci_lo,ci_hi,picked_learn0,picked_learn1
+2m,5000,7.261,7.261,0.000,0.000,0.000,one-pass,one-pass
+im,5000,21.628,21.628,0.000,0.000,0.000,one-pass,one-pass
+3mp,5000,10.616,10.723,0.107,-0.270,0.485,K=2;alpha=0.5;eps=0.1,K=1;alpha=1.0;eps=0.1
+3pm,5000,6.655,6.655,0.000,0.000,0.000,one-pass,one-pass
+3c,5000,27.179,27.161,-0.018,-0.556,0.517,K=1;alpha=0.5;eps=0.1,K=1;alpha=0.5;eps=0.001
+3cm,5000,27.875,27.875,0.000,0.000,0.000,one-pass,one-pass
+macro,30000,16.869,16.884,0.015,-0.093,0.123,,

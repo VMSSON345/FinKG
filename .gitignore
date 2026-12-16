@@ -11,6 +11,10 @@
 *.pkl
 *.pickle
 !/data/finreflectkg_sub/v1/*.pkl
+!/data/finreflectkg_sub/demo/evidence.parquet
+/docs/*
+/results/*
+/tailieu/*
 
 # --- Experiment artifacts ---
 checkpoints/
@@ -18,6 +22,7 @@ checkpoints/
 *.pt
 *.pth
 *.safetensors
+!/models/b2_finkg/best.pt
 *.gguf
 wandb/
 runs/
@@ -40,6 +45,7 @@ __pycache__/
 .env
 .env.*
 *.key
+/run.sh
 
 # --- OS / editor ---
 .DS_Store
