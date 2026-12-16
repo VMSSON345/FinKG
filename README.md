@@ -60,25 +60,6 @@ python scripts/demo_server.py --no_tier2 --host 127.0.0.1 --port 8000 --llm http
 
 Mở [http://localhost:8000](http://localhost:8000). Có thể nhập DSL trực tiếp hoặc chọn **DSL chuẩn** ở câu ví dụ. Để nhập câu hỏi tự nhiên, chạy thêm `llama-server` với Qwen3-8B tại địa chỉ truyền qua `--llm`. Môi trường tầng ký hiệu dùng Python 3.11 và có thể chạy trên CPU. [Tệp môi trường](environment.yml) · [Máy chủ demo](scripts/demo_server.py)
 
-### Chạy thêm tầng dự đoán B2 cho FinKG
-
-Quy trình đã được cấu hình cho Windows, Git Bash, Docker Desktop và GPU NVIDIA. Điểm kiểm tra B2 nằm tại [models/b2_finkg/best.pt](models/b2_finkg/best.pt). Trên bản sao mới, lấy mã ULTRA theo commit dùng trong thí nghiệm và dựng hai image Docker.
-
-```bash
-git clone https://github.com/DeepGraphLearning/ULTRA.git third_party/ultra
-git -C third_party/ultra checkout 427966ad8ed60420eef034063d44f3153addff90
-docker build -t finhrm:0.1 -f docker/Dockerfile docker
-docker build -t finhrm-demo:0.1 -f docker/Dockerfile.demo docker
-```
-
-Tải bản Windows CUDA 12.4 của llama.cpp `b12121` và tệp `Qwen3-8B-Q4_K_M.gguf` từ `Qwen/Qwen3-8B-GGUF` (revision dùng trong thí nghiệm là `7c41481f`). Script mặc định tìm chúng ở `data/tools/llama.cpp-b12121/` và `data/models/Qwen3-8B-GGUF/`. Có thể dùng các tài nguyên đã cài ở vị trí khác bằng cách truyền đường dẫn như sau. [Bản phát hành llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b12121) · [Qwen3-8B-GGUF](https://huggingface.co/Qwen/Qwen3-8B-GGUF)
-
-```bash
-LLAMA=D:/duong-dan/llama-server.exe MODEL=D:/duong-dan/Qwen3-8B-Q4_K_M.gguf \
-  ULTRA_DIR=D:/duong-dan/ULTRA bash scripts/run_demo.sh
-```
-
-Nếu tài nguyên nằm ở các đường dẫn mặc định, chạy `bash scripts/run_demo.sh`. Cấu hình suy nghĩ của bộ phân tích có lấy mẫu, nên câu trả lời khi chạy lại có thể khác với dự đoán đã lưu. [Script khởi động](scripts/run_demo.sh)
 
 ## 5. Đối chiếu kết quả và phạm vi tái lập
 
